@@ -155,3 +155,31 @@ test('vérification rapide : conversion en espace de travail, rappel de sauvegar
   await expect(page.getByText(/jamais été sauvegardées/)).toBeVisible()
   await expect(page.getByText('Où en êtes-vous ?')).toBeVisible()
 })
+
+test('modifier un flux existant et créer un produit depuis l’assistant', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('Code NC (facultatif)').fill('1806 10 15')
+  await page.getByRole('button', { name: 'Voir mon résultat' }).click()
+  await page.getByRole('button', { name: 'Convertir en espace de travail' }).click()
+  await expect(page.getByRole('heading', { name: 'Qualification' }).first()).toBeVisible()
+
+  await page.getByRole('button', { name: 'Modifier', exact: true }).first().click()
+  await expect(page).toHaveURL(/\/qualification\/flow_[^/]+\/edit/)
+  await page.locator('#wizard-label').fill('Flux modifié')
+  for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Suivant' }).click()
+  const origin = page.getByRole('combobox', { name: "Quels sont les pays d'origine ?" })
+  await origin.fill('Côte d')
+  await origin.press('Enter')
+  await page.getByRole('button', { name: 'Suivant' }).click()
+
+  await page.getByLabel('Libellé').last().fill('Chocolat noir')
+  await page.getByRole('button', { name: 'Créer et ajouter ce produit' }).click()
+  await expect(page.getByText('Chocolat noir').first()).toBeVisible()
+  while (await page.getByRole('button', { name: 'Suivant' }).isVisible()) {
+    await page.getByRole('button', { name: 'Suivant' }).click()
+  }
+  await page.getByRole('button', { name: 'Terminer' }).click()
+  await expect(page).toHaveURL(/\/qualification\/flow_[^/]+$/)
+  await page.goto('/#/qualification')
+  await expect(page.getByText('Flux modifié')).toHaveCount(1)
+})

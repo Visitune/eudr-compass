@@ -199,7 +199,11 @@
       "from2029": "From 31/12/2029"
     },
     "asideTitle": "How to answer",
-    "asideText": "Each flow is qualified separately. When in doubt, answer “I don't know”: the result stays cautious (“to verify”) rather than concluding wrongly."
+    "asideText": "Each flow is qualified separately. When in doubt, answer “I don't know”: the result stays cautious (“to verify”) rather than concluding wrongly.",
+    "flowNotFound": "This flow does not exist or has been deleted.",
+    "quickProductTitle": "A product is missing? Create it here",
+    "quickProductHelp": "The product is classified against Annex I and added to this flow. You can complete it later in “Products”.",
+    "quickProductAdd": "Create and add this product"
   },
   "activity": {
     "first_placing": "First placing on the EU market",

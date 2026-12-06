@@ -1,11 +1,15 @@
-import { useMemo, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useEffect, useMemo, useState } from 'react'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useWorkspaceData } from '@/hooks/useWorkspaceData'
 import { useAppStore } from '@/store/appStore'
-import { saveFlow } from '@/db/repositories'
+import { saveFlow, saveProduct } from '@/db/repositories'
+import { db } from '@/db/db'
+import { legalData } from '@/data'
+import { classifyProduct } from '@/engine/classify'
+import { CnSearch } from '@/components/CnSearch'
 import { nowIso, uid } from '@/utils/id'
-import type { Activity, Commodity, Flow, TimberPlacedPeriod, Tri } from '@/domain/types'
+import type { Activity, Commodity, Flow, Product, TimberPlacedPeriod, Tri } from '@/domain/types'
 import { StatusBadge } from '@/components/Badges'
 import { CountrySelect } from '@/components/CountrySelect'
 import { Button, Card, Field, Input, PageHeader, Progress, cx } from '@/components/ui'
@@ -33,11 +37,15 @@ const activities: Activity[] = [
 const commodities: Commodity[] = ['cattle', 'cocoa', 'coffee', 'oil_palm', 'rubber', 'soy', 'wood']
 
 export function FlowWizardPage() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const navigate = useNavigate()
   const workspaceId = useAppStore((s) => s.currentWorkspaceId)
   const { entities, products } = useWorkspaceData(workspaceId)
   const entity = entities[0]
+  const { flowId } = useParams()
+  const [editing, setEditing] = useState<Flow | null>(null)
+  const [loadState, setLoadState] = useState<'idle' | 'loading' | 'missing'>(flowId ? 'loading' : 'idle')
+  const [quick, setQuick] = useState({ label: '', cn: '' })
 
   const [step, setStep] = useState(0)
   const [saving, setSaving] = useState(false)
@@ -55,6 +63,52 @@ export function FlowWizardPage() {
     timberProducedBefore29062023: 'unknown' as Tri,
     timberPlacedPeriod: 'unknown' as TimberPlacedPeriod,
   })
+
+  useEffect(() => {
+    if (!flowId) return
+    let alive = true
+    void db.flows.get(flowId).then((flow) => {
+      if (!alive) return
+      if (!flow) {
+        setLoadState('missing')
+        return
+      }
+      setEditing(flow)
+      setForm({
+        label: flow.label ?? '',
+        activity: flow.activity,
+        commodity: flow.commodity,
+        originCountries: flow.originCountries,
+        productIds: flow.productIds,
+        supplierUpstreamOperator: flow.supplierUpstreamOperator ?? 'unknown',
+        producesOwnCommodity: flow.producesOwnCommodity ?? 'no',
+        exportProductAlreadyCovered: flow.exportProductAlreadyCovered ?? 'unknown',
+        supplierKnownOperatorWithoutReference: flow.supplierKnownOperatorWithoutReference ?? 'no',
+        timberProducedBefore29062023: flow.timberProducedBefore29062023 ?? 'unknown',
+        timberPlacedPeriod: flow.timberPlacedPeriod ?? 'unknown',
+      })
+      setLoadState('idle')
+    })
+    return () => {
+      alive = false
+    }
+  }, [flowId])
+
+  async function addQuickProduct() {
+    if (!workspaceId || (!quick.label.trim() && !quick.cn.trim())) return
+    const product: Product = {
+      id: uid('prd'),
+      workspaceId,
+      sku: uid('sku'),
+      label: quick.label.trim() || quick.cn.trim(),
+      cn: quick.cn.trim() || undefined,
+      classification: classifyProduct({ label: quick.label, cn: quick.cn }, legalData),
+      createdAt: nowIso(),
+    }
+    await saveProduct(product)
+    update('productIds', [...form.productIds, product.id])
+    setQuick({ label: '', cn: '' })
+  }
 
   const steps = useMemo<StepId[]>(() => {
     const list: StepId[] = ['label', 'activity', 'commodity', 'origin', 'products', 'supplier']
@@ -82,9 +136,9 @@ export function FlowWizardPage() {
     if (!entity || !workspaceId) return
     setSaving(true)
     const flow: Flow = {
-      id: uid('flow'),
+      id: editing?.id ?? uid('flow'),
       workspaceId,
-      entityId: entity.id,
+      entityId: editing?.entityId ?? entity.id,
       label: form.label.trim() || undefined,
       activity: form.activity,
       commodity: form.commodity,
@@ -100,13 +154,25 @@ export function FlowWizardPage() {
             timberPlacedPeriod: form.timberPlacedPeriod,
           }
         : {}),
-      createdAt: nowIso(),
+      createdAt: editing?.createdAt ?? nowIso(),
     }
     await saveFlow(flow)
     navigate(`/qualification/${flow.id}`)
   }
 
   if (!workspaceId) return null
+
+  if (loadState === 'missing') {
+    return (
+      <Card>
+        <p className="text-sm text-slate-700">{t('wizard.flowNotFound')}</p>
+        <Link to="/qualification" className="mt-3 inline-block text-sm font-semibold text-brand-700 underline">
+          {t('nav.qualification')}
+        </Link>
+      </Card>
+    )
+  }
+  if (loadState === 'loading') return null
 
   if (!entity) {
     return (
@@ -240,6 +306,40 @@ export function FlowWizardPage() {
                 ))}
               </ul>
             )}
+            <div className="mt-4 rounded-lg border border-dashed border-slate-300 p-3">
+              <p className="text-sm font-semibold text-slate-900">{t('wizard.quickProductTitle')}</p>
+              <p className="mt-0.5 text-xs text-slate-600">{t('wizard.quickProductHelp')}</p>
+              <div className="mt-2 space-y-2">
+                <CnSearch
+                  id="wizard-cnsearch"
+                  onPick={(entry) =>
+                    setQuick((previous) => ({
+                      cn: entry.cn.replace(/^ex\s+/, ''),
+                      label: previous.label || (i18n.language.startsWith('en') ? entry.label.en : entry.label.fr),
+                    }))
+                  }
+                />
+                <div className="grid gap-2 sm:grid-cols-[minmax(0,1fr)_9rem]">
+                  <Field label={t('products.label')} htmlFor="wizard-quick-label">
+                    <Input
+                      id="wizard-quick-label"
+                      value={quick.label}
+                      onChange={(event) => setQuick({ ...quick, label: event.target.value })}
+                    />
+                  </Field>
+                  <Field label={t('products.cn')} htmlFor="wizard-quick-cn">
+                    <Input
+                      id="wizard-quick-cn"
+                      value={quick.cn}
+                      onChange={(event) => setQuick({ ...quick, cn: event.target.value })}
+                    />
+                  </Field>
+                </div>
+                <Button onClick={() => void addQuickProduct()} disabled={!quick.label.trim() && !quick.cn.trim()}>
+                  {t('wizard.quickProductAdd')}
+                </Button>
+              </div>
+            </div>
           </section>
         ) : null}
 

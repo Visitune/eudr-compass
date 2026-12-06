@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useTranslation } from 'react-i18next'
 import { db } from '@/db/db'
@@ -18,6 +18,7 @@ import { Alert, Button, Card, EmptyState, PageHeader } from '@/components/ui'
 
 export function FlowResultPage() {
   const { flowId } = useParams<{ flowId: string }>()
+  const navigate = useNavigate()
   const { t, i18n } = useTranslation()
   const workspaceId = useAppStore((s) => s.currentWorkspaceId)
   const { entities, products } = useWorkspaceData(workspaceId)
@@ -64,6 +65,9 @@ export function FlowResultPage() {
           subtitle={flow.label ?? `${t(`activity.${flow.activity}`)} · ${t(`commodity.${flow.commodity}`)}`}
           actions={
             <>
+              <Button variant="secondary" onClick={() => navigate(`/qualification/${flow.id}/edit`)}>
+                {t('common.edit')}
+              </Button>
               <Button variant="secondary" onClick={() => window.print()}>
                 {t('app.print')}
               </Button>

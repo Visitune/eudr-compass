@@ -140,6 +140,13 @@ export function QualificationPage() {
                     </Button>
                     <Button
                       variant="ghost"
+                      className="px-2 py-1"
+                      onClick={() => navigate(`/qualification/${flow.id}/edit`)}
+                    >
+                      {t('common.edit')}
+                    </Button>
+                    <Button
+                      variant="ghost"
                       className="px-2 py-1 text-red-700"
                       onClick={() => removeFlow(flow)}
                     >

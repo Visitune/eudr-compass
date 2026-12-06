@@ -199,7 +199,11 @@
       "from2029": "À partir du 31/12/2029"
     },
     "asideTitle": "Comment répondre",
-    "asideText": "Chaque flux est qualifié séparément. En cas de doute, répondez « Je ne sais pas » : le résultat restera prudent (« à vérifier ») plutôt que de conclure à tort."
+    "asideText": "Chaque flux est qualifié séparément. En cas de doute, répondez « Je ne sais pas » : le résultat restera prudent (« à vérifier ») plutôt que de conclure à tort.",
+    "flowNotFound": "Ce flux n'existe pas ou a été supprimé.",
+    "quickProductTitle": "Un produit manque ? Créez-le ici",
+    "quickProductHelp": "Le produit est classé selon l'annexe I et ajouté à ce flux. Vous pourrez le compléter dans « Produits ».",
+    "quickProductAdd": "Créer et ajouter ce produit"
   },
   "activity": {
     "first_placing": "Première mise sur le marché de l'UE",

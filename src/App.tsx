@@ -53,6 +53,7 @@ export function App() {
           <Route path="/dashboard" element={gate(<DashboardPage />)} />
           <Route path="/qualification" element={gate(<QualificationPage />)} />
           <Route path="/qualification/new" element={gate(<FlowWizardPage />)} />
+          <Route path="/qualification/:flowId/edit" element={gate(<FlowWizardPage />)} />
           <Route path="/qualification/:flowId" element={gate(<FlowResultPage />)} />
           <Route path="/products" element={gate(<ProductsPage />)} />
           <Route path="/register" element={gate(<RegisterPage />)} />
