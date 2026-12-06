@@ -1,3 +1,4 @@
+import { CnSearch } from '@/components/CnSearch'
 import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { legalData } from '@/data'
@@ -199,6 +200,18 @@ export function ProductsPage() {
                 id="product-label"
                 value={form.label}
                 onChange={(event) => setForm({ ...form, label: event.target.value })}
+              />
+            </Field>
+            <Field label={t('cnSearch.label')} htmlFor="product-cnsearch" help={t('cnSearch.help')}>
+              <CnSearch
+                id="product-cnsearch"
+                onPick={(entry) =>
+                  setForm((previous) => ({
+                    ...previous,
+                    cn: entry.cn.replace(/^ex\s+/, ''),
+                    label: previous.label || (i18n.language.startsWith('en') ? entry.label.en : entry.label.fr),
+                  }))
+                }
               />
             </Field>
             <Field label={t('products.cn')} htmlFor="product-cn">

@@ -1,3 +1,4 @@
+import { CountrySelect } from '@/components/CountrySelect'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { saveEntity } from '@/db/repositories'
@@ -128,12 +129,10 @@ export function EntityForm({
 
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label={t('entity.country')} htmlFor="entity-country">
-          <Input
+          <CountrySelect
             id="entity-country"
-            value={form.country}
-            maxLength={3}
-            placeholder="FR"
-            onChange={(event) => update('country', event.target.value.toUpperCase())}
+            value={form.country ? [form.country] : []}
+            onChange={(value) => update('country', value[0] ?? '')}
           />
         </Field>
         <Field label={t('entity.eori')} htmlFor="entity-eori">

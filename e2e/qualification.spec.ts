@@ -20,7 +20,8 @@ test('parcours complet : espace, entité, qualification et persistance', async (
   await page.getByRole('button', { name: "Renseigner l'entité" }).click()
   await page.getByLabel('Raison sociale').fill('Test SARL')
   await page.getByLabel("Taille de l'entreprise").selectOption('large')
-  await page.getByLabel('Pays').fill('FR')
+  await page.getByRole('combobox', { name: 'Pays' }).fill('France')
+  await page.getByRole('combobox', { name: 'Pays' }).press('Enter')
   await page.getByRole('button', { name: "Enregistrer l'entité" }).click()
   /* The form closes on save and the summary card now shows the entity. */
   await expect(page.getByText('Test SARL')).toBeVisible()
@@ -37,8 +38,8 @@ test('parcours complet : espace, entité, qualification et persistance', async (
   await page.getByRole('radio', { name: 'Cacao' }).check()
   await page.getByRole('button', { name: 'Suivant' }).click()
 
-  await page.getByRole('textbox', { name: "Quels sont les pays d'origine ?" }).fill('CI')
-  await page.getByRole('button', { name: 'Ajouter' }).click()
+  await page.getByRole('combobox', { name: "Quels sont les pays d'origine ?" }).fill('Côte d')
+  await page.getByRole('combobox', { name: "Quels sont les pays d'origine ?" }).press('Enter')
   await page.getByRole('button', { name: 'Suivant' }).click()
 
   await page.getByRole('button', { name: 'Suivant' }).click()

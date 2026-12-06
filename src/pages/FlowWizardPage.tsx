@@ -7,6 +7,7 @@ import { saveFlow } from '@/db/repositories'
 import { nowIso, uid } from '@/utils/id'
 import type { Activity, Commodity, Flow, TimberPlacedPeriod, Tri } from '@/domain/types'
 import { StatusBadge } from '@/components/Badges'
+import { CountrySelect } from '@/components/CountrySelect'
 import { Button, Card, Field, Input, PageHeader, Progress, cx } from '@/components/ui'
 
 type StepId =
@@ -41,7 +42,6 @@ export function FlowWizardPage() {
   const [step, setStep] = useState(0)
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState('')
-  const [originInput, setOriginInput] = useState('')
   const [form, setForm] = useState({
     label: '',
     activity: 'first_placing' as Activity,
@@ -71,18 +71,6 @@ export function FlowWizardPage() {
   function update<K extends keyof typeof form>(key: K, value: (typeof form)[K]) {
     setForm((previous) => ({ ...previous, [key]: value }))
     setError('')
-  }
-
-  function addOrigin() {
-    const code = originInput.trim().toUpperCase()
-    if (!/^[A-Z]{2}$/.test(code)) {
-      setError(t('wizard.originHelp'))
-      return
-    }
-    if (!form.originCountries.includes(code)) {
-      update('originCountries', [...form.originCountries, code])
-    }
-    setOriginInput('')
   }
 
   function canContinue(): boolean {
@@ -200,47 +188,15 @@ export function FlowWizardPage() {
               {t('wizard.originQuestion')}
             </h2>
             <p className="mb-4 text-sm text-slate-600">{t('wizard.originHelp')}</p>
-            <div className="flex flex-wrap items-end gap-2">
-              <Field label={t('wizard.originQuestion')} htmlFor="origin-input" className="flex-1">
-                <Input
-                  id="origin-input"
-                  value={originInput}
-                  maxLength={2}
-                  placeholder={t('wizard.originPlaceholder')}
-                  onChange={(event) => setOriginInput(event.target.value.toUpperCase())}
-                  onKeyDown={(event) => {
-                    if (event.key === 'Enter') {
-                      event.preventDefault()
-                      addOrigin()
-                    }
-                  }}
-                />
-              </Field>
-              <Button onClick={addOrigin}>{t('wizard.originAdd')}</Button>
-            </div>
+            <Field label={t('wizard.originQuestion')} htmlFor="origin-input">
+              <CountrySelect
+                id="origin-input"
+                multiple
+                value={form.originCountries}
+                onChange={(value) => update('originCountries', value)}
+              />
+            </Field>
             {error ? <p className="mt-2 text-sm text-red-700">{error}</p> : null}
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {form.originCountries.map((country) => (
-                <li key={country}>
-                  <span className="inline-flex items-center gap-2 rounded-full bg-slate-100 px-3 py-1 text-sm">
-                    {country}
-                    <button
-                      type="button"
-                      className="text-slate-500 hover:text-red-700"
-                      aria-label={`${t('common.delete')} ${country}`}
-                      onClick={() =>
-                        update(
-                          'originCountries',
-                          form.originCountries.filter((value) => value !== country),
-                        )
-                      }
-                    >
-                      ×
-                    </button>
-                  </span>
-                </li>
-              ))}
-            </ul>
           </section>
         ) : null}
 
