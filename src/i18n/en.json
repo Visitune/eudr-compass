@@ -401,7 +401,21 @@
     "readyHelp": "Composite indicator, with no compliance conclusion.",
     "openQualification": "Qualify a flow",
     "openProducts": "Classify products",
-    "openRegister": "Open the register"
+    "openRegister": "Open the register",
+    "stepsTitle": "Where do you stand?",
+    "stepsHelp": "Steps to go through. No overall score: this tool does not conclude on compliance.",
+    "steps": {
+      "entity": "Company filled in",
+      "flows": "Flows qualified",
+      "products": "Products classified (none to verify)",
+      "register": "Partner register started",
+      "backup": "Recent backup (under 30 days)"
+    },
+    "stepDone": "done",
+    "stepTodo": "to do",
+    "stepGo": "Open",
+    "backupNever": "Your data only lives in this browser and has never been backed up. Export a JSON backup.",
+    "backupOld": "Last backup {{days}} days ago. Export a new JSON backup."
   },
   "report": {
     "title": "Qualification report",
@@ -451,7 +465,10 @@
   "onboarding": {
     "title": "Welcome to EUDR Compass",
     "text": "Create a workspace to start. Everything stays in this browser: no account, no upload.",
-    "cta": "Create my first workspace"
+    "cta": "Create my first workspace",
+    "importTitle": "Already have a backup?",
+    "importText": "Import a JSON file exported from EUDR Compass to get your workspace back.",
+    "importCta": "Import a JSON backup"
   },
   "errors": {
     "WORKSPACE_NOT_FOUND": "Workspace not found.",
@@ -563,7 +580,14 @@
     "produceTitle": "To produce or prepare",
     "produceHelp": "Documents and data to build for this role, with the article requiring them. Tick them off in your own tracking: the tool does not store them here.",
     "stale": "Your answers changed since the last calculation: the displayed result is out of date.",
-    "recompute": "Recalculate"
+    "recompute": "Recalculate",
+    "convert": {
+      "create": "Convert to a workspace",
+      "add": "Add to my workspace",
+      "workspaceName": "My workspace",
+      "entityName": "My company (to complete)",
+      "error": "Conversion failed. Your answers are still displayed here."
+    }
   },
   "guide": {
     "title": "Guide: how EUDR Compass works",

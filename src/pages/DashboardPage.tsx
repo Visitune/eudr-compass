@@ -16,7 +16,6 @@ import {
   Card,
   EmptyState,
   PageHeader,
-  Progress,
   Stat,
   Table,
 } from '@/components/ui'
@@ -25,7 +24,9 @@ export function DashboardPage() {
   const { t, i18n } = useTranslation()
   const navigate = useNavigate()
   const workspaceId = useAppStore((s) => s.currentWorkspaceId)
-  const { workspace, entities, flows, products, partners, lots, references, audit } =
+  const lastBackupAt = useAppStore((s) => s.lastBackupAt)
+  const markBackup = useAppStore((s) => s.markBackup)
+  const { workspace, entities, flows, products, partners, lots, references } =
     useWorkspaceData(workspaceId)
 
   const health = useMemo(() => dataHealth(), [])
@@ -54,15 +55,17 @@ export function DashboardPage() {
     return lots.filter((lot) => !referenced.has(lot.id)).length
   }, [lots, references])
 
-  const maturity = useMemo(() => {
-    const qualification = flows.length > 0 ? 100 : 0
-    const productsDone =
-      products.length === 0 ? 0 : Math.round(((products.length - statusCounts.to_verify) / products.length) * 100)
-    const registerDone = partners.length > 0 ? 100 : 0
-    const auditDone = audit.length > 0 ? 100 : 0
-    const overall = Math.round((qualification + productsDone + registerDone + auditDone) / 4)
-    return { qualification, productsDone, registerDone, auditDone, overall }
-  }, [flows, products, partners, audit, statusCounts])
+  const backupAgeDays = lastBackupAt
+    ? Math.floor((Date.now() - new Date(lastBackupAt).getTime()) / 86_400_000)
+    : null
+  const backupFresh = backupAgeDays !== null && backupAgeDays <= 30
+  const steps = [
+    { id: 'entity', done: entities.length > 0, to: '/settings' },
+    { id: 'flows', done: flows.length > 0, to: '/qualification/new' },
+    { id: 'products', done: products.length > 0 && statusCounts.to_verify === 0, to: '/products' },
+    { id: 'register', done: partners.length > 0, to: '/register' },
+    { id: 'backup', done: backupFresh, to: '' },
+  ] as const
 
   if (!workspaceId) return null
 
@@ -77,6 +80,7 @@ export function DashboardPage() {
     if (!workspaceId) return
     const bundle = await exportWorkspaceBundle(workspaceId, t('app.disclaimer'))
     downloadJson(`eudr-compass-${workspaceId}.json`, bundle)
+    markBackup()
   }
 
   function flowLabel(flow: Flow): string {
@@ -98,6 +102,15 @@ export function DashboardPage() {
           </>
         }
       />
+
+      {!backupFresh && (flows.length > 0 || products.length > 0) ? (
+        <Alert tone="amber" className="mb-4">
+          <p>{lastBackupAt ? t('dashboard.backupOld', { days: backupAgeDays }) : t('dashboard.backupNever')}</p>
+          <Button className="mt-2" onClick={exportBackup}>
+            {t('workspace.exportAll')}
+          </Button>
+        </Alert>
+      ) : null}
 
       <div className="mb-4 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
         <Card className="col-span-2 border-brand-200 bg-brand-50 lg:col-span-1">
@@ -126,17 +139,32 @@ export function DashboardPage() {
 
       <div className="grid gap-4 lg:grid-cols-3">
         <Card className="lg:col-span-2">
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-            <h2 className="text-lg font-semibold text-slate-900">{t('dashboard.readyTitle')}</h2>
-            <span className="text-sm font-semibold text-brand-800">{maturity.overall}%</span>
-          </div>
-          <p className="mb-4 text-sm text-slate-600">{t('dashboard.readyHelp')}</p>
-          <div className="space-y-3">
-            <Progress value={maturity.qualification} label={t('dashboard.maturityQualification')} />
-            <Progress value={maturity.productsDone} label={t('dashboard.maturityProducts')} />
-            <Progress value={maturity.registerDone} label={t('dashboard.maturityRegister')} />
-            <Progress value={maturity.auditDone} label={t('dashboard.maturityAudit')} />
-          </div>
+          <h2 className="text-lg font-semibold text-slate-900">{t('dashboard.stepsTitle')}</h2>
+          <p className="mb-3 mt-1 text-sm text-slate-600">{t('dashboard.stepsHelp')}</p>
+          <ol className="space-y-2" data-testid="steps">
+            {steps.map((step) => (
+              <li key={step.id} className="flex items-center gap-3 text-sm">
+                <span
+                  aria-hidden="true"
+                  className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold ${step.done ? 'bg-brand-700 text-white' : 'border border-slate-400 text-transparent'}`}
+                >
+                  ✓
+                </span>
+                <span className="text-slate-800">{t(`dashboard.steps.${step.id}`)}</span>
+                <span className="sr-only">{step.done ? t('dashboard.stepDone') : t('dashboard.stepTodo')}</span>
+                {!step.done && step.id === 'backup' ? (
+                  <button type="button" onClick={exportBackup} className="ml-auto text-sm font-semibold text-brand-800 underline">
+                    {t('workspace.exportAll')}
+                  </button>
+                ) : null}
+                {!step.done && step.id !== 'backup' ? (
+                  <Link to={step.to} className="ml-auto text-sm font-semibold text-brand-800 underline">
+                    {t('dashboard.stepGo')}
+                  </Link>
+                ) : null}
+              </li>
+            ))}
+          </ol>
           <div className="mt-4 flex flex-wrap gap-2">
             <Button onClick={() => navigate('/qualification')}>{t('dashboard.openQualification')}</Button>
             <Button onClick={() => navigate('/products')}>{t('dashboard.openProducts')}</Button>

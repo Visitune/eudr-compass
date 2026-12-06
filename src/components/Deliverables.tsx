@@ -20,7 +20,7 @@ export function DeliverablesList({ ids }: { ids: string[] }) {
               <li key={item.fr} className="flex items-start gap-2 text-sm text-slate-700">
                 <span
                   aria-hidden="true"
-                  className="mt-1 h-3.5 w-3.5 shrink-0 rounded border border-slate-400 bg-white"
+                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-500"
                 />
                 <span>{item[lang]}</span>
               </li>

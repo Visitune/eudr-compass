@@ -1,5 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useAppStore } from '@/store/appStore'
+import { convertQuickToWorkspace } from '@/utils/quickCheck'
+import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { legalData } from '@/data'
 import { classifyProduct } from '@/engine/classify'
@@ -161,7 +163,7 @@ export function QuickCheckPage() {
       createdAt: now,
     }
     const result = qualify(entity, flow, legalData, { products })
-    return { result, products }
+    return { result, products, entity, flow }
   }, [submitted])
 
   return (
@@ -497,12 +499,39 @@ function Result({
   outcome: {
     result: ReturnType<typeof qualify>
     products: Product[]
+    entity: Entity
+    flow: Flow
   }
   commodity: Commodity
   kind: ProductKind
 }) {
   const { t } = useTranslation()
   const { result, products } = outcome
+  const navigate = useNavigate()
+  const workspaceId = useAppStore((s) => s.currentWorkspaceId)
+  const setCurrentWorkspace = useAppStore((s) => s.setCurrentWorkspace)
+  const [converting, setConverting] = useState(false)
+  const [convertError, setConvertError] = useState(false)
+
+  async function convert() {
+    setConverting(true)
+    setConvertError(false)
+    try {
+      const id = await convertQuickToWorkspace({
+        entity: outcome.entity,
+        flow: outcome.flow,
+        products,
+        workspaceId,
+        workspaceName: t('quick.convert.workspaceName'),
+        entityName: t('quick.convert.entityName'),
+      })
+      setCurrentWorkspace(id)
+      navigate('/qualification')
+    } catch {
+      setConvertError(true)
+      setConverting(false)
+    }
+  }
   const verdict = verdictOf(result)
   const product = products[0]
 
@@ -559,6 +588,11 @@ function Result({
       <Card className="bg-slate-50 shadow-none">
         <h2 className="text-base font-semibold text-slate-900">{t('quick.nextTitle')}</h2>
         <p className="mt-1 text-sm text-slate-700">{t('quick.nextText')}</p>
+        {convertError ? (
+          <p role="alert" className="mt-2 text-sm font-medium text-red-700">
+            {t('quick.convert.error')}
+          </p>
+        ) : null}
         <div className="mt-3 flex flex-wrap gap-2">
           <Link
             to="/qualification"
@@ -566,6 +600,9 @@ function Result({
           >
             {t('quick.nextCta')}
           </Link>
+          <Button variant="primary" disabled={converting} onClick={() => void convert()}>
+            {workspaceId ? t('quick.convert.add') : t('quick.convert.create')}
+          </Button>
           <Link
             to="/guide"
             className="inline-flex rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-50"

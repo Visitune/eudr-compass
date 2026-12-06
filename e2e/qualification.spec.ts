@@ -142,3 +142,15 @@ test('mobile : pas de défilement horizontal, barre de navigation basse et feuil
   await expect(page.getByTestId('roadmap')).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Feuille de route RDUE' })).toBeVisible()
 })
+
+test('vérification rapide : conversion en espace de travail, rappel de sauvegarde et liste d’étapes', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('Code NC (facultatif)').fill('1806 10 15')
+  await page.getByRole('button', { name: 'Voir mon résultat' }).click()
+  await page.getByRole('button', { name: 'Convertir en espace de travail' }).click()
+
+  await page.getByRole('link', { name: 'Tableau de bord' }).first().click()
+  await expect(page.getByTestId('steps')).toBeVisible()
+  await expect(page.getByText(/jamais été sauvegardées/)).toBeVisible()
+  await expect(page.getByText('Où en êtes-vous ?')).toBeVisible()
+})

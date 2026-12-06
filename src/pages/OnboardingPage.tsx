@@ -1,7 +1,7 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { createWorkspace } from '@/db/repositories'
+import { createWorkspace, importWorkspaceBundle } from '@/db/repositories'
 import { useAppStore } from '@/store/appStore'
 import { changeLanguage } from '@/i18n'
 import { Alert, Button, Card, Field, Input } from '@/components/ui'
@@ -13,6 +13,22 @@ export function OnboardingPage({ embedded = false }: { embedded?: boolean }) {
   const [name, setName] = useState('')
   const [clientName, setClientName] = useState('')
   const [error, setError] = useState('')
+  const [importError, setImportError] = useState('')
+  const importRef = useRef<HTMLInputElement>(null)
+
+  async function importBackup(file: File) {
+    try {
+      const imported = await importWorkspaceBundle(JSON.parse(await file.text()) as unknown)
+      setCurrentWorkspace(imported.id)
+      navigate('/dashboard')
+    } catch (caught) {
+      const key = caught instanceof Error ? caught.message : 'UNKNOWN'
+      const known = ['WORKSPACE_NOT_FOUND', 'AUDIT_CHAIN_BROKEN'].includes(key)
+      setImportError(t('workspace.importError', { message: known ? t(`errors.${key}`) : key }))
+    } finally {
+      if (importRef.current) importRef.current.value = ''
+    }
+  }
 
   async function submit(event: React.FormEvent) {
     event.preventDefault()
@@ -60,6 +76,27 @@ export function OnboardingPage({ embedded = false }: { embedded?: boolean }) {
               {t('onboarding.cta')}
             </Button>
           </form>
+        </Card>
+        <Card className="mt-4 space-y-2">
+          <p className="text-sm font-semibold text-slate-900">{t('onboarding.importTitle')}</p>
+          <p className="text-sm text-slate-600">{t('onboarding.importText')}</p>
+          <input
+            ref={importRef}
+            id="ws-import"
+            type="file"
+            accept="application/json,.json"
+            className="sr-only"
+            onChange={(event) => {
+              const file = event.target.files?.[0]
+              if (file) void importBackup(file)
+            }}
+          />
+          <Button onClick={() => importRef.current?.click()}>{t('onboarding.importCta')}</Button>
+          {importError ? (
+            <p role="alert" className="text-sm font-medium text-red-700">
+              {importError}
+            </p>
+          ) : null}
         </Card>
         <div className="mt-4 flex items-center justify-center gap-3 text-xs text-slate-500">
           <button type="button" className="underline" onClick={() => changeLanguage('fr')} aria-pressed={i18n.language.startsWith('fr')}>

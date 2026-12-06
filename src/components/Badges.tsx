@@ -3,8 +3,8 @@ import { Badge, type Tone } from './ui'
 import type { ProductStatus, Role } from '@/domain/types'
 
 const statusTone: Record<ProductStatus, Tone> = {
-  in_scope: 'green',
-  out_of_scope: 'slate',
+  in_scope: 'blue',
+  out_of_scope: 'green',
   to_verify: 'amber',
 }
 

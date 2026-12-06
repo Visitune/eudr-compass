@@ -401,7 +401,21 @@
     "readyHelp": "Indicateur composite, sans conclusion de conformité.",
     "openQualification": "Qualifier un flux",
     "openProducts": "Classer des produits",
-    "openRegister": "Ouvrir le registre"
+    "openRegister": "Ouvrir le registre",
+    "stepsTitle": "Où en êtes-vous ?",
+    "stepsHelp": "Étapes à parcourir. Aucun score global : cet outil ne conclut pas à la conformité.",
+    "steps": {
+      "entity": "Entreprise renseignée",
+      "flows": "Flux qualifiés",
+      "products": "Produits classés (aucun à vérifier)",
+      "register": "Registre des partenaires commencé",
+      "backup": "Sauvegarde récente (moins de 30 jours)"
+    },
+    "stepDone": "fait",
+    "stepTodo": "à faire",
+    "stepGo": "Ouvrir",
+    "backupNever": "Vos données restent uniquement dans ce navigateur et n'ont jamais été sauvegardées. Exportez une sauvegarde JSON.",
+    "backupOld": "Dernière sauvegarde il y a {{days}} jours. Exportez une nouvelle sauvegarde JSON."
   },
   "report": {
     "title": "Rapport de qualification",
@@ -451,7 +465,10 @@
   "onboarding": {
     "title": "Bienvenue dans EUDR Compass",
     "text": "Créez un espace de travail pour commencer. Tout reste dans ce navigateur : aucun compte, aucun envoi.",
-    "cta": "Créer mon premier espace"
+    "cta": "Créer mon premier espace",
+    "importTitle": "Vous avez déjà une sauvegarde ?",
+    "importText": "Importez un fichier JSON exporté depuis EUDR Compass pour retrouver votre espace de travail.",
+    "importCta": "Importer une sauvegarde JSON"
   },
   "errors": {
     "WORKSPACE_NOT_FOUND": "Espace de travail introuvable.",
@@ -563,7 +580,14 @@
     "produceTitle": "À produire ou préparer",
     "produceHelp": "Documents et données à constituer pour ce rôle, avec l'article qui les exige. Cochez-les dans votre propre suivi : l'outil ne les enregistre pas ici.",
     "stale": "Vos réponses ont changé depuis le dernier calcul : le résultat affiché est périmé.",
-    "recompute": "Recalculer"
+    "recompute": "Recalculer",
+    "convert": {
+      "create": "Convertir en espace de travail",
+      "add": "Ajouter à mon espace de travail",
+      "workspaceName": "Mon espace de travail",
+      "entityName": "Mon entreprise (à compléter)",
+      "error": "La conversion a échoué. Vos réponses restent affichées ici."
+    }
   },
   "guide": {
     "title": "Guide : comment fonctionne EUDR Compass",
