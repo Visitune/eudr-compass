@@ -1,0 +1,131 @@
+{
+  "version": "2026-12-06",
+  "retrievedAt": "2026-12-06",
+  "sources": [
+    {
+      "id": "2023/1115",
+      "title": "Règlement (UE) 2023/1115 du 31 mai 2023 relatif à la mise à disposition sur le marché de l'Union et à l'exportation à partir de l'Union de certains produits de base et produits associés à la déforestation et à la dégradation des forêts",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2024/3234",
+      "title": "Règlement (UE) 2024/3234 — report de l'application du règlement (UE) 2023/1115",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/3234/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2025/2650",
+      "title": "Règlement (UE) 2025/2650 du 19 décembre 2025 modifiant le règlement (UE) 2023/1115",
+      "url": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2026/2102",
+      "title": "Règlement délégué (UE) 2026/2102 du 13 juillet 2026 modifiant l'annexe I du règlement (UE) 2023/1115 (JO L du 17.9.2026) — contenu relu via la version consolidée du 18.09.2026",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "localFile": "sources-legales/OJ_L_202602102_FR_TXT.pdf"
+    },
+    {
+      "id": "2024/3084",
+      "title": "Règlement d'exécution (UE) 2024/3084 relatif au fonctionnement du système d'information",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/3084/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "localFile": "sources-legales/OJ_L_202403084_FR_TXT.pdf"
+    },
+    {
+      "id": "2026/1565",
+      "title": "Règlement d'exécution (UE) 2026/1565 modifiant le règlement d'exécution (UE) 2024/3084",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1565/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "localFile": "sources-legales/OJ_L_202601565_FR_TXT.pdf"
+    },
+    {
+      "id": "2025/1093",
+      "title": "Règlement d'exécution (UE) 2025/1093 — classification des pays à faible risque et à risque élevé (article 29)",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1093/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "localFile": "sources-legales/CELEX_32025R1093_FR_TXT.pdf"
+    },
+    {
+      "id": "995/2010",
+      "title": "Règlement (UE) 995/2010 (EUTR) — obligations des opérateurs qui mettent du bois et des produits dérivés sur le marché",
+      "url": "https://eur-lex.europa.eu/eli/reg/2010/995/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2016/429",
+      "title": "Règlement (UE) 2016/429 relatif aux maladies animales transmissibles (traçabilité des bovins)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/429/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2013/34/UE",
+      "title": "Directive 2013/34/UE relative aux états financiers annuels — seuils des catégories d'entreprises",
+      "url": "https://eur-lex.europa.eu/eli/dir/2013/34/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2008/98/CE",
+      "title": "Directive 2008/98/CE relative aux déchets",
+      "url": "https://eur-lex.europa.eu/eli/dir/2008/98/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2001/83/CE",
+      "title": "Directive 2001/83/CE instituant un code communautaire relatif aux médicaments à usage humain",
+      "url": "https://eur-lex.europa.eu/eli/dir/2001/83/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "726/2004",
+      "title": "Règlement (CE) 726/2004 établissant des procédures communautaires pour l'autorisation des médicaments",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/726/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2019/6",
+      "title": "Règlement (UE) 2019/6 relatif aux médicaments vétérinaires",
+      "url": "https://eur-lex.europa.eu/eli/reg/2019/6/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "C/2026/3896",
+      "title": "Communication de la Commission C/2026/3896 (JO C du 20.7.2026) — document d'orientation concernant le règlement (UE) 2023/1115",
+      "url": "http://data.europa.eu/eli/C/2026/3896/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "2023/1115-consolide-2026-09-18",
+      "title": "Règlement (UE) 2023/1115 — version consolidée du 18.09.2026 (02023R1115-20260918)",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "localFile": "sources-legales/CELEX_02023R1115-20260918_FR_TXT.pdf"
+    },
+    {
+      "id": "2013/34",
+      "title": "Directive 2013/34/UE — article 3 (catégories d'entreprises) ; seuils relevés par la directive déléguée (UE) 2023/2775",
+      "url": "https://eur-lex.europa.eu/eli/dir/2013/34/oj",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "localFile": "sources-legales/CELEX_32013L0034_FR_TXT.pdf ; sources-legales/CELEX_32023L2775_FR_TXT.pdf"
+    }
+  ]
+}

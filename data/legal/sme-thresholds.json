@@ -1,0 +1,30 @@
+{
+  "version": "2013/34/UE modifiée par la directive déléguée (UE) 2023/2775",
+  "source": "Directive 2013/34/UE, art. 3, montants remplacés par la directive déléguée (UE) 2023/2775, art. 1er (JO L du 21.12.2023) ; effectifs inchangés (art. 3 de la directive 2013/34/UE). Copies : sources-legales/CELEX_32023L2775_FR_TXT.pdf et CELEX_32013L0034_FR_TXT.pdf. Une catégorie est retenue si au moins deux des trois critères ne sont pas dépassés.",
+  "retrievedAt": "2026-12-06",
+  "verified": true,
+  "todo": "Les États membres peuvent fixer pour les petites entreprises des seuils plus élevés, plafonnés à 7 500 000 € (total du bilan) et 15 000 000 € (chiffre d'affaires net) (art. 3(2) tel que modifié) : vérifier la transposition nationale en cas de doute. Les seuils s'apprécient au niveau du groupe pour les entreprises liées.",
+  "currency": "EUR",
+  "categories": {
+    "micro": {
+      "employeesMax": 10,
+      "turnoverMax": 900000,
+      "balanceSheetMax": 450000
+    },
+    "small": {
+      "employeesMax": 50,
+      "turnoverMax": 10000000,
+      "balanceSheetMax": 5000000
+    },
+    "medium": {
+      "employeesMax": 250,
+      "turnoverMax": 50000000,
+      "balanceSheetMax": 25000000
+    },
+    "large": {
+      "employeesMax": null,
+      "turnoverMax": null,
+      "balanceSheetMax": null
+    }
+  }
+}

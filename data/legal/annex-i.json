@@ -1,0 +1,1579 @@
+{
+  "version": "2026-09-18",
+  "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (02023R1115-20260918), incorporant le règlement délégué (UE) 2026/2102 — sources-legales/CELEX_02023R1115-20260918_FR_TXT.pdf (libellés français) ; lignes retirées : version consolidée précédente CELEX_02023R1115-20251226_FR_TXT.pdf",
+  "retrievedAt": "2026-12-06",
+  "verified": true,
+  "todo": "Libellés français repris du texte consolidé FR du 18.09.2026 (scripts/apply-fr-annex-labels.py). Les entrées « ex » sont partielles : elles ne concluent jamais « dans le champ » (à vérifier par code NC).",
+  "notes": [
+    {
+      "id": "1",
+      "en": "This Regulation only applies to cattle of the genus Bos and its sub-generas: Bos, Bibos, Novibos, and Poephagus falling under HS subheadings 0102 21 and 0102 29. It does not apply to buffalo (Syncerus genus) or bison (Bison genus) or any other live bovine animals.",
+      "fr": "Le règlement ne s'applique qu'aux bovins du genre Bos et de ses sous-genres Bos, Bibos, Novibos et Poephagus relevant des sous-positions SH 0102 21 et 0102 29. Il ne s'applique pas aux buffles, aux bisons ni aux autres bovins vivants."
+    },
+    {
+      "id": "2",
+      "en": "This Regulation applies to oil palm of Elaeis spp. (including Elaeis guineensis). It does not apply to babassu oil from genus Attalea spp. and other vegetable oils from other palm tree species.",
+      "fr": "Le règlement s'applique au palmier à huile Elaeis spp. (y compris Elaeis guineensis), pas à l'huile de babassu (Attalea spp.) ni aux huiles d'autres palmiers."
+    },
+    {
+      "id": "3",
+      "en": "This Regulation applies to rubber of Hevea brasiliensis. It does not apply to balata, gutta-percha, guayule, chicle and similar natural gums produced with other species and to synthetic rubber products.",
+      "fr": "Le règlement s'applique au caoutchouc de Hevea brasiliensis, pas au balata, gutta-percha, guayule, chicle ni au caoutchouc synthétique."
+    },
+    {
+      "id": "4",
+      "en": "This Regulation does not apply to bamboo, rattan and other materials of a woody nature, and therefore not to relevant products listed under 'Wood' to the extent made of such materials.",
+      "fr": "Le règlement ne s'applique pas au bambou, au rotin ni aux autres matières de nature ligneuse, donc pas aux produits de la ligne « Bois » dans la mesure où ils en sont faits."
+    },
+    {
+      "id": "5",
+      "en": "This Regulation does not apply to (a) samples of negligible value and quantity used only to solicit orders; (b) products to undergo examination, analysis or tests, completely used up or destroyed, or kept/returned only for legal or contractual obligations.",
+      "fr": "Le règlement ne s'applique pas (a) aux échantillons de valeur et quantité négligeables servant uniquement à solliciter des commandes ; (b) aux produits destinés à des examens, analyses ou essais, entièrement consommés ou détruits, ou conservés/retournés pour des seules obligations légales ou contractuelles."
+    }
+  ],
+  "entries": [
+    {
+      "cn": "ex 0102",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Animaux vivants de l’espèce bovine",
+        "en": "Live cattle (only cattle of genus Bos: 0102 21 and 0102 29 — Annex I note 1)"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 0201",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Viandes de bovins, fraîches ou réfrigérées",
+        "en": "Meat of cattle, fresh or chilled"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 0202",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Viandes de bovins, congelées",
+        "en": "Meat of cattle, frozen"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 0206 10",
+      "level": "subheading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Abats comestibles des bovins, frais ou réfri gérés",
+        "en": "Edible offal of cattle, fresh or chilled"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 0206 21 00",
+      "level": "cn8",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Langues de bovins congelées",
+        "en": "Frozen cattle tongues"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 0206 22",
+      "level": "subheading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Foies comestibles de bovins, congelés",
+        "en": "Edible cattle livers, frozen"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 0206 29",
+      "level": "subheading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Abats comestibles de bovins (à l’exclusion des langues et des foies), congelés",
+        "en": "Edible cattle offal (excluding tongues and livers), frozen"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 1602 50",
+      "level": "subheading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Autres préparations et conserves de viande, d’abats ou de sang de bovins",
+        "en": "Other prepared or preserved meat, meat offal, blood, of cattle"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "1801",
+      "level": "heading",
+      "commodity": "cocoa",
+      "label": {
+        "fr": "Cacao en fèves et brisures de fèves, bruts ou torré fiés",
+        "en": "Cocoa beans, whole or broken, raw or roasted"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "1802",
+      "level": "heading",
+      "commodity": "cocoa",
+      "label": {
+        "fr": "Coques, pellicules (pelures) et autres déchets de cacao",
+        "en": "Cocoa shells, husks, skins and other cocoa waste"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "exemptionHints": [
+        "waste"
+      ]
+    },
+    {
+      "cn": "1803",
+      "level": "heading",
+      "commodity": "cocoa",
+      "label": {
+        "fr": "Pâte de cacao, même dégraissée",
+        "en": "Cocoa paste, whether or not defatted"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "1804",
+      "level": "heading",
+      "commodity": "cocoa",
+      "label": {
+        "fr": "Beurre, graisse et huile de cacao",
+        "en": "Cocoa butter, fat and oil"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "1805",
+      "level": "heading",
+      "commodity": "cocoa",
+      "label": {
+        "fr": "Poudre de cacao, sans addition de sucre ou d’autres édulcorants",
+        "en": "Cocoa powder, not containing added sugar or other sweetening matter"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "1806",
+      "level": "heading",
+      "commodity": "cocoa",
+      "label": {
+        "fr": "Chocolat et autres préparations alimentaires conte nant du cacao",
+        "en": "Chocolate and other food preparations containing cocoa"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "0901",
+      "level": "heading",
+      "commodity": "coffee",
+      "label": {
+        "fr": "Café, même torréfié ou décaféiné; coques et pelli cules de café; succédanés du café contenant du café, quelles que soient les proportions du mélange",
+        "en": "Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "2101 11 00",
+      "level": "cn8",
+      "commodity": "coffee",
+      "label": {
+        "fr": "Extraits, essences et concentrés de café",
+        "en": "Extracts, essences, and concentrates of coffee"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "ex 1207 10 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Noix et amandes de palmistes",
+        "en": "Palm nuts and kernels"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 1511",
+      "level": "heading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Huile de palme et ses fractions, même raffinées, mais non chimiquement modifiées",
+        "en": "Palm oil and its fractions, whether or not refined, but not chemically modified"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste"
+      ]
+    },
+    {
+      "cn": "ex 1513 21",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Huiles de palmiste et de babassu brutes et leurs fractions, même raffinées, mais non chimiquement modifiées",
+        "en": "Crude palm kernel and babassu oil and fractions thereof, whether or not refined, but not chemically modified"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste"
+      ]
+    },
+    {
+      "cn": "ex 1513 29",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Huiles de palmiste et de babassu et leurs fractions, même raffinées, mais non chimiquement modi fiées, à l’exclusion des huiles brutes",
+        "en": "Palm kernel and babassu oil and their fractions, whether or not refined, other than crude oil, but not chemically modified"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste"
+      ]
+    },
+    {
+      "cn": "ex 1516 20",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Huiles de palme, de palmiste et de babassu et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées mais non autrement préparées",
+        "en": "Palm, palm kernel and babassu oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or elaidinised, whether or not refined, but not further prepared"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 1518 00",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Huiles de palme, de palmiste et de babassu et leurs fractions, cuites, oxydées, déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées chimique ment, à l’exclusion de celles de la position 1516; mélanges ou préparations non alimentaires de graisses ou d’huiles animales, végétales ou d’origine microbienne ou de fractions de différentes graisses ou huiles du présent chapitre, qui contiennent du palmier à huile ou ont été obtenus à partir de palmier à huile",
+        "en": "Palm, palm kernel and babassu oils and their fractions boiled, oxidised, dehydrated, sulphurised, blown, polymerised by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 1516 ; inedible mixtures or preparations of animal, vegetable or microbial fats or oils or of fractions of different fats or oils of this chapter, that contain or have been made using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste"
+      ]
+    },
+    {
+      "cn": "ex 1520 00",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Glycérol brut, eaux et lessives glycérineuses produits à partir de palmier à huile",
+        "en": "Crude glycerol, glycerol waters and lyes that have been produced using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2306 60 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Tourteaux et autres résidus solides de noix ou d’amandes de palmiste, même broyés ou agglomérés sous forme de pellets, de l’extraction de graisses ou huiles de noix ou d’amandes de palmiste",
+        "en": "Oilcake and other solid residues of palm nuts or kernels, whether or not ground or in the form of pellets, resulting from the extraction of palm nut or kernel fats or oils"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2905 16",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Octanol (alcool octylique) et ses isomères, synthétisés à partir du palmier à huile",
+        "en": "Octanol (octyl alcohol) and isomers thereof, that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2905 17 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Dodécane-1-ol (alcool laurique), hexadé cane-1-ol (alcool cétylique) et octadécane-1-ol (alcool stéarique), synthétisés à partir du palmier à huile",
+        "en": "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) and octadecan-1-ol (stearyl alcohol), that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 2905 19 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Autres monoalcools saturés, non dénommés ni compris ailleurs, synthétisés à partir du palmier à huile",
+        "en": "Other saturated monohydric alcohols, not elsewhere specified or included, that have synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2905 45",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Glycérol, d’une pureté de 95 % ou plus (calculée en poids sur la matière sèche), synthétisé à partir du palmier à huile",
+        "en": "Glycerol, with a purity of 95 % or more (calculated on the weight of the dry product), that has been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 2915 39",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Esters de l’acide acétique (à l’exclu sion des acétates d’éthyle, de vinyle, de n-butyle et de dinosèbe [ISO]), synthétisés à partir du palmier à huile",
+        "en": "Esters of acetic acid, other than ethyl acetate, vinyl acetate, n-butyl acetate and dinoseb (ISO) acetate, that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2915 70",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acide palmitique, acide stéarique, leurs sels et esters synthétisés à partir du palmier à huile",
+        "en": "Palmitic acid, stearic acid, their salts and esters that have been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 2915 90",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acides monocarboxyliques acycliques saturés, leurs anhydrides, halogénures, péroxydes et péroxyacides; leurs dérivés halogénés, sulfonés, nitrés ou nitrosés, à l’exclusion de l’acide formique, de ses sels et esters, de l’acide acétique et de ses sels, de l’anhydride acétique, des esters de l’acide acétique, des acides mono-, di- ou trichloroacétiques, de leurs sels et esters, de l’acide propionique, de ses sels et esters synthétisés à partir du palmier à huile, des acides buta noïques, des acides pentanoïques, de leurs sels et esters, et de l’acide palmitique, de l’acide stéarique, de leurs sels et esters, synthétisés à partir du palmier à huile",
+        "en": "Saturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives, other than formic acid, its salts and esters, acetic acid and its salts; acetic anhydride, esters of acetic acid, mono-, di- or trichloroacetic acids, their salts and esters, propionic acid, its salts and esters that have been synthesized using oil palm, butanoic acids, pentanoic acids, their salts and esters and palmitic acid, stearic acid, their salts and esters, that have been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 2916 15",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acides oléique, linoléique, linolé nique, leurs sels et esters synthétisés à partir du palmier à huile",
+        "en": "Oleic, linoleic, linolenic acids, their salts and esters that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2916 19 10",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acides undécénoïques, leurs sels et esters synthétisés à partir du palmier à huile",
+        "en": "Undecenoic acids, its salts and esters that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 2921 19",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Monoamines acycliques et leurs dérivés; sels de ces produits, à l’exclusion de la méthylamine, de la di- ou triméthylamine et de leurs sels, du chlorhydrate de 2-chloroéthyl (N,N-diméthylamine) éthyle, du chlorhy drate de 2-chloroéthyl (N,N-diéthylamine) et du chlorhy drate de 2-chloroéthyl (N,N-diisopropylamine), synthé tisés à partir du palmier à huile",
+        "en": "Acyclic monoamines and their derivatives; salts thereof, other than methylamine, di- or trimethylamine and their salts, 2-(N,N-dimethylamino)ethylchloride hydrochloride, 2-(N,N-diethylamino)ethylchloride hydrochloride and 2-(N,N-diisopropylamino)ethylchloride hydrochloride, that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 2923 90 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Sels et hydroxydes d’ammonium quater naires, à l’exclusion de la choline et de ses sels, du sulfonate de perfluorooctane de tétraéthylammonium et du sulfonate de perfluorooctane de didécyldiméthylam monium, synthétisés à partir du palmier à huile",
+        "en": "Quaternary ammonium salts and hydroxides, other than choline and its salts, tetraethylammonium perfluorooctane sulphonate and didecyldimethylammonium perfluorooctane sulphonate, that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 2924 19 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Amides acycliques, carbamates et leurs sels, à l’exclusion du méprobamate (DCI), du fluoroacétamide (ISO), du monocrotophos (ISO) et du phosphamidon (ISO), synthétisés à partir du palmier à huile",
+        "en": "Acyclic amides, carbamates and their salts, other than meprobamate (INN), fluoroacetamide (ISO), monocrotophos (ISO) and phosphamidon (ISO), that have been synthesized using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 3401 11 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Savons en barres, en pains, en morceaux ou en sujets frappés, pour la toilette (y compris ceux à usages médicaux), contenant du palmier à huile ou obtenus à partir du palmier à huile",
+        "en": "Soap in the form of bars, cakes, moulded pieces or shapes for toilet use (including medicated products), that contain or have been made using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 3401 20",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Savons sous des formes autres qu’en barres, pains, morceaux ou sujets frappés, contenant du palmier à huile ou obtenus à partir du palmier à huile",
+        "en": "Soap in forms other than bars, cakes, moulded pieces or shapes, that contain or have been made using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 3823 11 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acide stéarique, industriel, synthé tisé à partir du palmier à huile",
+        "en": "Stearic acid, industrial that has been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 3823 12 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acide oléique, industriel, synthétisé à partir du palmier à huile",
+        "en": "Oleic acid, industrial that has been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 3823 19",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Acides gras monocarboxyliques indus triels; huiles acides de raffinage à l’exclusion de l’acide stéarique, de l’acide oléique et des acides gras de tall oil, synthétisés à partir du palmier à huile",
+        "en": "Industrial monocarboxylic fatty acids; acid oils from refining other than stearic acid, oleic acid and tall oil fatty acids, that have been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste"
+      ]
+    },
+    {
+      "cn": "ex 3823 70 00",
+      "level": "cn8",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Alcools gras industriels synthétisés à partir du palmier à huile",
+        "en": "Industrial fatty alcohols that have been synthesized using oil palm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 3824 99",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Autres produits chimiques et prépara tions des industries chimiques ou des industries connexes",
+        "en": "Other chemical products and preparations of the chemical or allied industries (including those consisting of mixtures of natural products), not elsewhere specified or included, that contain or have been made using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 3907 29",
+      "level": "subheading",
+      "commodity": "oil_palm",
+      "label": {
+        "fr": "Autres polyéthers sous formes primaires, à l’exclusion du méthylphosphonate de bis(polyoxyéthy lène), obtenus à partir du palmier à huile",
+        "en": "Other polyethers in primary forms, other than bis(polyoxyethylene) methylphosphonate, that have been made using oil palm"
+      },
+      "status": "added",
+      "effectiveFrom": "2027-12-30",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "medicinal"
+      ]
+    },
+    {
+      "cn": "ex 4001",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Caoutchouc naturel, balata, gutta-percha, guayule, chicle et gommes naturelles analogues, sous formes primaires ou en plaques, feuilles ou bandes",
+        "en": "Natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums, in primary forms or in plates, sheets or strip"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4005",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Caoutchouc mélangé, non vulcanisé, sous formes primaires ou en plaques, feuilles ou bandes",
+        "en": "Compounded rubber, unvulcanised, in primary forms or in plates, sheets or strip"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4006",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Caoutchouc non vulcanisé sous d’autres formes",
+        "en": "Unvulcanised rubber in other forms (e.g. rods, tubes and profile shapes) and articles (e.g. discs and rings)"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4007",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Fils et cordes de caoutchouc vulcanisé",
+        "en": "Vulcanised rubber thread and cord"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4008",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Plaques, feuilles, bandes, baguettes et profilés, en caoutchouc vulcanisé non durci",
+        "en": "Plates, sheets, strips, rods and profile shapes, of vulcanised rubber other than hard rubber"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4011",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Pneumatiques neufs, en caoutchouc",
+        "en": "New pneumatic tyres, of rubber"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4012 90 30",
+      "level": "cn8",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Bandes de roulement pour pneumatiques",
+        "en": "Tyre treads"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4013",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Chambres à air, en caoutchouc",
+        "en": "Inner tubes, of rubber"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4015",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Vêtements et accessoires du vêtement (y compris les gants, mitaines et moufles), en caoutchouc vulcanisé non durci, pour tous usages",
+        "en": "Articles of apparel and clothing accessories (including gloves, mittens and mitts), for all purposes, of vulcanised rubber other than hard rubber"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4017",
+      "level": "heading",
+      "commodity": "rubber",
+      "label": {
+        "fr": "Caoutchouc durci (par exemple, ébonite), sous toutes formes, y compris les déchets et débris; ouvrages en caoutchouc durci",
+        "en": "Hard rubber (e.g. ebonite) in all forms including waste and scrap; articles of hard rubber"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste",
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "1201 90 00",
+      "level": "cn8",
+      "commodity": "soy",
+      "label": {
+        "fr": "Fèves de soja, même concassées: autres",
+        "en": "Soya beans, whether or not broken: other"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "1208 10",
+      "level": "subheading",
+      "commodity": "soy",
+      "label": {
+        "fr": "Farine de fèves de soja",
+        "en": "Soya bean flour and meal"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "1507",
+      "level": "heading",
+      "commodity": "soy",
+      "label": {
+        "fr": "Huile de soja et ses fractions, même raffinées, mais non chimiquement modifiées",
+        "en": "Soya-bean oil and its fractions, whether or not refined, but not chemically modified"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "2304",
+      "level": "heading",
+      "commodity": "soy",
+      "label": {
+        "fr": "Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de pellets, de l’extraction de l’huile de soja",
+        "en": "Oilcake and other solid residues, whether or not ground or in the form of pellets, resulting from the extraction of soya-bean oil"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true
+    },
+    {
+      "cn": "ex 4401",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires; bois en plaquettes ou en particules; sciures, déchets et débris de bois, même agglomérés sous forme de bûches, briquettes, boulettes ou sous formes similaires",
+        "en": "Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste",
+        "packaging"
+      ]
+    },
+    {
+      "cn": "ex 4402",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Charbon de bois (y compris le charbon de coques ou de noix), même aggloméré",
+        "en": "Wood charcoal (including shell or nut charcoal), whether or not agglomerated"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4403",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois bruts, même écorcés, désaubiérés ou équarris",
+        "en": "Wood in the rough, whether or not stripped of bark or sapwood, or roughly squared"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4404",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois feuillards; échalas fendus; pieux et piquets en bois, appointés, non sciés longitudinalement; bois simplement dégrossis ou arrondis, mais non tournés ni courbés ni autrement travaillés, pour cannes, para pluies, manches d’outils ou similaires; bois en éclisses, lames, rubans et similaires",
+        "en": "Hoopwood; split poles; piles, pickets and stakes of wood, pointed but not sawn lengthwise; wooden sticks, roughly trimmed but not turned, bent or otherwise worked, suitable for the manufacture of walking sticks, umbrellas, tool handles or the like; chipwood and the like"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4405",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Laine de bois; farine de bois",
+        "en": "Wood wool; wood flour"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "packaging"
+      ]
+    },
+    {
+      "cn": "ex 4406",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Traverses en bois pour voies ferrées ou similaires",
+        "en": "Railway or tramway sleepers (cross-ties) of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4407",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois sciés ou dédossés longitudinale ment, tranchés ou déroulés, même rabotés, poncés ou collés par assemblage en bout, d’une épaisseur excédant 6 mm",
+        "en": "Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness exceeding 6 mm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4408",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Feuilles pour placage (y compris celles obtenues par tranchage de bois stratifié), feuilles pour contre-plaqués ou pour bois stratifiés similaires et autres bois, sciés longitudinalement, tranchés ou déroulés, même rabotés, poncés, assemblés bord à bord ou en bout, d’une épaisseur n’excédant pas 6 mm",
+        "en": "Sheets for veneering (including those obtained by slicing laminated wood), for plywood or for other similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness not exceeding 6 mm"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true
+    },
+    {
+      "cn": "ex 4409",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois (y compris les lames et frises à parquet, non assemblées) profilés (languetés, rainés, bouvetés, feuillurés, chanfreinés, joints en V, moulurés, arrondis ou similaires) tout au long d’une ou de plusieurs rives, faces ou bouts, même rabotés, poncés ou collés par assemblage en bout",
+        "en": "Wood (including strips and friezes for parquet flooring, not assembled) continuously shaped (tongued, grooved, rebated, chamfered, V-jointed, beaded, moulded, rounded or the like) along any of its edges, ends or faces, whether or not planed, sanded or end-jointed"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4410",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Panneaux de particules, panneaux dits «oriented strand board» (OSB) et panneaux similaires",
+        "en": "Particle board, oriented strand board (OSB) and similar board (for example, waferboard) of wood or other ligneous materials, whether or not agglomerated with resins or other organic binding substances"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4411",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Panneaux de fibres de bois ou d’autres matières ligneuses, même agglomérées avec des résines ou d’autres liants organiques",
+        "en": "Fibreboard of wood or other ligneous materials, whether or not bonded with resins or other organic substances"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4412",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois contreplaqués, bois plaqués et bois stratifiés similaires",
+        "en": "Plywood, veneered panels and similar laminated wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4413",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois dits «densifiés», en blocs, planches, lames ou profilés",
+        "en": "Densified wood, in blocks, plates, strips or profile shapes"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4414",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Cadres en bois pour tableaux, photogra phies, miroirs ou objets similaires",
+        "en": "Wooden frames for paintings, photographs, mirrors or similar objects"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4415",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Caisses, caissettes, cageots, cylindres et emballages similaires, en bois; tambours (tourets) pour câbles, en bois; palettes simples, palettes-caisses et autres plateaux de chargement, en bois; rehausses de palettes en bois",
+        "en": "Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums of wood; pallets, box pallets and other load boards, of wood; pallet collars of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand",
+        "packaging"
+      ]
+    },
+    {
+      "cn": "ex 4416",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Futailles, cuves, baquets et autres ouvrages de tonnellerie et leurs parties, en bois, y compris les merrains",
+        "en": "Casks, barrels, vats, tubs and other coopers’ products and parts thereof, of wood, including staves"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand",
+        "packaging"
+      ]
+    },
+    {
+      "cn": "ex 4417",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Outils, montures et manches d’outils, montures de brosses, manches de balais ou de brosses, en bois; formes, embauchoirs et tendeurs pour chaus sures, en bois",
+        "en": "Tools, tool bodies, tool handles, broom or brush bodies and handles, of wood; boot or shoe lasts and trees, of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4418",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Ouvrages de menuiserie et pièces de charpente pour construction, y compris les panneaux cellulaires, les panneaux assemblés pour revêtement de sol et les bardeaux (shingles et shakes), en bois",
+        "en": "Builders’ joinery and carpentry of wood, including cellular wood panels, assembled flooring panels, shingles and shakes"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4419",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Articles en bois pour la table ou la cuisine",
+        "en": "Tableware and kitchenware, of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4420",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Bois marquetés et bois incrustés; coffrets, écrins et étuis pour bijouterie ou orfèvrerie et ouvrages similaires, en bois; statuettes et autres objets d’ornement, en bois; articles d’ameublement en bois ne relevant pas du chapitre 94",
+        "en": "Wood marquetry and inlaid wood; caskets and cases for jewellery or cutlery, and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling in Chapter 94"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 4421",
+      "level": "heading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Autres ouvrages en bois",
+        "en": "Other articles of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 47",
+      "level": "chapter",
+      "commodity": "wood",
+      "label": {
+        "fr": "Pâtes de bois",
+        "en": "Pulp of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand",
+        "waste"
+      ]
+    },
+    {
+      "cn": "ex 48",
+      "level": "chapter",
+      "commodity": "wood",
+      "label": {
+        "fr": "Papiers et cartons: ouvrages en pâte de cellulose, en papier ou en carton",
+        "en": "Paper and Paperboard: Articles of paper pulp, of paper or of paperboard"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "waste",
+        "second_hand",
+        "packaging"
+      ]
+    },
+    {
+      "cn": "ex 9401 31 00",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Sièges pivotants ajustables en hauteur, en bois",
+        "en": "Swivel seats with variable height adjustment, of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9401 41 00",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Sièges autres que le matériel de camping ou de jardin, transformables en lits, en bois",
+        "en": "Seats other than garden seats or camping equipment, convertible into beds, of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9401 61 00",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Autres sièges, avec bâti en bois, rembourrés",
+        "en": "Other seats, with wooden frames, upholstered"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9401 69 00",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Autres sièges, avec bâti en bois, autres que rembourrés",
+        "en": "Other seats, with wooden frames, other than upholstered"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9401 80 00",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Autres sièges, en bois",
+        "en": "Other seats, of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9401 91 90",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Autres parties de sièges, en bois",
+        "en": "Other parts of seats, of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9403 30",
+      "level": "subheading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Meubles en bois et leurs parties",
+        "en": "Wooden furniture, and parts thereof"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9403 40",
+      "level": "subheading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Meubles en bois et leurs parties",
+        "en": "Wooden furniture, and parts thereof"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9403 50",
+      "level": "subheading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Meubles en bois et leurs parties",
+        "en": "Wooden furniture, and parts thereof"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9403 60",
+      "level": "subheading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Meubles en bois et leurs parties",
+        "en": "Wooden furniture, and parts thereof"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9403 91",
+      "level": "subheading",
+      "commodity": "wood",
+      "label": {
+        "fr": "Meubles en bois et leurs parties",
+        "en": "Wooden furniture, and parts thereof"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "ex 9406 10 00",
+      "level": "cn8",
+      "commodity": "wood",
+      "label": {
+        "fr": "Constructions préfabriquées en bois",
+        "en": "Prefabricated buildings of wood"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2023-06-29",
+      "source": "Règlement (UE) 2023/1115, annexe I, version consolidée du 18.09.2026 (texte M3 = règlement délégué (UE) 2026/2102)",
+      "verified": true,
+      "partial": true,
+      "exemptionHints": [
+        "second_hand"
+      ]
+    },
+    {
+      "cn": "4101",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Cuirs et peaux bruts de bovins (frais, ou salés, séchés, chaulés, picklés ou autrement conservés, mais non tannés ni parcheminés ni autrement préparés), même épilés ou refendus (retiré par le règlement délégué (UE) 2026/2102)",
+        "en": "Raw hides and skins of bovine animals (removed by 2026/2102)"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2024-12-30",
+      "effectiveTo": "2026-09-18",
+      "source": "Règlement délégué (UE) 2026/2102 : lignes ex 4101, ex 4104, ex 4107 absentes de l'annexe I consolidée au 18.09.2026 (JO L du 17.9.2026)",
+      "verified": true
+    },
+    {
+      "cn": "4101",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Cuirs et peaux bruts de bovins (frais, ou salés, séchés, chaulés, picklés ou autrement conservés, mais non tannés ni parcheminés ni autrement préparés), même épilés ou refendus (retiré par le règlement délégué (UE) 2026/2102)",
+        "en": "Raw hides and skins of bovine animals (removed by 2026/2102)"
+      },
+      "status": "removed",
+      "effectiveFrom": "2026-09-18",
+      "source": "Règlement délégué (UE) 2026/2102 : lignes ex 4101, ex 4104, ex 4107 absentes de l'annexe I consolidée au 18.09.2026 (JO L du 17.9.2026)",
+      "verified": true
+    },
+    {
+      "cn": "4104",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Cuirs et peaux tannés ou en croûte de bovins, épilés, même refendus, mais non autrement préparés (retiré par le règlement délégué (UE) 2026/2102)",
+        "en": "Tanned or crust hides and skins of bovine animals (removed by 2026/2102)"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2024-12-30",
+      "effectiveTo": "2026-09-18",
+      "source": "Règlement délégué (UE) 2026/2102 : lignes ex 4101, ex 4104, ex 4107 absentes de l'annexe I consolidée au 18.09.2026 (JO L du 17.9.2026)",
+      "verified": true
+    },
+    {
+      "cn": "4104",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Cuirs et peaux tannés ou en croûte de bovins, épilés, même refendus, mais non autrement préparés (retiré par le règlement délégué (UE) 2026/2102)",
+        "en": "Tanned or crust hides and skins of bovine animals (removed by 2026/2102)"
+      },
+      "status": "removed",
+      "effectiveFrom": "2026-09-18",
+      "source": "Règlement délégué (UE) 2026/2102 : lignes ex 4101, ex 4104, ex 4107 absentes de l'annexe I consolidée au 18.09.2026 (JO L du 17.9.2026)",
+      "verified": true
+    },
+    {
+      "cn": "4107",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Cuirs de bovins, préparés après tannage ou après dessèchement et cuirs et peaux parcheminés, épilés, même refendus, autres que ceux du no 4114 (retiré par le règlement délégué (UE) 2026/2102)",
+        "en": "Leather of bovine animals, prepared after tanning (removed by 2026/2102)"
+      },
+      "status": "in_scope",
+      "effectiveFrom": "2024-12-30",
+      "effectiveTo": "2026-09-18",
+      "source": "Règlement délégué (UE) 2026/2102 : lignes ex 4101, ex 4104, ex 4107 absentes de l'annexe I consolidée au 18.09.2026 (JO L du 17.9.2026)",
+      "verified": true
+    },
+    {
+      "cn": "4107",
+      "level": "heading",
+      "commodity": "cattle",
+      "label": {
+        "fr": "Cuirs de bovins, préparés après tannage ou après dessèchement et cuirs et peaux parcheminés, épilés, même refendus, autres que ceux du no 4114 (retiré par le règlement délégué (UE) 2026/2102)",
+        "en": "Leather of bovine animals, prepared after tanning (removed by 2026/2102)"
+      },
+      "status": "removed",
+      "effectiveFrom": "2026-09-18",
+      "source": "Règlement délégué (UE) 2026/2102 : lignes ex 4101, ex 4104, ex 4107 absentes de l'annexe I consolidée au 18.09.2026 (JO L du 17.9.2026)",
+      "verified": true
+    }
+  ]
+}

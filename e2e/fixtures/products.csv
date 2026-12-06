@@ -1,0 +1,23 @@
+sku,label,cn
+CHOC-001,Chocolat noir 70%,1806
+CHOC-002,Tablette chocolat au lait,1806 31 00
+COCOA-001,Fèves de cacao brutes,1801
+COFFEE-001,Café torréfié,0901
+COFFEE-002,Café soluble,2101 11
+PALM-001,Huile de palme raffinée,1511
+PALM-002,Graisses végétales hydrogénées,1516 20
+SOY-001,Tourteau de soja,2304
+SOY-002,Graines de soja,1201
+WOOD-001,Planches de chêne,4407
+WOOD-002,Charbon de bois,4402
+LEATHER-001,Cuir brut bovin,4101
+LEATHER-002,Cuir tanné,4104
+TOY-001,Jouet en plastique,9503
+TOY-002,Peluche au chocolat,9503
+NOCN-001,Chocolat artisanal,
+NOCN-002,Produit divers,
+BAD-001,Code mal formé,18A6
+BAD-002,Code trop court,18
+CATTLE-001,Viande bovine fraîche,0201
+CATTLE-002,Langue de bœuf congelée,0206 21 00
+RUBBER-001,Caoutchouc naturel,4001

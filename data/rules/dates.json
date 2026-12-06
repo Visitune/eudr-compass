@@ -1,0 +1,70 @@
+{
+  "version": "2.1.2",
+  "effectiveFrom": "2026-12-06",
+  "source": "Article 38 du règlement (UE) 2023/1115 tel que remplacé par le règlement (UE) 2025/2650",
+  "verified": true,
+  "retrievedAt": "2026-12-06",
+  "default": "2026-12-30",
+  "deferred": "2027-06-30",
+  "addedProducts": "2027-12-30",
+  "eutrEnd": "2029-12-31",
+  "notes": {
+    "fr": "Le report au 30/06/2027 ne vise que les opérateurs personnes physiques ou micro/petites entreprises établies comme telles au 31/12/2024, hors produits de l'annexe du règlement (UE) 995/2010. Les opérateurs en aval et les négociants appliquent le 30/12/2026 quelle que soit leur taille.",
+    "en": "The deferral to 30/06/2027 only covers operators that are natural persons or micro/small undertakings established as such by 31/12/2024, excluding products listed in the Annex to Regulation (EU) 995/2010. Downstream operators and traders apply 30/12/2026 whatever their size."
+  },
+  "eutrProxy": {
+    "verified": false,
+    "todo": "Sans code NC exploitable, le bois est supposé figurer à l'annexe du règlement (UE) 995/2010 (hypothèse prudente). Avec un code NC, la liste eutrAnnex (vérifiée) est utilisée."
+  },
+  "transition": {
+    "source": "Art. 37(2) et (3) du règlement (UE) 2023/1115 tel que remplacé par le règlement (UE) 2025/2650",
+    "producedBefore": "2023-06-29",
+    "placedFrom": "2026-12-30",
+    "art3From": "2029-12-31"
+  },
+  "eutrAnnex": {
+    "verified": true,
+    "source": "Annexe du règlement (UE) n° 995/2010, JO L 295 du 12.11.2010, p. 33-34 (sources-legales/CELEX_32010R0995_FR_TXT.pdf)",
+    "retrievedAt": "2026-12-06",
+    "cnPrefixes": [
+      "4401",
+      "4403",
+      "4406",
+      "4407",
+      "4408",
+      "4409",
+      "4410",
+      "4411",
+      "4412",
+      "44130000",
+      "441400",
+      "4415",
+      "44160000",
+      "4418",
+      "47",
+      "48",
+      "940330",
+      "940340",
+      "94035000",
+      "940360",
+      "94039030",
+      "94060020"
+    ],
+    "caveats": [
+      "4415 : hors matériaux d'emballage utilisés exclusivement pour soutenir, protéger ou porter un autre produit mis sur le marché",
+      "Chapitres 47 et 48 : hors produits à base de bambou et produits de récupération (déchets et rebuts)"
+    ],
+    "notCovered": [
+      "4402",
+      "4404",
+      "4405",
+      "4417",
+      "4419",
+      "4420",
+      "4421",
+      "9401",
+      "940391",
+      "940610"
+    ]
+  }
+}

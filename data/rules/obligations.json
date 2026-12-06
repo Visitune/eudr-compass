@@ -1,0 +1,590 @@
+{
+  "version": "2.1.2",
+  "effectiveFrom": "2026-12-06",
+  "source": "PRD §7.3 ; règlement (UE) 2023/1115 modifié par le règlement (UE) 2025/2650",
+  "verified": false,
+  "todo": "Catalogue à faire relire par un juriste ; les conditions d'application sont évaluées par le moteur.",
+  "obligations": [
+    {
+      "id": "OBL_DD_SYSTEM",
+      "label": {
+        "fr": "Système de diligence raisonnée et revue annuelle",
+        "en": "Due diligence system and annual review"
+      },
+      "description": {
+        "fr": "Mettre en place un système de diligence raisonnée et le réexaminer au moins une fois par an.",
+        "en": "Set up a due diligence system and review it at least once a year."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 12",
+        "ref": "2023/1115 art. 12",
+        "verified": true
+      },
+      "citations": [
+        "ART12"
+      ],
+      "deliverables": [
+        {
+          "fr": "Cadre écrit de procédures et de mesures de diligence raisonnée (système de diligence)",
+          "en": "Written framework of due diligence procedures and measures (due diligence system)"
+        },
+        {
+          "fr": "Preuve de la revue annuelle du système et registre de ses mises à jour (conservé 5 ans)",
+          "en": "Evidence of the annual review of the system and a record of its updates (kept 5 years)"
+        }
+      ]
+    },
+    {
+      "id": "OBL_PUBLIC_REPORT",
+      "label": {
+        "fr": "Rapport public annuel sur le système de diligence",
+        "en": "Annual public report on the due diligence system"
+      },
+      "description": {
+        "fr": "Publier chaque année un rapport sur le système de diligence (opérateurs non-PME, hors personnes physiques).",
+        "en": "Publish an annual report on the due diligence system (non-SME operators, excluding natural persons)."
+      },
+      "appliesTo": [
+        "operator"
+      ],
+      "condition": "non_pme",
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 12(3)",
+        "ref": "2023/1115 art. 12(3)",
+        "verified": true
+      },
+      "citations": [
+        "ART12"
+      ],
+      "deliverables": [
+        {
+          "fr": "Rapport annuel public : résumé des informations de l'art. 9(1) a), b), c) ; conclusions de l'évaluation des risques et mesures prises ; informations et éléments probants utilisés",
+          "en": "Annual public report: summary of Art. 9(1)(a), (b), (c) information; risk assessment conclusions and measures taken; information and evidence used"
+        },
+        {
+          "fr": "Le cas échéant : description de la consultation des populations autochtones, communautés locales et autres titulaires de droits fonciers coutumiers",
+          "en": "Where relevant: description of the consultation of indigenous peoples, local communities and other customary tenure rights holders"
+        }
+      ]
+    },
+    {
+      "id": "OBL_COLLECT_INFO",
+      "label": {
+        "fr": "Collecte des informations de diligence",
+        "en": "Collect due diligence information"
+      },
+      "description": {
+        "fr": "Collecter produit, quantité, pays et géolocalisation des parcelles, date de production et preuves de légalité.",
+        "en": "Collect product, quantity, country and plot geolocation, date of production and legality evidence."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 9",
+        "ref": "2023/1115 art. 9",
+        "verified": true
+      },
+      "citations": [
+        "ART9"
+      ],
+      "deliverables": [
+        {
+          "fr": "Description du produit : nom commercial, type, liste des produits de base ou produits contenus ou utilisés pour le fabriquer (bois : nom commun et nom scientifique complet des essences)",
+          "en": "Product description: trade name, type, list of commodities or products contained or used to make it (timber: common name and full scientific name of species)"
+        },
+        {
+          "fr": "Quantité par produit : kg de masse nette (et unité supplémentaire de la nomenclature douanière), ou masse/volume/nombre d'articles dans les autres cas",
+          "en": "Quantity per product: kg net mass (and supplementary unit of the customs nomenclature), or mass/volume/number of items otherwise"
+        },
+        {
+          "fr": "Pays de production (et parties du pays le cas échéant) ; date ou période de production",
+          "en": "Country of production (and parts of the country where relevant); date or period of production"
+        },
+        {
+          "fr": "Géolocalisation de toutes les parcelles de production (de tous les établissements pour les bovins)",
+          "en": "Geolocation of all plots of production (of all establishments for cattle)"
+        },
+        {
+          "fr": "Nom, adresse postale et e-mail des fournisseurs et des clients directs",
+          "en": "Name, postal address and e-mail of direct suppliers and customers"
+        },
+        {
+          "fr": "Éléments suffisamment concluants et vérifiables attestant : zéro déforestation, et production conforme à la législation du pays de production (y compris les droits d'usage de la zone)",
+          "en": "Sufficiently conclusive and verifiable evidence of: zero deforestation, and production in line with the legislation of the country of production (including land-use rights)"
+        }
+      ]
+    },
+    {
+      "id": "OBL_RISK_ASSESS",
+      "label": {
+        "fr": "Évaluation des risques",
+        "en": "Risk assessment"
+      },
+      "description": {
+        "fr": "Évaluer le risque de non-conformité (pays, produit, chaîne d'approvisionnement, complexité).",
+        "en": "Assess the risk of non-compliance (country, commodity, supply chain, complexity)."
+      },
+      "appliesTo": [
+        "operator"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 10",
+        "ref": "2023/1115 art. 10",
+        "verified": true
+      },
+      "citations": [
+        "ART10"
+      ],
+      "deliverables": [
+        {
+          "fr": "Évaluation des risques documentée : conclusions, informations et éléments probants utilisés (reprises dans le rapport public pour les non-PME)",
+          "en": "Documented risk assessment: conclusions, information and evidence used (reflected in the public report for non-SMEs)"
+        }
+      ]
+    },
+    {
+      "id": "OBL_MITIGATE",
+      "label": {
+        "fr": "Atténuation des risques",
+        "en": "Risk mitigation"
+      },
+      "description": {
+        "fr": "Mettre en œuvre des mesures d'atténuation jusqu'à un risque négligeable.",
+        "en": "Implement mitigation measures until the risk is negligible."
+      },
+      "appliesTo": [
+        "operator"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 10",
+        "ref": "2023/1115 art. 10",
+        "verified": true
+      },
+      "citations": [
+        "ART11"
+      ],
+      "deliverables": [
+        {
+          "fr": "Description des mesures d'atténuation prises (reprises dans le rapport public pour les non-PME)",
+          "en": "Description of the mitigation measures taken (reflected in the public report for non-SMEs)"
+        }
+      ]
+    },
+    {
+      "id": "OBL_SIMPLIFIED_DD",
+      "label": {
+        "fr": "Diligence allégée (matières premières de pays à faible risque)",
+        "en": "Simplified due diligence (low-risk country commodities)"
+      },
+      "description": {
+        "fr": "Lorsque toutes les matières premières proviennent de pays classés à faible risque, les articles 10 et 11 ne s'appliquent pas ; contrôler le risque de contournement ou de mélange.",
+        "en": "Where all commodities come from low-risk countries, Articles 10 and 11 do not apply; check the risk of circumvention or mixing."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 13",
+        "ref": "2023/1115 art. 13",
+        "verified": true
+      },
+      "citations": [
+        "ART13"
+      ]
+    },
+    {
+      "id": "OBL_DDS_SUBMIT",
+      "label": {
+        "fr": "Dépôt de la déclaration de diligence (DDS)",
+        "en": "Submit the due diligence statement (DDS)"
+      },
+      "description": {
+        "fr": "Déposer une DDS avant la mise sur le marché ou l'exportation et conserver le numéro de référence.",
+        "en": "Submit a DDS before placing on the market or exporting and keep the reference number."
+      },
+      "appliesTo": [
+        "operator"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4 et 33",
+        "ref": "2023/1115 art. 4, 33",
+        "verified": true
+      },
+      "citations": [
+        "ART4",
+        "ART33_2",
+        "IMPL_3084"
+      ],
+      "deliverables": [
+        {
+          "fr": "Déclaration de diligence raisonnée (DDS) déposée avant la mise sur le marché ou l'exportation : informations de l'annexe II et déclaration d'avoir exercé la diligence avec un risque nul ou négligeable",
+          "en": "Due diligence statement (DDS) submitted before placing on the market or exporting: Annex II information and a statement that due diligence was exercised with no or only negligible risk"
+        },
+        {
+          "fr": "Registre des DDS déposées, conservé 5 ans à compter du dépôt",
+          "en": "Register of submitted DDSs, kept 5 years from submission"
+        }
+      ]
+    },
+    {
+      "id": "OBL_PASS_REF",
+      "label": {
+        "fr": "Transmettre le numéro de référence",
+        "en": "Pass on the reference number"
+      },
+      "description": {
+        "fr": "Transmettre le numéro de référence de la DDS (ou l'identifiant de déclaration simplifiée) aux opérateurs en aval et aux négociants.",
+        "en": "Pass the DDS reference number (or simplified declaration identifier) to downstream operators and traders."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4(7)",
+        "ref": "2023/1115 art. 4(7)",
+        "verified": true
+      },
+      "citations": [
+        "ART4",
+        "IMPL_3084"
+      ],
+      "deliverables": [
+        {
+          "fr": "Numéro de référence de la DDS (ou identifiant de déclaration) à communiquer aux opérateurs en aval et aux négociants",
+          "en": "DDS reference number (or declaration identifier) to communicate to downstream operators and traders"
+        }
+      ]
+    },
+    {
+      "id": "OBL_SIMPLIFIED_DECL",
+      "label": {
+        "fr": "Déclaration simplifiée unique",
+        "en": "Single simplified declaration"
+      },
+      "description": {
+        "fr": "Déposer une déclaration simplifiée unique (informations de l'annexe III) et obtenir un identifiant ; la géolocalisation peut être remplacée par l'adresse postale ; exemption si les données existent déjà dans une base nationale (art. 4a(4)).",
+        "en": "File a single simplified declaration (Annex III information) and obtain an identifier; geolocation may be replaced by a postal address; exemption where data already exist in a national database (Art. 4a(4))."
+      },
+      "appliesTo": [
+        "operator_simplified"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4a et annexe III",
+        "ref": "2023/1115 art. 4a, annex III",
+        "verified": true
+      },
+      "citations": [
+        "ART4A",
+        "ANNEXE_III",
+        "IMPL_1565"
+      ],
+      "deliverables": [
+        {
+          "fr": "Déclaration unique simplifiée : nom et adresse, EORI en cas d'entrée ou de sortie du marché",
+          "en": "Single simplified declaration: name and address, EORI when entering or leaving the market"
+        },
+        {
+          "fr": "Code du système harmonisé, description en texte libre, nom commercial et quantité annuelle estimée (masse nette)",
+          "en": "Harmonised System code, free-text description, trade name and estimated annual quantity (net mass)"
+        },
+        {
+          "fr": "Pays de production et géolocalisation (ou adresse postale) de toutes les parcelles ; tous les établissements pour les bovins",
+          "en": "Country of production and geolocation (or postal address) of all plots; all establishments for cattle"
+        },
+        {
+          "fr": "Mention de certification prévue au point 4 de l'annexe III",
+          "en": "Certification statement provided for in Annex III, point 4"
+        }
+      ]
+    },
+    {
+      "id": "OBL_COLLECT_PARTNERS",
+      "label": {
+        "fr": "Collecter les coordonnées des partenaires",
+        "en": "Collect partner details"
+      },
+      "description": {
+        "fr": "Collecter et conserver les coordonnées des fournisseurs directs et des clients directs (condition préalable à la mise sur le marché, art. 5(1)).",
+        "en": "Collect and keep the details of direct suppliers and direct customers (precondition for placing on the market, Art. 5(1))."
+      },
+      "appliesTo": [
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 5(1) et 5(3)",
+        "ref": "2023/1115 art. 5(1), 5(3)",
+        "verified": true
+      },
+      "citations": [
+        "ART5"
+      ],
+      "deliverables": [
+        {
+          "fr": "Fournisseurs : nom, raison sociale ou marque, adresse postale, e-mail et site internet le cas échéant ; si le fournisseur est un opérateur : numéros de référence des DDS ou identifiants",
+          "en": "Suppliers: name, trade name or trademark, postal address, e-mail and website where applicable; if the supplier is an operator: DDS reference numbers or identifiers"
+        },
+        {
+          "fr": "Clients en aval : mêmes coordonnées (nom, adresse postale, e-mail, site internet le cas échéant)",
+          "en": "Downstream customers: same details (name, postal address, e-mail, website where applicable)"
+        }
+      ]
+    },
+    {
+      "id": "OBL_COLLECT_REF",
+      "label": {
+        "fr": "Conserver les références reçues (premier aval)",
+        "en": "Keep received references (first downstream)"
+      },
+      "description": {
+        "fr": "Si vous êtes le premier opérateur ou négociant en aval : conserver les numéros de référence ou identifiants reçus (obligation passive, c'est l'amont qui transmet).",
+        "en": "If you are the first downstream operator or trader: keep the reference numbers or identifiers received (passive obligation, upstream passes them on)."
+      },
+      "appliesTo": [
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": "first_downstream",
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 5(3)",
+        "ref": "2023/1115 art. 5(3)",
+        "verified": true
+      },
+      "citations": [
+        "ART5"
+      ]
+    },
+    {
+      "id": "OBL_INFORM_AUTHORITY",
+      "label": {
+        "fr": "Informer les autorités et les acheteurs",
+        "en": "Inform authorities and buyers"
+      },
+      "description": {
+        "fr": "Informer immédiatement les autorités compétentes et, le cas échéant, les acheteurs en cas d'information nouvelle ou de préoccupation fondée.",
+        "en": "Immediately inform competent authorities and, where relevant, buyers of new information or substantiated concerns."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4(5)",
+        "ref": "2023/1115 art. 4(5)",
+        "verified": true
+      },
+      "citations": [
+        "ART4"
+      ]
+    },
+    {
+      "id": "OBL_ACT_ON_CONCERN",
+      "label": {
+        "fr": "Agir en cas de préoccupation fondée",
+        "en": "Act on substantiated concerns"
+      },
+      "description": {
+        "fr": "Informer les autorités et les clients en cas d'information nouvelle ou de préoccupation fondée.",
+        "en": "Inform authorities and customers of new information or substantiated concerns."
+      },
+      "appliesTo": [
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 5(5)",
+        "ref": "2023/1115 art. 5(5)",
+        "verified": true
+      },
+      "citations": [
+        "ART5"
+      ]
+    },
+    {
+      "id": "OBL_VERIFY_DD_CONCERN",
+      "label": {
+        "fr": "Vérifier la diligence en cas de préoccupation (non-PME)",
+        "en": "Check due diligence on concern (non-SME)"
+      },
+      "description": {
+        "fr": "Non-PME : vérifier que la diligence a été exercée et ne pas mettre sur le marché en cas de risque non négligeable.",
+        "en": "Non-SME: verify that due diligence was carried out and do not place on the market where the risk is not negligible."
+      },
+      "appliesTo": [
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": "non_pme",
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 5(6)",
+        "ref": "2023/1115 art. 5(6)",
+        "verified": true
+      },
+      "citations": [
+        "ART5"
+      ]
+    },
+    {
+      "id": "OBL_ASSIST_CHECKS",
+      "label": {
+        "fr": "Assister les contrôles des autorités",
+        "en": "Assist authority checks"
+      },
+      "description": {
+        "fr": "Fournir toute l'assistance nécessaire aux contrôles des autorités compétentes.",
+        "en": "Provide all necessary assistance to competent authority checks."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified",
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4(6) et 5(7)",
+        "ref": "2023/1115 art. 4(6), 5(7)",
+        "verified": true
+      },
+      "citations": [
+        "ART4",
+        "ART5"
+      ]
+    },
+    {
+      "id": "OBL_NO_NONCOMPLIANT",
+      "label": {
+        "fr": "Ne pas mettre sur le marché un produit non conforme",
+        "en": "Do not place non-compliant products on the market"
+      },
+      "description": {
+        "fr": "Interdiction de mise sur le marché ou d'exportation de produits non conformes.",
+        "en": "Prohibition on placing non-compliant products on the market or exporting them."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified",
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 3 et 4(2)",
+        "ref": "2023/1115 art. 3, 4(2)",
+        "verified": true
+      },
+      "citations": [
+        "ART3",
+        "ART4",
+        "ART5"
+      ]
+    },
+    {
+      "id": "OBL_REGISTER_IS",
+      "label": {
+        "fr": "S'enregistrer dans le système d'information",
+        "en": "Register in the information system"
+      },
+      "description": {
+        "fr": "Opérateurs : enregistrement obligatoire. Opérateurs en aval et négociants : seulement s'ils ne sont pas des PME.",
+        "en": "Operators: mandatory registration. Downstream operators and traders: only if not SMEs."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified",
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 5(2) et 33",
+        "ref": "2023/1115 art. 5(2), 33",
+        "verified": true
+      },
+      "citations": [
+        "ART33_2",
+        "ART5"
+      ]
+    },
+    {
+      "id": "OBL_RETAIN_5Y",
+      "label": {
+        "fr": "Conserver les informations 5 ans",
+        "en": "Keep information for 5 years"
+      },
+      "description": {
+        "fr": "Conserver les informations et références pendant au moins cinq ans.",
+        "en": "Keep information and references for at least five years."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified",
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4(3), 5(4) et 12(5)",
+        "ref": "2023/1115 art. 4(3), 5(4), 12(5)",
+        "verified": true
+      },
+      "citations": [
+        "ART4",
+        "ART5",
+        "ART12"
+      ],
+      "deliverables": [
+        {
+          "fr": "Dossier de conservation des informations, documents et registres, accessible aux autorités sur demande (au moins 5 ans)",
+          "en": "Retention file of information, documents and records, available to authorities on request (at least 5 years)"
+        }
+      ]
+    },
+    {
+      "id": "OBL_COOPERATE_AUTH",
+      "label": {
+        "fr": "Coopérer avec les autorités compétentes",
+        "en": "Cooperate with competent authorities"
+      },
+      "description": {
+        "fr": "Fournir les informations aux autorités compétentes sur demande.",
+        "en": "Provide information to competent authorities on request."
+      },
+      "appliesTo": [
+        "operator",
+        "operator_simplified",
+        "downstream_operator",
+        "trader"
+      ],
+      "condition": null,
+      "legalRef": {
+        "label": "Règlement (UE) 2023/1115, art. 4(6), 5(4) et 5(7)",
+        "ref": "2023/1115 art. 4(6), 5(4), 5(7)",
+        "verified": true
+      },
+      "citations": [
+        "ART4",
+        "ART5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "version": "2.1.2",
+  "effectiveFrom": "2026-12-06",
+  "source": "PRD §7.5 ; articles 2(15a), 4, 4a, 5, 6, 7 et 13 du règlement (UE) 2023/1115 modifié par le règlement (UE) 2025/2650",
+  "verified": false,
+  "todo": "Jeu de règles dérivé du PRD, à faire relire par un juriste. Le moteur est déterministe et versionné.",
+  "legalRefs": [
+    {
+      "label": "Règlement (UE) 2023/1115, art. 4 et 5",
+      "ref": "2023/1115 art. 4-5",
+      "verified": true
+    },
+    {
+      "label": "Règlement (UE) 2025/2650, art. 2(15a) et (15b)",
+      "ref": "2025/2650 art. 2",
+      "verified": true
+    },
+    {
+      "label": "Règlement (UE) 2023/1115, art. 6 et 7 (représentant et opérateur réputé)",
+      "ref": "2023/1115 art. 6-7",
+      "verified": true
+    },
+    {
+      "label": "Règlement (UE) 2023/1115, art. 13 (diligence simplifiée)",
+      "ref": "2023/1115 art. 13",
+      "verified": true
+    },
+    {
+      "label": "Règlement (UE) 2023/1115, art. 38 (dates d'application)",
+      "ref": "2023/1115 art. 38",
+      "verified": true
+    }
+  ],
+  "rules": [
+    {
+      "id": "R00",
+      "when": {
+        "all": [
+          {
+            "field": "productScope",
+            "op": "eq",
+            "value": "out_of_scope"
+          },
+          {
+            "field": "addedProduct",
+            "op": "eq",
+            "value": false
+          }
+        ]
+      },
+      "then": {
+        "role": "out_of_scope"
+      }
+    },
+    {
+      "id": "R10",
+      "when": {
+        "all": [
+          {
+            "field": "establishment",
+            "op": "eq",
+            "value": "non_eu"
+          },
+          {
+            "field": "activity",
+            "op": "in",
+            "value": [
+              "first_placing",
+              "export_first"
+            ]
+          }
+        ]
+      },
+      "then": {
+        "role": "to_verify",
+        "warnings": [
+          "W_NON_EU_ART7"
+        ]
+      }
+    },
+    {
+      "id": "R20",
+      "when": {
+        "all": [
+          {
+            "field": "activity",
+            "op": "eq",
+            "value": "primary_production"
+          },
+          {
+            "field": "producesOwnCommodity",
+            "op": "eq",
+            "value": "yes"
+          },
+          {
+            "field": "originRisk",
+            "op": "eq",
+            "value": "all_low"
+          },
+          {
+            "field": "establishmentRisk",
+            "op": "eq",
+            "value": "low"
+          }
+        ],
+        "any": [
+          {
+            "field": "size",
+            "op": "in",
+            "value": [
+              "micro",
+              "small"
+            ]
+          },
+          {
+            "field": "isNaturalPerson",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "then": {
+        "role": "operator_simplified"
+      }
+    },
+    {
+      "id": "R11",
+      "when": {
+        "all": [
+          {
+            "field": "establishment",
+            "op": "eq",
+            "value": "non_eu"
+          },
+          {
+            "field": "activity",
+            "op": "eq",
+            "value": "primary_production"
+          }
+        ]
+      },
+      "then": {
+        "role": "to_verify",
+        "warnings": [
+          "W_NON_EU_PRODUCER"
+        ]
+      }
+    },
+    {
+      "id": "R21",
+      "when": {
+        "all": [
+          {
+            "field": "activity",
+            "op": "eq",
+            "value": "primary_production"
+          }
+        ]
+      },
+      "then": {
+        "role": "operator",
+        "warningsIf": {
+          "field": "size",
+          "op": "in",
+          "value": [
+            "micro",
+            "small"
+          ],
+          "warning": "W_SIMPLIFIED_NOT_ELIGIBLE"
+        }
+      }
+    },
+    {
+      "id": "R29",
+      "when": {
+        "all": [
+          {
+            "field": "activity",
+            "op": "eq",
+            "value": "export_first"
+          },
+          {
+            "field": "exportProductAlreadyCovered",
+            "op": "eq",
+            "value": "yes"
+          }
+        ]
+      },
+      "then": {
+        "role": "downstream_operator",
+        "warnings": [
+          "W_EXPORT_COVERED"
+        ]
+      }
+    },
+    {
+      "id": "R30",
+      "when": {
+        "all": [
+          {
+            "field": "activity",
+            "op": "in",
+            "value": [
+              "first_placing",
+              "export_first"
+            ]
+          }
+        ]
+      },
+      "then": {
+        "role": "operator"
+      }
+    },
+    {
+      "id": "R40",
+      "when": {
+        "all": [
+          {
+            "field": "activity",
+            "op": "eq",
+            "value": "downstream_processing"
+          }
+        ]
+      },
+      "then": {
+        "role": "downstream_operator"
+      }
+    },
+    {
+      "id": "R50",
+      "when": {
+        "all": [
+          {
+            "field": "activity",
+            "op": "eq",
+            "value": "trading"
+          }
+        ]
+      },
+      "then": {
+        "role": "trader"
+      }
+    }
+  ],
+  "postProcessing": [
+    "attachObligationsByRole",
+    "computeApplicationDate",
+    "setRegistrationFlag",
+    "addWarningIfProductScopeToVerify",
+    "addWarningIfSupplierUpstreamUnknownForFirstDownstream",
+    "addBlockingWarningIfKnownOperatorWithoutReference",
+    "addEutrTransitionWarningIfWood",
+    "addWarningTransitionStockForDownstream",
+    "addWarningIfRulesUnverified"
+  ]
+}

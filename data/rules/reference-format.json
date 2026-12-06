@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "source": "Format interne paramétrable (le règlement n'impose pas de format dans le PRD)",
+  "verified": false,
+  "todo": "Confirmer le format réel des numéros de référence DDS et des identifiants de déclaration simplifiée produits par le système d'information de la Commission.",
+  "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{5,127}$",
+  "description": {
+    "fr": "Champ texte libre, motif de validation configurable. Aucune conclusion de conformité ne repose sur ce motif.",
+    "en": "Free text field, configurable validation pattern. No compliance conclusion relies on this pattern."
+  }
+}

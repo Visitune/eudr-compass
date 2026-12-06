@@ -1,0 +1,51 @@
+{
+  "version": "2026.12.06-seed",
+  "source": "Dictionnaire interne d'aide à la détection (non juridique)",
+  "retrievedAt": "2026-12-06",
+  "verified": false,
+  "todo": "Dictionnaire de signaux à enrichir et à valider par l'équipe qualité. Il déclenche une vérification, il ne conclut jamais.",
+  "signals": [
+    {
+      "id": "palme",
+      "commodity": "oil_palm",
+      "terms": ["huile de palme", "palm oil", "palmiste", "palm kernel", "stéarine de palme", "oléine de palme", "glycérine", "glycérol", "e471", "e472", "e476", "polysorbate"],
+      "note": { "fr": "L'origine végétale d'un glycérol ou d'un émulsifiant peut être palme, colza, soja ou autre : trancher par le code NC.", "en": "The botanical origin of glycerol or an emulsifier may be palm, rapeseed, soy or other: decide with the CN code." }
+    },
+    {
+      "id": "cacao",
+      "commodity": "cocoa",
+      "terms": ["cacao", "cocoa", "chocolat", "chocolate", "beurre de cacao", "cocoa butter", "pâte de cacao", "cocoa mass", "masse de cacao"],
+      "note": { "fr": "Le chocolat et les préparations contenant du cacao relèvent du chapitre 18.", "en": "Chocolate and cocoa-containing preparations fall under chapter 18." }
+    },
+    {
+      "id": "cafe",
+      "commodity": "coffee",
+      "terms": ["café", "coffee", "café soluble", "soluble coffee", "extrait de café", "coffee extract"],
+      "note": { "fr": "Le café soluble (2101 11) est ajouté à l'annexe à partir du 30/12/2027.", "en": "Soluble coffee (2101 11) is added to the annex from 30/12/2027." }
+    },
+    {
+      "id": "soja",
+      "commodity": "soy",
+      "terms": ["soja", "soya", "soy", "tourteau de soja", "soybean meal", "lécithine de soja", "soy lecithin", "e322"],
+      "note": { "fr": "La lécithine de soja est un signal ; ne pas supposer qu'elle est dans l'annexe sans code NC.", "en": "Soy lecithin is a signal; do not assume it is in the annex without a CN code." }
+    },
+    {
+      "id": "boeuf",
+      "commodity": "cattle",
+      "terms": ["bœuf", "boeuf", "beef", "veau", "veal", "viande bovine", "bovine meat", "gélatine bovine", "bovine gelatine", "langue de bœuf", "beef tongue"],
+      "note": { "fr": "Les cuirs et peaux de bovins ont été retirés de l'annexe par 2026/2102.", "en": "Bovine hides and skins were removed from the annex by 2026/2102." }
+    },
+    {
+      "id": "caoutchouc",
+      "commodity": "rubber",
+      "terms": ["caoutchouc", "rubber", "latex naturel", "natural latex", "hévéa", "hevea"],
+      "note": { "fr": "Le caoutchouc naturel relève de la position 4001 ; les ouvrages en caoutchouc peuvent être hors annexe.", "en": "Natural rubber falls under heading 4001; rubber articles may be outside the annex." }
+    },
+    {
+      "id": "bois",
+      "commodity": "wood",
+      "terms": ["bois", "wood", "carton", "paperboard", "papier", "paper", "charbon de bois", "charcoal", "palette", "pallet"],
+      "note": { "fr": "Les produits du bois sont aussi couverts par l'EUTR jusqu'au 31/12/2029 dans le cas de transition.", "en": "Wood products are also covered by the EUTR until 31/12/2029 in the transition case." }
+    }
+  ]
+}

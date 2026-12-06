@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#047857" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="EUDR Compass — aide à la décision pour le règlement européen sur la déforestation (RDUE). Ne constitue pas un conseil juridique." />
+    <!--
+      CSP stricte. connect-src autorise ws://localhost pour le HMR de Vite en développement ;
+      en production (Netlify), les en-têtes de netlify.toml priment et ne l'autorisent pas.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' ws://localhost:*; worker-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23047857'/%3E%3Cpath d='M16 6c4 4 6 7 6 11a6 6 0 0 1-12 0c0-4 2-7 6-11z' fill='%236ee7b7'/%3E%3C/svg%3E" />
+    <title>EUDR Compass</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

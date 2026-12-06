@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+.env
+.env.local
+
+# saved-page assets (third-party scripts) of the EUR-Lex HTML copy
+sources-legales/*_files/

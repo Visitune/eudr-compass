@@ -1,0 +1,516 @@
+{
+  "version": "2026-12-06",
+  "retrievedAt": "2026-12-06",
+  "citations": [
+    {
+      "id": "ART1",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 1er, paragraphes 1 et 2",
+        "en": "Article 1(1)-(2)"
+      },
+      "extract": "Article premier Objet et champ d’application\n1. Le présent règlement établit des règles relatives à la mise sur le marché de l’Union et à la mise à disposition sur le marché de l’Union, ainsi qu’à l’exportation à partir de l’Union, de produits en cause, énumérés à l’annexe I, qui contiennent des produits de base en cause, ou ont été nourris avec de tels produits ou fabriqués à partir de tels produits, à savoir les bovins, le cacao, le café, le palmier à huile, le caoutchouc, le soja et le bois, en vue de:\na) réduire au minimum la part de l’Union dans la déforestation et dans la dégradation des forêts dans le monde, et de contribuer ainsi à une diminution de la déforestation dans le monde;\nb) réduire la part de l’Union dans les émissions de gaz à effet de serre et la perte de biodiversité à l’échelle mondiale.\n2. Sous réserve de ce qui est prévu à l’article 37, paragraphe 3, le présent règlement ne s’applique pas aux produits en cause énumérés à l’annexe I qui ont été produits avant la date indiquée à l’article 38, paragraphe 1.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "DEF_15",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 2, point 15 (opérateur)",
+        "en": "Article 2(15) (operator)"
+      },
+      "extract": "15) «opérateur»: toute personne physique ou morale qui, dans le cadre d’une activité commerciale, met des produits en cause sur le marché ou les exporte, à l’exclusion des opérateurs en aval;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacé par le règlement (UE) 2025/2650, art. 1, point 1) a)"
+    },
+    {
+      "id": "DEF_15BIS",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 2, point 15 bis (micro ou petit opérateur primaire)",
+        "en": "Article 2(15a) (micro or small primary operator)"
+      },
+      "extract": "15 bis) «micro ou petit opérateur primaire»: un opérateur qui est une personne physique ou une microentreprise ou une petite entreprise au sens de l’article 3, paragraphe 1, et de l’article 3, paragraphe 2, premier alinéa, respectivement, de la directive 2013/34/UE du Parlement européen et du Conseil (1), quelle que soit sa forme juridique, établie dans un pays classé comme présentant un risque faible conformément à l’article 29 du présent règlement, et qui, dans le cadre d’une activité commerciale, met sur le marché ou exporte les produits en cause que cet opérateur a lui-même cultivés, récoltés, ou obtenus sur des parcelles concernées ou élevés sur ces parcelles ou, dans le cas des bovins, dans des établissements situés dans ce pays; cela inclut les opérateurs qui dépassent les limites d’au moins deux des trois critères énoncés à l’article 3, paragraphes 1 et 2, premier alinéa, de la directive 2013/34/UE, mais qui peuvent démontrer que les parties de leur bilan annuel, de leur chiffre d’affaires net et du nombre moyen de salariés au cours de l’exercice, qui se rapportent aux produits de base en cause et aux produits concernés, ne dépassent pas les limites d’au moins deux des trois critères;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "inséré par le règlement (UE) 2025/2650, art. 1, point 1) b)"
+    },
+    {
+      "id": "DEF_15TER",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 2, point 15 ter (opérateur en aval)",
+        "en": "Article 2(15b) (downstream operator)"
+      },
+      "extract": "15 ter) «opérateur en aval»: toute personne physique ou morale qui, dans le cadre d’une activité commerciale, met sur le marché ou exporte des produits en cause fabriqués à partir de produits en cause faisant tous l’objet d’une déclaration de diligence raisonnée ou d’une déclaration simplifiée;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "inséré par le règlement (UE) 2025/2650, art. 1, point 1) b)"
+    },
+    {
+      "id": "DEF_16_18",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 2, points 16 et 18 (mise sur le marché, mise à disposition)",
+        "en": "Article 2(16) and (18)"
+      },
+      "extract": "16) «mise sur le marché»: la première mise à disposition d’un produit de base en cause ou d’un produit en cause sur le marché de l’Union;\n18) «mise à disposition sur le marché»: toute fourniture d’un produit en cause destiné à être distribué, consommé ou utilisé sur le marché de l’Union dans le cadre d’une activité commerciale, à titre onéreux ou gratuit;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "DEF_17",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 2, points 17 et 19 (commerçant, activité commerciale)",
+        "en": "Article 2(17) and (19)"
+      },
+      "extract": "17) «commerçant»: toute personne faisant partie de la chaîne d’approvisionnement, autre que l’opérateur ou l’opérateur en aval, qui, dans le cadre d’une activité commerciale, met des produits en cause à disposition sur le marché;\n19) «dans le cadre d’une activité commerciale»: aux fins de la transformation, de la distribution à des consommateurs commerciaux ou non commerciaux, ou d’une utilisation dans l’entreprise de l’opérateur, de l’opérateur en aval ou du commerçant lui-même;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacés par le règlement (UE) 2025/2650, art. 1, point 1) c) et d)"
+    },
+    {
+      "id": "DEF_30",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 2, point 30 (PME)",
+        "en": "Article 2(30) (SMEs)"
+      },
+      "extract": "30) «micro, petites et moyennes entreprises» ou «PME»: les micro, petites et moyennes entreprises, quelle que soit leur forme juridique, au sens de l’article 3, paragraphe 1, de l’article 3, paragraphe 2, premier alinéa, et de l’article 3, paragraphe 3, respectivement, de la directive 2013/34/UE;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacé par le règlement (UE) 2025/2650, art. 1, point 1) f)"
+    },
+    {
+      "id": "ART3",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 3 (interdiction)",
+        "en": "Article 3"
+      },
+      "extract": "Article 3 Interdiction\nLes produits de base en cause et les produits en cause ne sont pas mis sur le marché ou mis à disposition sur le marché ou exportés, à moins que toutes les conditions suivantes ne soient remplies:\na) ils sont zéro déforestation;\nb) ils ont été produits conformément à la législation pertinente du pays de production; et\nc) ils font l’objet d’une déclaration de diligence raisonnée ou d’une déclaration simplifiée, conformément aux dispositions pertinentes du présent règlement.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "point c) remplacé par le règlement (UE) 2025/2650, art. 1, point 2)"
+    },
+    {
+      "id": "ART4",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 4 (obligations des opérateurs)",
+        "en": "Article 4"
+      },
+      "extract": "Article 4 Obligations incombant aux opérateurs\n1. Les opérateurs exercent la diligence raisonnée conformément à l’article 8 avant de mettre des produits en cause sur le marché ou de les exporter, afin de prouver que les produits en cause sont conformes à l’article 3.\n2. Les opérateurs ne mettent pas de produits en cause sur le marché, ni ne les exportent, sans avoir au préalable présenté une déclaration de diligence raisonnée. Les opérateurs qui, sur la base de la diligence raisonnée exercée conformément à l’article 8, concluent que les produits en cause sont conformes à l’article 3 mettent, avant de mettre les produits en cause sur le marché ou de les exporter, une déclaration de diligence raisonnée à la disposition des autorités compétentes, par l’intermédiaire du système d’information visé à l’article 33. Cette déclaration de diligence raisonnée, disponible et transmissible par voie électronique, contient les informations énoncées à l’annexe II en ce qui concerne les produits en cause et une déclaration de l’opérateur selon laquelle il a exercé la diligence raisonnée et que le risque constaté était nul ou seulement négligeable.\n3. En mettant la déclaration de diligence raisonnée à la disposition des autorités compétentes ou, dans le cas des micro ou petits opérateurs primaires, en présentant la déclaration simplifiée visée à l’article 4 bis, l’opérateur assume la responsabilité de la conformité du produit en cause à l’article 3. Les opérateurs tiennent un registre des déclarations de diligence raisonnée pendant cinq ans à compter de la date de présentation de la déclaration par l’intermédiaire du système d’information visé à l’article 33.\n4. Les opérateurs ne mettent pas les produits en cause sur le marché ni ne les exportent lorsque l’un ou plusieurs des cas suivants s’appliquent:\na) les produits en cause sont non conformes;\nb) l’exercice de la diligence raisonnée a révélé l’existence d’un risque non négligeable que les produits en cause soient non conformes;\nc) l’opérateur n’a pas été en mesure d’honorer les obligations visées aux paragraphes 1 et 2.\n5. Les opérateurs qui obtiennent ou ont connaissance de nouvelles informations pertinentes, y compris des préoccupations étayées, indiquant qu’un produit en cause qu’ils ont mis sur le marché risque de ne pas être conforme au présent règlement, en informent immédiatement les autorités compétentes des États membres sur le marché desquels ils ont mis le produit en cause, ainsi que les opérateurs en aval et les commerçants auxquels ils ont fourni le produit en cause. En cas d’exportation, les opérateurs informent l’autorité compétente de l’État membre qui est le pays de production.\n6. Les opérateurs offrent toute l’assistance nécessaire aux autorités compétentes pour faciliter la réalisation des contrôles au titre de l’article 18, y compris l’accès aux locaux et la mise à disposition de la documentation et des registres.\n7. Les opérateurs communiquent, aux opérateurs en aval et aux commerçants situés plus en aval de la chaîne d’approvisionnement des produits en cause qu’ils ont mis sur le marché ou exportés, les numéros de référence des déclarations de diligence raisonnée ou, le cas échéant, les identifiants de déclaration liés à ces produits.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "modifié par le règlement (UE) 2025/2650, art. 1, point 4)"
+    },
+    {
+      "id": "ART4A",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 4 bis (régime simplifié des micro ou petits opérateurs primaires)",
+        "en": "Article 4a"
+      },
+      "extract": "Article 4 bis\nRégime simplifié pour les micro ou petits opérateurs primaires\n1. Les obligations prévues à l’article 4, paragraphe 2, à l’article 4, paragraphe 3, deuxième phrase, et à l’article 4, paragraphe 4, point c), ne s’appliquent pas aux micro ou petits opérateurs primaires.\n2. Les micro ou petits opérateurs primaires présentent une déclaration unique simplifiée par l’intermédiaire du système d’information visé à l’article 33 avant de mettre sur le marché des produits en cause ou de les exporter. Un identifiant de déclaration est attribué auxdits opérateurs après qu’ils ont présenté leur déclaration unique simplifiée.\n3. Les micro ou petits opérateurs primaires fournissent les informations visées à l’annexe III lorsqu’ils présentent la déclaration simplifiée par l’intermédiaire du système d’information visé à l’article 33. Lesdits opérateurs peuvent mettre à jour les informations contenues dans leur déclaration simplifiée à la suite de toute modification majeure des informations qu’ils ont fournies.\n4. Lorsque toutes les informations énumérées à l’annexe III sont disponibles dans un système ou une base de données qui existe en vertu du droit de l’Union ou des États membres, autre que le système d’information visé à l’article 33, les micro ou petits opérateurs primaires ne sont pas tenus de présenter une déclaration unique simplifiée conformément au paragraphe 2 du présent article. Les États membres mettent ces informations par opérateur à disposition dans le système d’information visé à l’article 33. Le micro ou petit opérateur primaire ne met les produits en cause sur le marché de l’Union ou ne les exporte qu’après s’être vu attribuer un identifiant de déclaration.\n5. Dans le cas des micro ou petits opérateurs primaires, la géolocalisation visée à l’article 9, paragraphe 1, point d), peut être remplacée par l’adresse postale de toutes les parcelles ou l’adresse postale de l’établissement où ont été produits les produits de base en cause que contient le produit en cause, ou à partir desquels le produit en cause a été fabriqué.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "inséré par le règlement (UE) 2025/2650, art. 1, point 5)"
+    },
+    {
+      "id": "ART5",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 5 (obligations des opérateurs en aval et des commerçants)",
+        "en": "Article 5"
+      },
+      "extract": "Article 5\nObligations incombant aux opérateurs en aval et aux commerçants\n1. Les opérateurs en aval et les commerçants ne mettent sur le marché, ne mettent à disposition sur le marché ou n’exportent des produits en cause que s’ils sont en possession des informations requises au titre du paragraphe 3.\n2. Les opérateurs en aval qui ne sont pas des PME et les commerçants qui ne sont pas des PME s’enregistrent dans le système d’information visé à l’article 33 avant de mettre sur le marché ou mettre à disposition sur le marché des produits en cause ou de les exporter.\n3. Les opérateurs en aval et les commerçants recueillent et conservent les informations suivantes concernant les produits en cause qu’ils ont l’intention de mettre sur le marché, de mettre à disposition sur le marché ou d’exporter:\na) le nom, la raison sociale ou la marque déposée, l’adresse postale, l’adresse électronique et, le cas échéant, l’adresse internet des opérateurs, des opérateurs en aval ou des commerçants qui leur ont fourni les produits en cause, ainsi que, uniquement dans le cas où leur fournisseur est un opérateur, les numéros de référence des déclarations de diligence raisonnée ou les identifiants de déclaration liés à ces produits;\nb) le nom, la raison sociale ou la marque déposée, l’adresse postale, l’adresse électronique et, le cas échéant, l’adresse internet des opérateurs en aval ou des commerçants auxquels ils ont fourni les produits en cause.\n4. Les opérateurs en aval et les commerçants conservent les informations visées au paragraphe 3 pendant au moins cinq ans à compter de la date de la mise sur le marché ou de la mise à disposition sur le marché ou de l’exportation et communiquent ces informations aux autorités compétentes sur demande.\n5. Les opérateurs en aval et les commerçants qui obtiennent ou qui ont connaissance de nouvelles informations pertinentes, y compris des préoccupations étayées, indiquant qu’un produit en cause qu’ils ont mis sur le marché ou mis à disposition sur le marché risque de ne pas être conforme au présent règlement, en informent immédiatement les autorités compétentes des États membres sur le marché desquels ils ont mis le produit en cause ou l’ont mis à disposition, ainsi que les opérateurs en aval et les commerçants auxquels ils ont fourni le produit en cause. Dans le cas d’exportations, les opérateurs en aval informent l’autorité compétente de l’État membre qui est le pays de production.\n6. Si les opérateurs en aval qui ne sont pas des PME et les commerçants qui ne sont pas des PME obtiennent ou ont connaissance d’informations pertinentes indiquant qu’un produit en cause n’est pas conforme aux exigences énoncées dans le présent règlement, avant de mettre les produits en cause sur le marché ou de les mettre à disposition sur le marché ou de les exporter, ils en informent immédiatement les autorités compétentes des États membres sur le marché desquels ils ont l’intention de mettre les produits en cause ou de les mettre à disposition ou depuis lesquels ils ont l’intention d’exporter ces produits en cause. En cas de préoccupations étayées, ils vérifient que la diligence raisonnée a été exercée et que le risque constaté était nul ou seulement négligeable. Ils ne mettent pas les produits en cause sur le marché ou ne les mettent pas à disposition sur le marché ou ne les exportent pas, à moins que la vérification ne démontre l’existence d’un risque de non-conformité nul ou seulement négligeable.\n7. Les opérateurs en aval et les commerçants offrent toute l’assistance nécessaire aux autorités compétentes pour faciliter la réalisation des contrôles au titre de l’article 19, y compris l’accès aux locaux et la mise à disposition de la documentation et des registres.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacé par le règlement (UE) 2025/2650, art. 1, point 6)"
+    },
+    {
+      "id": "ART6",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 6 (mandataires)",
+        "en": "Article 6"
+      },
+      "extract": "Article 6\nMandataires\n1. Les opérateurs peuvent désigner un mandataire pour présenter, en leur nom, la déclaration de diligence raisonnée en application de l’article 4, paragraphe 2, ou pour présenter une déclaration simplifiée en application de l’article 4 bis, paragraphe 2. Dans ces cas, l’opérateur conserve la responsabilité de la conformité du produit en cause à l’article 3.\n2. Sur demande, le mandataire fournit aux autorités compétentes une copie du mandat rédigée dans une langue officielle de l’Union et une copie rédigée dans une langue officielle de l’État membre dans lequel la déclaration de diligence raisonnée ou la déclaration simplifiée est traitée ou, lorsque cela n’est pas possible, en anglais.\n3. Un opérateur qui est une personne physique ou une microentreprise peut autoriser l’opérateur en aval ou le commerçant occupant la place suivante plus en aval dans la chaîne d’approvisionnement, et qui n’est ni une personne physique ni une microentreprise, à agir en tant que mandataire. Cet opérateur en aval ou ce commerçant occupant la place suivante plus en aval dans la chaîne d’approvisionnement ne met pas les produits en cause sur le marché, ne les met pas à disposition sur le marché ou ne les exporte pas, sans présenter, au nom de l’opérateur en question, la déclaration de diligence raisonnée en application de l’article 4, paragraphe 2, ou, dans le cas d’un micro ou petit opérateur primaire, sans présenter, au nom du micro ou petit opérateur primaire, une déclaration simplifiée par l’intermédiaire du système d’information visé à l’article 33. En pareils cas, l’opérateur qui est une personne physique ou une microentreprise conserve la responsabilité de la conformité du produit en cause à l’article 3.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacé par le règlement (UE) 2025/2650, art. 1, point 6)"
+    },
+    {
+      "id": "ART7",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 7 (opérateurs établis dans des pays tiers)",
+        "en": "Article 7"
+      },
+      "extract": "Article 7\nMise sur le marché par des opérateurs établis dans des pays tiers\nLorsqu’une personne physique ou morale établie en dehors de l’Union met des produits en cause sur le marché, la première personne physique ou morale établie dans l’Union qui met à disposition de tels produits en cause sur le marché est réputée être un opérateur au sens du présent règlement.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "ART8",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 8 (diligence raisonnée)",
+        "en": "Article 8"
+      },
+      "extract": "Article 8\nDiligence raisonnée\n1. Avant de mettre des produits en cause sur le marché ou avant de les exporter, les opérateurs exercent la diligence raisonnée à l’égard de l’ensemble des produits en cause.\n2. La diligence raisonnée comprend:\na) la collecte des informations, données et documents nécessaires pour satisfaire aux exigences énoncées à l’article 9;\nb) les mesures d’évaluation du risque visées à l’article 10;\nc) les mesures d’atténuation du risque visées à l’article 11.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "paragraphe 1 remplacé par le règlement (UE) 2025/2650, art. 1, point 7)"
+    },
+    {
+      "id": "ART9",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 9 (exigences en matière d'informations)",
+        "en": "Article 9"
+      },
+      "extract": "Article 9\nExigences en matière d’informations\n1. Les opérateurs recueillent des informations, documents et données attestant de la conformité des produits en cause à l’article 3. À cette fin, les opérateurs recueillent, organisent et conservent pendant cinq ans à compter de la date de la mise sur le marché des produits en cause, ou de leur exportation, les informations suivantes, accompagnées d’éléments probants, relatives à chaque produit en cause:\na) une description, y compris le nom commercial et le type des produits en cause ainsi que, dans le cas de produits en cause contenant du bois ou fabriqués avec du bois, le nom commun des essences et leur nom scientifique complet; la description du produit comprend la liste des produits de base en cause ou des produits en cause qu’il contient ou qui sont utilisés pour le fabriquer;\nb) la quantité des produits en cause; pour les produits en cause entrant sur le marché ou quittant le marché, la quantité doit être exprimée en kilogrammes de masse nette et, le cas échéant, dans l’unité supplémentaire figurant à l’annexe I du règlement (CEE) n° 2658/87 du Conseil (1), en regard du code du système harmonisé concerné, ou, dans tous les autres cas, la quantité doit être exprimée en masse nette ou, le cas échéant, en volume net ou en nombre d’articles; une unité supplémentaire est applicable lorsqu’elle est définie de manière cohérente pour toutes les sous-positions possibles du code du système harmonisé visé dans la déclaration de diligence raisonnée ou lorsqu’elle est fournie dans le cadre de la déclaration simplifiée;\nc) le pays de production et, le cas échéant, les parties de ce pays;\nd) la géolocalisation de toutes les parcelles sur lesquelles ont été produits les produits de base en cause que contient le produit en cause, ou à partir desquels le produit en cause a été fabriqué, ainsi que la date ou la période de production; lorsqu’un produit en cause contient des produits de base en cause, ou a été fabriqué à partir de produits de base en cause, produits sur différentes parcelles, la géolocalisation de toutes les parcelles est indiquée; toute déforestation ou dégradation des forêts dans les parcelles considérées empêche automatiquement tous les produits de base en cause et tous les produits en cause issus de ces parcelles d’être mis sur le marché ou mis à disposition sur le marché, ou d’être exportés; pour les produits en cause qui contiennent des bovins ou ont été fabriqués à partir de bovins, et pour de tels produits en cause qui ont été nourris avec des produits en cause, la géolocalisation renvoie à tous les établissements dans lesquels les bovins ont été gardés; pour tous les autres produits en cause figurant à l’annexe I, la géolocalisation renvoie aux parcelles;\ne) le nom, l’adresse postale et l’adresse électronique de toute entreprise ou personne auprès de laquelle ils se sont fournis en produits en cause;\nf) le nom, l’adresse postale et l’adresse électronique de toute entreprise, tout opérateur en aval ou tout commerçant à laquelle ou auquel les produits en cause ont été fournis;\ng) des informations suffisamment concluantes et vérifiables attestant que les produits en cause sont zéro déforestation;\nh) des informations suffisamment concluantes et vérifiables attestant que les produits de base en cause ont été produits conformément à la législation pertinente du pays de production, notamment tout accord conférant le droit d’utiliser la zone concernée aux fins de la production du produit de base en cause.\n2. L’opérateur met sur demande à la disposition des autorités compétentes les informations, documents et données recueillis en application du présent article.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "modifié par le règlement (UE) 2025/2650, art. 1, point 8)"
+    },
+    {
+      "id": "ART10",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 10 (évaluation des risques)",
+        "en": "Article 10"
+      },
+      "extract": "Article 10\nÉvaluation du risque\n1. Les opérateurs vérifient et analysent les informations recueillies conformément à l’article 9 ainsi que tout autre document pertinent. Sur la base de ces informations et de cette documentation, les opérateurs procèdent à une évaluation du risque visant à déterminer s’il existe un risque que les produits en cause destinés à être mis sur le marché ou exportés ne soient pas conformes. Les opérateurs ne mettent pas les produits en cause sur le marché ni ne les exportent, sauf si l’évaluation du risque révèle l’existence d’un risque nul ou seulement négligeable que les produits en cause soient non conformes.\n2. L’évaluation du risque tient compte, en particulier, des critères suivants:\na) l’attribution d’un niveau de risque au pays de production concerné ou à des parties de ce pays conformément à l’article 29;\nb) la présence de forêts dans le pays de production ou des parties de ce pays;\nc) la présence de populations autochtones dans le pays de production ou des parties de ce pays;\nd) la consultation et la coopération de bonne foi avec les populations autochtones présentes dans le pays de production ou des parties de ce pays;\ne) l’existence de revendications dûment motivées de populations autochtones fondées sur des informations objectives et vérifiables concernant l’utilisation ou la propriété de la zone utilisée aux fins de la production du produit de base en cause;\nf) l’ampleur de la déforestation ou de la dégradation des forêts dans le pays de production ou des parties de ce pays;\ng) la source, la fiabilité et la validité des informations visées à l’article 9, paragraphe 1, et des liens vers d’autres documents disponibles;\nh) les préoccupations concernant le pays de production et d’origine ou des parties de ces pays, tels que le niveau de corruption, l’ampleur de la falsification de documents et de données, l’absence de mesures d’application de la loi, les violations des droits de l’homme reconnus internationalement, les conflits armés ou l’existence de sanctions imposées par le Conseil de sécurité de l’Organisation des Nations unies ou par le Conseil de l’Union européenne;\ni) la complexité de la chaîne d’approvisionnement concernée et de la phase de traitement des produits en cause, en particulier les difficultés à établir un lien entre les produits en cause et la parcelle où les produits de base en cause ont été produits;\nj) le risque de contournement du présent règlement ou de mélange avec des produits en cause d’origine inconnue ou produits dans des zones qui étaient ou sont concernées par la déforestation ou la dégradation des forêts;\nk) les conclusions formulées à l’issue des réunions des groupes d’experts de la Commission qui appuient la mise en œuvre du présent règlement, publiées dans le registre des groupes d’experts de la Commission;\nl) les préoccupations étayées présentées au titre de l’article 31, et des informations sur les antécédents des opérateurs ou des commerçants en matière de non-respect du présent règlement tout au long de la chaîne d’approvisionnement concernée;\nm) toute information qui indiquerait qu’il existe un risque que les produits en cause soient non conformes;\nn) les informations complémentaires sur la conformité au présent règlement, qui peuvent comprendre des informations provenant de systèmes de certification ou d’autres systèmes vérifiés par des tiers, notamment les systèmes volontaires reconnus par la Commission en vertu de l’article 30, paragraphe 5, de la directive (UE) 2018/2001 du Parlement européen et du Conseil (1), pour autant que ces informations satisfassent aux exigences énoncées à l’article 9 du présent règlement.\n3. Les produits du bois relevant du champ d’application du règlement (CE) n° 2173/2005 qui font l’objet d’une autorisation FLEGT valable émise par un régime d’autorisation opérationnel sont réputés conformes à l’article 3, point b), du présent règlement.\n4. Les opérateurs documentent et réexaminent les évaluations du risque au moins une fois par an et mettent ces évaluations, sur demande, à la disposition des autorités compétentes. Les opérateurs sont en mesure de démontrer la manière dont l’information obtenue a été évaluée au regard des critères d’évaluation du risque prévus au paragraphe 2 et la manière dont ils ont déterminé le degré du risque.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "ART11",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 11 (atténuation des risques)",
+        "en": "Article 11"
+      },
+      "extract": "Article 11 Atténuation du risque\n1. À l’exception des cas où une évaluation du risque effectuée conformément à l’article 10 révèle qu’il existe un risque nul ou seulement négligeable que les produits en cause soient non conformes, l’opérateur, avant de mettre les produits en cause sur le marché ou de les exporter, adopte des procédures et mesures d’atténuation du risque appropriées pour parvenir à un risque nul ou seulement négligeable. Ces procédures et mesures peuvent inclure l’un ou l’autre des éléments suivants:\na) une demande d’informations, de données ou de documents supplémentaires;\nb) la réalisation d’enquêtes ou d’audits indépendants;\nc) l’adoption d’autres mesures ayant trait aux exigences en matière d’informations énoncées à l’article 9.\nCes procédures et mesures peuvent également inclure l’assistance en vue du respect du présent règlement par les fournisseurs dudit opérateur, en particulier les petits exploitants, au moyen de mesures de renforcement des capacités et d’investissements.\n2. Les opérateurs mettent en place des stratégies, des contrôles et des procédures suffisants et proportionnés pour atténuer et gérer efficacement les risques détectés de non-conformité des produits en cause. Ces politiques, contrôles et procédures comprennent notamment:\na) les pratiques en matière de gestion des risques de modèles, la production de rapports, la tenue de registres, le contrôle interne et la gestion de la conformité, y compris la désignation d’un responsable de la conformité au niveau de l’encadrement pour les opérateurs qui ne sont pas des PME;\nb) une fonction d’audit indépendante chargée de vérifier les stratégies, contrôles et procédures internes visés au point a) pour tous les opérateurs qui ne sont pas des PME.\n3. Les décisions relatives aux procédures et mesures d’atténuation du risque sont documentées, réexaminées au moins une fois par an et mises, sur demande, à la disposition des autorités compétentes par les opérateurs. Les opérateurs sont en mesure de démontrer la manière dont les décisions relatives aux procédures et mesures d’atténuation du risque ont été prises.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "ART12",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 12 (système de diligence raisonnée, rapports, registres)",
+        "en": "Article 12"
+      },
+      "extract": "Article 12\nÉtablissement et maintenance des systèmes de diligence raisonnée, production de rapports et tenue de registres\n1. Aux fins de l’exercice de la diligence raisonnée conformément à l’article 8, les opérateurs mettent en place et tiennent à jour un cadre de procédures et de mesures afin de garantir que les produits en cause qu’ils mettent sur le marché ou exportent sont conformes à l’article 3 (ci-après dénommé «système de diligence raisonnée»).\n2. Les opérateurs réexaminent le système de diligence raisonnée au moins une fois par an. Lorsque les opérateurs ont connaissance de nouvelles circonstances qui pourraient influencer le système de diligence raisonnée, ils mettent à jour le système de diligence raisonnée afin de tenir compte de ces circonstances. Les opérateurs tiennent un registre de telles mises à jour de leurs systèmes de diligence raisonnée pendant cinq ans.\n3. Les opérateurs qui ne relèvent pas des catégories correspondant aux PME, y compris les microentreprises, ou aux personnes physiques font rapport chaque année publiquement, aussi largement que possible, y compris via l’internet, au sujet de leur système de diligence raisonnée, notamment en ce qui concerne les démarches entreprises en vue d’honorer leurs obligations énoncées à l’article 8. Les opérateurs qui relèvent également du champ d’application d’autres actes juridiques de l’Union fixant des exigences en matière de diligence raisonnée dans la chaîne de valeur peuvent honorer les obligations de faire rapport qui leur incombent en application du présent paragraphe en fournissant les informations requises lorsqu’ils font rapport dans le contexte de ces autres actes juridiques de l’Union.\n4. Sans préjudice de la législation de l’Union en matière de protection des données, les rapports visés au paragraphe 3 contiennent notamment les informations suivantes en ce qui concerne les produits de base en cause et les produits en cause:\na) un résumé des informations visées à l’article 9, paragraphe 1, points a), b) et c);\nb) les conclusions de l’évaluation du risque effectuée en vertu de l’article 10 et les mesures prises en vertu de l’article 11, ainsi qu’une description des informations et éléments probants obtenus et utilisés pour évaluer le risque;\nc) le cas échéant, une description du processus de consultation des populations autochtones, des communautés locales et des autres titulaires de droits fonciers coutumiers ou des organisations de la société civile qui sont présents dans la zone de production des produits de base en cause et des produits en cause.\n5. Les opérateurs conservent pendant au moins cinq ans tous les documents relatifs à la diligence raisonnée, tels que l’ensemble des registres, mesures et procédures visés à l’article 8. Ils mettent ces documents à la disposition des autorités compétentes sur demande.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "ART13",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 13 (diligence raisonnée simplifiée)",
+        "en": "Article 13"
+      },
+      "extract": "Article 13\nDiligence raisonnée simplifiée\n1. Lorsqu’ils mettent des produits en cause sur le marché ou qu’ils les exportent, les opérateurs ne sont pas tenus d’honorer les obligations découlant des articles 10 et 11 si, après avoir évalué la complexité de la chaîne d’approvisionnement concernée et le risque de contournement du présent règlement ou de mélange avec des produits d’origine inconnue ou originaires de pays ou parties de pays présentant un risque élevé ou standard, ils ont établi que tous les produits de base en cause et tous les produits en cause ont été produits dans des pays ou parties de pays qui ont été classés comme présentant un risque faible conformément à l’article 29. En pareils cas, l’opérateur met à la disposition de l’autorité compétente, sur demande, les documents pertinents attestant qu’il existe un risque négligeable de contournement du présent règlement ou de mélange avec des produits d’origine inconnue ou originaires de pays ou parties de pays présentant un risque élevé ou standard.\n2. Nonobstant le paragraphe 1 du présent article, si l’opérateur dispose ou a connaissance d’une quelconque information pertinente, y compris à la suite de l’évaluation effectuée en vertu du paragraphe 1 du présent article, et y compris des préoccupations étayées présentées au titre de l’article 31, qui indiquerait qu’il existe un risque que les produits en cause ne soient pas conformes au présent règlement ou que le présent règlement soit contourné, l’opérateur honore toutes les obligations prévues aux articles 10 et 11 et communique immédiatement toute information pertinente à l’autorité compétente.\n3. Lorsqu’une autorité compétente a connaissance d’une quelconque information qui indiquerait un risque de contournement du présent règlement, y compris dans des cas où des produits de base en cause ou des produits en cause produits dans un pays présentant un risque standard ou élevé ou dans une partie de celui-ci sont ensuite transformés dans un pays présentant un risque faible ou dans une partie de celui-ci à partir duquel ils sont mis sur le marché ou quittent le marché, elle prend des mesures immédiates conformément à l’article 17, paragraphe 1, et, si nécessaire, adopte des mesures provisoires conformément à l’article 23.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "ART29",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 29 (évaluation des pays)",
+        "en": "Article 29"
+      },
+      "extract": "Article 29\nÉvaluation des pays\n1. Le présent règlement établit un système à trois niveaux pour l’évaluation des pays ou parties de pays. À cette fin, les États membres et les pays tiers, ou des parties de ceux-ci, sont classés dans l’une des catégories de risques suivantes:\na) «risque élevé» se réfère aux pays ou parties de pays, pour lesquels l’évaluation visée au paragraphe 3 aboutit à la détermination d’un risque élevé en ce qui concerne la production, dans ces pays ou dans des parties de ces pays, de produits de base en cause pour lesquels les produits en cause ne sont pas conformes à l’article 3, point a);\nb) «risque faible» se réfère aux pays ou parties de pays, pour lesquels l’évaluation visée au paragraphe 3 conclut à l’existence d’une garantie suffisante que les cas de production, dans ces pays ou dans des parties de ces pays, de produits de base en cause pour lesquels les produits en cause ne sont pas conformes à l’article 3, point a), sont exceptionnels;\nc) «risque standard» se réfère aux pays ou parties de pays qui ne relèvent ni de la catégorie «risque élevé» ni de la catégorie «risque faible».\n2. Le 29 juin 2023, tous les pays se voient attribuer un niveau de risque standard. La Commission classe les pays ou parties de pays qui présentent un risque faible ou élevé conformément au paragraphe 1 du présent article. La liste des pays ou parties de pays qui présentent un risque faible ou élevé est publiée au moyen d’actes d’exécution à adopter en conformité avec la procédure d’examen visée à l’article 36, paragraphe 2, au plus tard le 30 juin 2025. Cette liste est révisée, et mise à jour s’il y a lieu, aussi souvent que nécessaire sur la base de nouveaux éléments probants.\n3. Le classement des pays ou parties de pays comme présentant un risque faible ou un risque élevé conformément au paragraphe 1 repose sur une évaluation objective et transparente menée par la Commission, tenant compte des preuves scientifiques les plus récentes et des sources internationalement reconnues. Le classement se fonde principalement sur les critères d’évaluation suivants:\na) le taux de déforestation et de dégradation des forêts;\nb) le taux d’expansion des terres agricoles pour les produits de base en cause;\nc) les tendances de la production des produits de base en cause et des produits en cause.\n4. Aux fins de l’évaluation visée au paragraphe 3, il peut également être tenu compte des éléments suivants:\na) les informations présentées par le pays concerné, les autorités régionales concernées, les opérateurs, les ONG et les tiers, y compris les populations autochtones, les communautés locales et les organisations de la société civile, en ce qui concerne la couverture effective des émissions et des absorptions de l’agriculture, de la sylviculture et de l’utilisation des terres dans la contribution déterminée au niveau national à la CCNUCC;\nb) l’existence et la mise en œuvre effective d’accords et d’autres instruments entre le pays concerné et l’Union et/ou ses États membres pour lutter contre la déforestation et la dégradation des forêts et favoriser la conformité des produits de base en cause et des produits en cause à l’article 3;\nc) le fait que le pays concerné a mis en place des lois nationales ou infranationales, en particulier conformément à l’article 5 de l’accord de Paris, et prend des mesures d’application de la loi efficaces pour s’attaquer à la déforestation et à la dégradation des forêts, ainsi que pour éviter et sanctionner les activités à l’origine de la déforestation et de la dégradation des forêts, en particulier le fait que le pays concerné applique des sanctions suffisamment sévères visant à annihiler les avantages découlant de la déforestation ou de la dégradation des forêts;\nd) le fait que le pays concerné met à disposition les données pertinentes de manière transparente; et, le cas échéant, l’existence, le respect ou l’application effective des législations protégeant les droits de l’homme, les droits des populations autochtones, les communautés locales et les autres titulaires de droits fonciers coutumiers;\ne) les sanctions imposées par le Conseil de sécurité des Nations unies ou le Conseil de l’Union européenne sur les importations ou les exportations de produits de base en cause et de produits en cause.\n5. La Commission entame un dialogue spécifique avec tous les pays qui sont classés ou qui risquent d’être classés comme présentant un risque élevé, dans le but de les aider à réduire leur niveau de risque.\n6. Sans préjudice du paragraphe 5, la Commission notifie formellement au pays concerné son intention de classer ce pays ou des parties de celui-ci dans une catégorie de risque différente et l’invite à fournir toute information jugée utile à cet égard. La Commission informe également les autorités compétentes de cette intention.\nLa Commission inclut les informations suivantes dans la notification:\na) la ou les raisons justifiant son intention de modifier la catégorie de risque dans laquelle le pays ou des parties de ce pays sont classés;\nb) l’invitation à répondre par écrit à la Commission en ce qui concerne l’intention de cette dernière de modifier la catégorie de risque dans laquelle le pays ou des parties de ce pays sont classés;\nc) les conséquences du classement de ce pays dans une catégorie de risque élevé ou faible.\n7. La Commission accorde au pays concerné un délai suffisant pour apporter une réponse à la notification. Lorsque la notification concerne une intention de la part de la Commission de classer le pays ou une partie de celui-ci dans une catégorie de risque plus élevé, le pays concerné peut fournir à la Commission, dans sa réponse, des informations sur les mesures prises pour remédier à la situation.\n8. La Commission notifie sans retard au pays concerné et aux autorités compétentes l’inclusion d’un pays ou de parties de ce pays dans la liste visée au paragraphe 2, ou le retrait de ce pays ou de parties de ce pays de cette liste.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "ART33_2",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 33, paragraphe 2, points a) à c) (système d'information : enregistrements)",
+        "en": "Article 33(2)(a)-(c)"
+      },
+      "extract": "2. Sans préjudice du respect des obligations énoncées aux chapitres 2 et 3, le système d’information offre au minimum les fonctionnalités suivantes:\na) l’enregistrement des opérateurs et des commerçants et de leurs mandataires dans l’Union; le profil d’enregistrement des opérateurs qui placent les produits en cause sous le régime douanier de la mise en libre pratique ou de l’exportation inclut le numéro d’enregistrement et d’identification des opérateurs économiques (EORI) établi en vertu de l’article 9 du règlement (UE) n° 952/2013;\na bis) l’enregistrement des opérateurs en aval qui ne sont pas des PME et des commerçants qui ne sont pas des PME conformément à l’article 5, paragraphe 2;\nb) l’enregistrement des déclarations de diligence raisonnée, y compris la communication à l’opérateur concerné d’un numéro de référence pour chaque déclaration de diligence raisonnée présentée en utilisant le système d’information;\nc) l’enregistrement des déclarations simplifiées présentées par les micro ou petits opérateurs primaires et l’attribution d’un identifiant de déclaration à l’opérateur concerné;",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "modifié par le règlement (UE) 2025/2650, art. 1, point 21)"
+    },
+    {
+      "id": "ART37",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 37 (abrogation du règlement (UE) n° 995/2010 et transition)",
+        "en": "Article 37"
+      },
+      "extract": "Article 37 Abrogation\n1. Le règlement (UE) n° 995/2010 est abrogé avec effet au 30 décembre 2026.\n2. Toutefois, le règlement (UE) n° 995/2010 continue de s’appliquer jusqu’au 31 décembre 2029 au bois et aux produits dérivés au sens de l’article 2, point a), du règlement (UE) n° 995/2010 qui ont été produits avant le 29 juin 2023 et mis sur le marché à compter du 30 décembre 2026.\n3. Par dérogation à l’article 1er, paragraphe 2, du présent règlement,\nle bois et les produits dérivés au sens de l’article 2, point a), du règlement (UE) n° 995/2010 ayant été produits avant le 29 juin 2023 et mis\nsur le marché à partir du 31 décembre 2029 sont conformes à l’article 3\ndu présent règlement.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacé par le règlement (UE) 2025/2650, art. 1, point 24)"
+    },
+    {
+      "id": "ART38",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Article 38 (entrée en vigueur et date d'application)",
+        "en": "Article 38"
+      },
+      "extract": "Article 38\nEntrée en vigueur et date d’application\n1. Le présent règlement entre en vigueur le vingtième jour suivant celui de sa publication au Journal officiel de l’Union européenne.\n2. Sous réserve du paragraphe 3 du présent article, les articles 3 à 13, les articles 16 à 24 et les articles 26, 31 et 32 sont applicables à partir du 30 décembre 2026.\n3. À l’exception des produits visés à l’annexe du règlement (UE) n° 995/2010, pour les opérateurs, qu’il s’agisse de personnes physiques ou de micro ou petites entreprises, au sens de l’article 3, paragraphe 1, ou de l’article 3, paragraphe 2, premier alinéa, respectivement, de la directive 2013/34/UE, quelle que soit leur forme juridique, qui étaient établis en cette qualité au 31 décembre 2024, les articles visés au paragraphe 2 du présent article sont applicables à compter du 30 juin 2027.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "remplacé par le règlement (UE) 2025/2650, art. 1, point 25)"
+    },
+    {
+      "id": "ANNEXE_III",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Annexe III (déclaration simplifiée des micro ou petits opérateurs primaires)",
+        "en": "Annex III"
+      },
+      "extract": "ANNEXE III\nDéclaration simplifiée des micro ou petits opérateurs primaires\nInformations devant figurer dans la déclaration unique simplifiée des micro ou petits opérateurs primaires conformément à l’article 4 bis, paragraphe 3:\n1. Nom et adresse du micro ou petit opérateur primaire et, dans le cas de produits de base en cause et de produits en cause entrant sur le marché ou quittant le marché, le numéro d’enregistrement et d’identification des opérateurs économiques (EORI) conformément à l’article 9 du règlement (UE) n° 952/2013.\n2. Code du système harmonisé et description sous forme de texte libre des produits en cause, y compris le nom commercial, et la quantité annuelle estimée et unique de produits en cause destinés à être mis sur le marché ou exportés, exprimée en masse nette en précisant une estimation du pourcentage ou une déviation du pourcentage ou, le cas échéant, en volume net ou en nombre d’articles. Pour les produits en cause entrant sur le marché ou quittant le marché, la quantité estimée doit être exprimée en kilogrammes de masse nette et, le cas échéant, dans l’unité supplémentaire figurant à l’annexe I du règlement (CEE) n° 2658/87, en regard du code du système harmonisé concerné, ou, dans tous les autres cas, la quantité doit être exprimée en masse nette en précisant une estimation du pourcentage ou une déviation du pourcentage ou, le cas échéant, en volume net ou en nombre d’articles. Une unité supplémentaire est applicable lorsqu’elle est définie de manière cohérente pour toutes les sous-positions possibles du code du système harmonisé visé dans la déclaration de diligence raisonnée.\n3. Pays de production et géolocalisation de toutes les parcelles ou adresse postale de l’établissement ou de toutes les parcelles sur lesquelles le micro ou petit opérateur primaire produit les produits de base en cause. Pour les produits en cause qui contiennent des bovins ou ont été fabriqués à partir de bovins, et pour de tels produits en cause qui ont été nourris avec des produits en cause, l’adresse postale ou la géolocalisation renvoie à tous les établissements dans lesquels les bovins ont été gardés. Lorsque les produits en cause ont été obtenus sur différentes parcelles, l’adresse postale ou la géolocalisation de toutes les parcelles est indiquée conformément à l’article 9, paragraphe 1, point d).\n4. La mention: «En soumettant la présente déclaration, le micro ou petit opérateur primaire certifie qu’il fera preuve de la diligence raisonnée requise conformément au règlement (UE) 2023/1115 pour le produit en cause qu’il met sur le marché ou exporte et qu’il ne le mettra sur le marché ou ne l’exportera qu’après avoir constaté l’existence d’un risque nul ou seulement négligeable que les produits en cause ne soient pas conformes à l’article 3, point a) ou b), dudit règlement.».",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20251226_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "ajoutée par le règlement (UE) 2025/2650, art. 1, point 28)"
+    },
+    {
+      "id": "ANNEXE_I",
+      "instrument": "Règlement (UE) 2023/1115",
+      "article": {
+        "fr": "Annexe I (produits de base et produits en cause), texte introductif et notes",
+        "en": "Annex I and footnotes"
+      },
+      "extract": "Produits de base en cause et produits en cause visés à l’article 1er Le tableau ci-dessous énumère les marchandises, telles qu’elles sont classées dans la nomenclature combinée figurant à l’annexe I du règlement (CEE) no 2658/87, qui sont visées à l’article 1er du présent règlement.\nSauf pour des sous-produits d’un procédé de fabrication, lorsque ce procédé a fait intervenir des matières qui ne sont pas des déchets tels qu’ils sont définis à l’article 3, point 1), de la directive 2008/98/CE, le présent règlement ne s’applique pas aux marchandises si elles sont entièrement produites à partir de matières qui ont achevé leur cycle de vie et qui auraient été, sinon, éliminées en tant que déchets tels qu’ils sont définis à l’article 3, point 1), de ladite directive.\nProduits de base en cause\n(1) Le présent règlement ne s’applique qu’aux bovins du genre Bos et de ses sous-genres: Bos, Bibos, Novibos et Poephagus relevant des sous-positions SH 0102 21 et 0102 29. Il ne s’applique pas aux buffles (genre Syncerus), aux bisons (genre Bison) ni aux autres animaux vivants de l’espèce bovine. (2) Le présent règlement s’applique aux palmiers à huile des espèces Elaeis spp. (y compris Elaeis guineensis). Il ne s’applique pas à l’huile de babassu obtenue à partir de palmiers du genre Attalea spp. (y compris Attalea speciosa) ni aux autres huiles végétales issues d’autres espèces de palmiers. (3) Le présent règlement s’applique au caoutchouc d’Hevea brasiliensis. Il ne s’applique ni au balata, à la gutta-percha, au guayule, au chicle et aux gommes naturelles analogues produites à partir d’autres espèces, ni aux produits en caoutchouc synthétique. (4) Le présent règlement ne s’applique pas au bambou, au rotin ni aux autres matières de nature ligneuse, de sorte qu’il ne s’applique pas non plus aux produits en cause relevant du produit de base en cause «Bois» dans la mesure où ces produits sont fabriqués à partir de bambou, de rotin et d’autres matières de nature ligneuse. (5) Le présent règlement ne s’applique pas: a) aux échantillons de produits, qui sont de valeur et de quantité négligeables et qui ne peuvent être consommés ou utilisés qu’aux fins de solliciter des commandes de marchandises du type qu’ils représentent, à condition que leur mode de présentation et leur quantité, pour des produits du même type ou de la même qualité, excluent qu’ils soient consommés ou utilisés à des fins autres que la sollicitation de commandes; b) aux produits appelés à faire l’objet d’examens, d’analyses ou d’essais en vue de déterminer leur composition, leur qualité ou d’autres caractéristiques techniques à des fins d’information ou de recherche industrielle ou commerciale, à condition que les produits à analyser, à examiner ou à soumettre à essais soient soit entièrement consommés ou détruits au cours des examens, analyses ou essais, soit conservés ou retournés pour des raisons ou à des fins tenant exclusivement au respect des obligations juridiques ou contractuelles liées aux examens, analyses ou essais.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02023R1115-20260918",
+      "localFile": "CELEX_02023R1115-20260918_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "version consolidée du 18.09.2026 (inclut le règlement délégué (UE) 2026/2102, JO L du 17.9.2026)"
+    },
+    {
+      "id": "EUTR_ANNEXE",
+      "instrument": "Règlement (UE) n° 995/2010",
+      "article": {
+        "fr": "Annexe (bois et produits dérivés)",
+        "en": "Annex (timber and timber products)"
+      },
+      "extract": "ANNEXE\nBois et produits dérivés tels qu’ils sont classés dans la nomenclature combinée présentée à l’annexe I du règlement (CEE) n° 2658/87 du Conseil (1), auxquels le présent règlement s’applique\n— 4401 Bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires; bois en plaquettes ou en particules; sciures, déchets et débris de bois, même agglomérés sous forme de bûches, briquettes, boulettes ou sous formes similaires\n— 4403 Bois bruts, même écorcés, désaubiérés ou équarris\n— 4406 Traverses en bois pour voies ferrées ou similaires\n— 4407 Bois sciés ou dédossés longitudinalement, tranchés ou déroulés, même rabotés, poncés ou collés par assemblage en bout, d’une épaisseur excédant 6 mm\n— 4408 Feuilles pour placage (y compris celles obtenues par tranchage de bois stratifié), feuilles pour contreplaqués ou pour autres bois stratifiés similaires et autres bois sciés longitudinalement, tranchés ou déroulés, même rabotés, poncés, assemblés bord à bord ou en bout, d’une épaisseur n’excédant pas 6 mm\n— 4409 Bois (y compris les lames et frises à parquet, non assemblées) profilés (languetés, rainés, bouvetés, feuillurés, chanfreinés, joints en V, moulurés, arrondis ou similaires) tout au long d’une ou de plusieurs rives, faces ou bouts, même rabotés, poncés ou collés par assemblage en bout\n— 4410 Panneaux de particules, panneaux dits «oriented strand board» (OSB) et panneaux similaires (par exemple «waferboards»), en bois ou en autres matières ligneuses, même agglomérés avec des résines ou d’autres liants organiques\n— 4411 Panneaux de fibres de bois ou d’autres matières ligneuses, même agglomérées avec des résines ou d’autres liants organiques\n— 4412 Bois contreplaqués, bois plaqués et bois stratifiés similaires\n— 4413 00 00 Bois dits «densifiés», en blocs, planches, lames ou profilés\n— 4414 00 Cadres en bois pour tableaux, photographies, miroirs ou objets similaires\n— 4415 Caisses, caissettes, cageots, cylindres et emballages similaires, en bois; tambours (tourets) pour câbles, en bois; palettes simples, palettes-caisses et autres plateaux de chargement, en bois; rehausses de palettes en bois\n(pas les matériaux d’emballage, utilisés exclusivement comme matériaux d’emballage pour soutenir, protéger ou porter un autre produit mis sur le marché)\n— 4416 00 00 Futailles, cuves, baquets et autres ouvrages de tonnellerie et leurs parties, en bois, y compris les merrains\n— 4418 Ouvrages de menuiserie et pièces de charpente pour construction, y compris les panneaux cellulaires, les panneaux assemblés pour revêtement de sol et les bardeaux (shingles et shakes), en bois\nL 295/34\nJournal officiel de l’Union européenne\n12.11.2010\n— Pâte et papier des chapitres 47 et 48 de la nomenclature combinée, à l’exception des produits à base de bambou et produits de récupération (déchets et rebuts)\n— 9403 30, 9403 40, 9403 50 00, 9403 60 et 9403 90 30 Meubles en bois\n— 9406 00 20 Constructions préfabriquées",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/reg/2010/995/oj",
+      "localFile": "CELEX_32010R0995_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "NOTICE_TRANSITION",
+      "instrument": "Communication de la Commission C/2026/3896 (document d'orientation)",
+      "article": {
+        "fr": "Point 3 (date d'entrée en vigueur et délais d'application)",
+        "en": "Section 3"
+      },
+      "extract": "3. DATE D’ENTRÉE EN VIGUEUR ET DÉLAIS D’APPLICATION\nLa législation applicable: Règlement (UE) 2023/1115 — article 1er, paragraphe 2 — Objet et champ d’application; article 37 — Abrogation; article 38 — Entrée en vigueur et date d’application\nLe règlement est entré en vigueur le 29 juin 2023. La plupart des obligations incombant aux opérateurs, aux opérateurs en aval et aux commerçants, ainsi qu’aux autorités compétentes, y compris celles énoncées aux articles 3 à 13, aux articles 16 à 24, aux articles 26, 31 et 32, s’appliquent à partir du 30 décembre 2026, conformément au règlement (UE) 2025/2650 (7) modifiant le règlement (UE) 2023/1115 en ce qui concerne les dispositions relatives à la date d’application.\nPour les opérateurs qui, au plus tard le 31 décembre 2024 étaient organisés comme des micro-entreprises ou des petites entreprises (conformément à l’article 3, paragraphe 1 ou 2, premier alinéa, respectivement, de la directive 2013/34/UE), les obligations prévues aux articles 3 à 13, aux articles 16 à 24 et aux articles 26, 31 et 32 s’appliquent à partir du 30 juin 2027, sauf en ce qui concerne les produits relevant de l’annexe du règlement (UE) n° 995/2010 établissant les obligations des opérateurs qui mettent du bois et des produits dérivés sur le marché (8) (ci-après le «règlement “Bois”»). Cela signifie qu’une période transitoire est prévue entre l’entrée en vigueur du règlement (29 juin 2023) et l’entrée en application (30 décembre 2026, reportée au 30 juin 2027 pour les petites entreprises ou les micro-entreprises établies au plus tard le 31 décembre 2024), période pendant laquelle les opérateurs et les commerçants qui mettent sur le marché de l’Union ou qui mettent à disposition sur le marché de l’Union des produits de base en cause et des produits en cause, ou qui les exportent à partir du marché de l’Union durant cette période, sont exemptés des principales obligations au titre du règlement.\nLes règles suivantes s’appliquent à tous les produits de base en cause et produits associés en cause, à l’exception du bois et des produits dérivés qui relèvent de l’annexe du règlement «Bois» (des explications détaillées figurent dans la foire aux questions, section 9):\n— si un produit de base en cause ou un produit en cause est mis sur le marché au cours de la période transitoire applicable à l’opérateur concerné, les obligations du règlement ne s’appliquent pas à l’opérateur;\n— en outre, tout produit en cause mis sur le marché ou mis à disposition sur le marché par des opérateurs en aval ou des commerçants après l’entrée en application et qui est entièrement fabriqué à partir de produits de base ou de produits mis sur le marché au cours de la période transitoire ne sera pas soumis aux obligations du règlement. Cela signifie également que l’entrée en application différée pour les opérateurs de micro-entreprises et de petites entreprises (30 juin 2027) exonérera aussi, en cas de mise sur le marché, les opérateurs en aval et les commerçants situés plus en aval dans la chaîne d’approvisionnement qui négocient ces produits ou leurs produits dérivés.\n— Dans les cas décrits plus haut, l’obligation des opérateurs se limitera à la collecte d’éléments de preuve suffisamment concluants et vérifiables pour prouver que le produit en cause a été initialement mis sur le marché avant l’entrée en application (différée) du règlement.\n— Pour les parties d’un produit dérivé en cause qui ont été produites avec d’autres produits en cause mis sur le marché à partir du 30 décembre 2026 (ou à partir du 30 juin 2027 par une micro-entreprise ou une petite entreprise), les opérateurs et opérateurs en aval qui procèdent à une mise sur le marché et les commerçants seront soumis aux obligations générales prévues par le règlement, même si d’autres parties sont susceptibles de relever de la période transitoire.\nConformément à article 1er, paragraphe 2, du règlement, le règlement ne s’applique pas si les produits en cause ont été produits avant le 29 juin 2023. La date et le lieu de production correspondent à la date et au lieu de production du produit de base en cause, tant pour les produits de base que pour les produits dérivés. Dans la plupart des cas, la date de production correspondra au moment de la récolte du produit de base, à l’exception des produits bovins, pour lesquels la période de production considérée commence à la date de naissance du bovin.",
+      "extractLang": "fr",
+      "url": "http://data.europa.eu/eli/C/2026/3896/oj",
+      "localFile": "OJ_C_202603896_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "NOTICE_BOIS",
+      "instrument": "Communication de la Commission C/2026/3896 (document d'orientation)",
+      "article": {
+        "fr": "Point 3 (règles spéciales pour le bois et les produits dérivés de l'annexe du règlement « Bois »)",
+        "en": "Section 3 (timber)"
+      },
+      "extract": "Pour le bois et les produits dérivés relevant de l’annexe du règlement «Bois», des règles spéciales s’appliquent, conformément à l’article 37, paragraphe 3, du règlement:\n— pour le bois et les produits dérivés produits (récoltés) avant le 29 juin 2023 et\n— mis sur le marché avant le 30 décembre 2026, ces produits et leurs produits dérivés doivent être conformes aux règles énoncées dans le règlement «Bois»; si les produits dérivés ne sont pas couverts par l’annexe du règlement «Bois», ces produits sont exemptés des obligations du règlement «Bois» et du règlement (UE) 2023/1115;\n— mis sur le marché du 30 décembre 2026 au 31 décembre 2029: les règles du règlement «Bois» continuent de s’appliquer aux produits s’ils sont couverts par l’annexe dudit règlement (voir ci-dessus);\n— mis sur le marché à partir du 31 décembre 2029, ces produits et leurs produits dérivés doivent être conformes à l’article 3 du règlement;\n— pour le bois et les produits dérivés produits du 29 juin 2023 au 30 décembre 2026 et\n— mis sur le marché avant le 30 décembre 2026, ces produits et leurs produits dérivés doivent être conformes aux règles énoncées dans le règlement «Bois»; si les produits dérivés ne sont pas couverts par l’annexe du règlement «Bois», ces produits sont exemptés des obligations du règlement «Bois» et du règlement (UE) 2023/1115;\n— mis sur le marché à partir du 30 décembre 2026, ces produits et leurs produits dérivés doivent être conformes aux règles énoncées dans le règlement;\n— le bois et les produits dérivés produits (récoltés) à partir du 30 décembre 2026 doivent être conformes aux règles énoncées dans le règlement.",
+      "extractLang": "fr",
+      "url": "http://data.europa.eu/eli/C/2026/3896/oj",
+      "localFile": "OJ_C_202603896_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "DIR_ART3",
+      "instrument": "Directive 2013/34/UE",
+      "article": {
+        "fr": "Article 3, paragraphes 1 à 3 (catégories d'entreprises)",
+        "en": "Article 3(1)-(3)"
+      },
+      "extract": "Article 3 Catégories d'entreprises et de groupes 1. S'ils appliquent une ou plusieurs des options visées à l'article 36, les États membres définissent une micro-entreprise comme une entreprise qui, à la date de clôture du bilan, ne dépasse pas les limites chiffrées d'au moins deux des trois critères suivants:\na) total du bilan: 350 000 EUR;\nb) chiffre d'affaires net: 700 000 EUR;\nc) nombre moyen de salariés au cours de l'exercice: 10.\n2. Une petite entreprise est une entreprise qui, à la date de clôture du bilan, ne dépasse pas les limites chiffrées d'au moins deux des trois critères suivants:\na) total du bilan: 4 000 000 EUR;\nb) chiffre d'affaires net: 8 000 000 EUR;\nc) nombre moyen de salariés au cours de l'exercice: 50.\nLes États membres peuvent fixer des seuils supérieurs aux seuils prévus aux points a) et b) du premier alinéa. Toutefois, ces seuils n'excèdent pas 6 000 000 EUR en ce qui concerne le total du bilan et 12 000 000 EUR pour ce qui est du chiffre d'affaires net.\n3. Une moyenne entreprise est une entreprise qui n'est pas une micro-entreprise ou une petite entreprise et qui, à la date de clôture du bilan, ne dépasse pas les limites chiffrées d'au moins deux des trois critères suivants:\na) total du bilan: 20 000 000 EUR;\nb) chiffre d'affaires net: 40 000 000 EUR;\nc) nombre moyen de salariés au cours de l'exercice: 250.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/dir/2013/34/oj",
+      "localFile": "CELEX_32013L0034_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "Texte de 2013 ; les montants du total du bilan et du chiffre d'affaires sont remplacés par la directive déléguée (UE) 2023/2775 (voir l'extrait suivant)"
+    },
+    {
+      "id": "DIR_2775",
+      "instrument": "Directive déléguée (UE) 2023/2775",
+      "article": {
+        "fr": "Articles 1 et 2 (nouveaux seuils de l'article 3 de la directive 2013/34/UE ; application)",
+        "en": "Articles 1 and 2"
+      },
+      "extract": "Modifications de la directive 2013/34/UE L’article 3 de la directive 2013/34/UE est modifié comme suit: 1) Au paragraphe 1, les points a) et b) sont remplacés par le texte suivant:\n«a) total du bilan: 450 000 EUR; b) chiffre d’affaires net: 900 000 EUR;».\n2) Le paragraphe 2 est modifié comme suit: a) les points a) et b) sont remplacés par le texte suivant: «a) total du bilan: 5 000 000 EUR; b) chiffre d’affaires net: 10 000 000 EUR;»; b) le deuxième alinéa est remplacé par le texte suivant: «Les États membres peuvent fixer des seuils supérieurs aux seuils prévus aux points a) et b) du premier alinéa. Toutefois, ces seuils ne peuvent dépasser 7 500 000 EUR pour le total du bilan et 15 000 000 EUR pour le chiffre d’affaires net.».\n3) Au paragraphe 3, les points a) et b) sont remplacés par le texte suivant: «a) total du bilan: 25 000 000 EUR; b) chiffre d’affaires net: 50 000 000 EUR;».\n4) Au paragraphe 4, les points a) et b) sont remplacés par le texte suivant: «a) total du bilan: 25 000 000 EUR; b) chiffre d’affaires net: 50 000 000 EUR;».\n5) Le paragraphe 5 est modifié comme suit: a) les points a) et b) sont remplacés par le texte suivant: «a) total du bilan: 5 000 000 EUR; b) chiffre d’affaires net: 10 000 000 EUR;»; b) le deuxième alinéa est remplacé par le texte suivant: «Les États membres peuvent fixer des seuils supérieurs aux seuils prévus aux points a) et b) du premier alinéa. Toutefois, ces seuils ne peuvent dépasser 7 500 000 EUR pour le total du bilan et 15 000 000 EUR pour le chiffre d’affaires net.».\n6) Au paragraphe 6, les points a) et b) sont remplacés par le texte suivant: «a) total du bilan: 25 000 000 EUR; b) chiffre d’affaires net: 50 000 000 EUR;».\n7) Au paragraphe 7, les points a) et b) sont remplacés par le texte suivant: «a) total du bilan: 25 000 000 EUR; b) chiffre d’affaires net: 50 000 000 EUR;».\nArticle 2\nTransposition\n1. Les États membres mettent en vigueur les dispositions législatives, réglementaires et administratives nécessaires pour se conformer à la présente directive au plus tard le 24 décembre 2024. Ils communiquent immédiatement à la Commission le texte de ces dispositions.\nIls appliquent ces dispositions aux exercices commençant le 1er janvier 2024 ou après cette date.\nPar dérogation au deuxième alinéa, les États membres peuvent autoriser les entreprises à appliquer ces dispositions aux exercices commençant le 1er janvier 2023 ou après cette date.\nLorsque les États membres adoptent ces dispositions, celles-ci contiennent une référence à la présente directive ou sont accompagnées d’une telle référence lors de leur publication officielle. Les modalités de cette référence sont arrêtées par les États membres.\n2. Les États membres communiquent à la Commission le texte des dispositions essentielles de droit interne qu’ils adoptent dans le domaine couvert par la présente directive.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/dir_del/2023/2775/oj",
+      "localFile": "CELEX_32023L2775_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "AMEND_ART38",
+      "instrument": "Règlement (UE) 2025/2650",
+      "article": {
+        "fr": "Article 1, point 25 (remplacement de l'article 38)",
+        "en": "Article 1(25)"
+      },
+      "extract": "‘Article 38 Entry into force and date of application\n1. This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.\n2. Subject to paragraph 3 of this Article, Articles 3 to 13, Articles 16 to 24 and Articles 26, 31 and 32 shall apply from 30 December 2026.\n3. Except as regards the products covered by the Annex to Regulation (EU) No 995/2010, for operators, whether natural persons or micro- or small undertakings within the meaning of Article 3(1) or Article 3(2), first subparagraph, respectively, of Directive 2013/34/EU, irrespective of their legal form, who were established as such by 31 December 2024, the Articles referred to in paragraph 2 of this Article shall apply from 30 June 2027.’;",
+      "extractLang": "en",
+      "url": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj",
+      "localFile": "OJ_L_202502650_EN_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "REG_2025_1093",
+      "instrument": "Règlement d'exécution (UE) 2025/1093",
+      "article": {
+        "fr": "Article 1er et annexe (liste des pays à risque faible et élevé, article 29)",
+        "en": "Article 1 and Annex (country classification, Art. 29)"
+      },
+      "extract": "Article premier\n1. Les pays qui présentent un risque faible ou un risque élevé sont énumérés à l’annexe.\n2. Le niveau standard est maintenu pour tous les pays qui ne figurent pas dans l’annexe.\nANNEXE\nListe des pays considérés comme présentant un risque faible ou un risque élevé selon l’évaluation fondée sur l’article 29 du règlement (UE) 2023/1115:\nPays présentant un risque faible\nAfghanistan, Albanie, Algérie, Andorre, Antigua-et-Barbuda, Arménie, Australie, Autriche, Azerbaïdjan, Bahamas, Bahreïn, Bangladesh, Barbade, Belgique, Bhoutan, Bosnie-Herzégovine, Brunei Darussalam, Bulgarie, Burundi, Cabo Verde, Canada, Chili, Chine, Comores, Congo, Costa Rica, Croatie, Cuba, Chypre, Tchéquie, Danemark, Djibouti, Dominique, République dominicaine, Égypte, Estonie, Eswatini, Fidji, Finlande, France, Gabon, Géorgie, Allemagne, Ghana, Grèce, Grenade, Guyana, Hongrie, Islande, Inde, Iran (République islamique d’Iran), Iraq, Irlande, Italie, Jamaïque, Japon, Jordanie, Kazakhstan, Kenya, Kiribati, Koweït, Kirghizstan, République démocratique populaire lao, Lettonie, Liban, Lesotho, Libye, Liechtenstein, Lituanie, Luxembourg, Madagascar, Maldives, Mali, Malte, Îles Marshall, Maurice, Micronésie (États fédérés de), Monaco, Mongolie, Monténégro, Maroc, Nauru, Népal, Pays-Bas (Royaume des), Nouvelle-Zélande, Macédoine du Nord, Norvège, Oman, Palaos, Palestine, Papouasie — Nouvelle-Guinée, Philippines, Pologne, Portugal, Qatar, République de Corée, République de Moldavie, Roumanie, Rwanda, Saint-Christophe-et-Niévès, Sainte-Lucie, Saint-Vincent-et-lesGrenadines, Samoa, Saint-Marin, Sao Tomé-et-Principe, Arabie saoudite, Serbie, Seychelles, Singapour, Slovaquie, Slovénie, île Salomon, Afrique du Sud, Soudan du Sud, Espagne, Sri Lanka, Suriname, Suède, Suisse, République arabe syrienne, Tadjikistan, Thaïlande, Timor-Oriental, Togo, Tonga, Trinité-et-Tobago, Tunisie, Turquie, Turkménistan, Tuvalu, Ukraine, Émirats arabes unis, Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, États-Unis d’Amérique, Uruguay, Ouzbékistan, Vanuatu, Viêt Nam, Yémen.\nPays présentant un risque élevé\nBiélorussie, République populaire démocratique de Corée, Myanmar/Birmanie, Fédération de Russie.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2025/1093/oj",
+      "localFile": "CELEX_32025R1093_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    },
+    {
+      "id": "REG_2026_2102",
+      "instrument": "Règlement délégué (UE) 2026/2102",
+      "article": {
+        "fr": "Articles 1er et 2 (modification de l'annexe I du règlement (UE) 2023/1115)",
+        "en": "Articles 1 and 2 (amendment of Annex I)"
+      },
+      "extract": "Article premier\nL’annexe I du règlement (UE) 2023/1115 est modifiée conformément à l’annexe du présent règlement.\nArticle 2\nLe présent règlement entre en vigueur le jour suivant celui de sa publication au Journal officiel de l’Union européenne.\nLe présent règlement est obligatoire dans tous ses éléments et directement applicable dans tout État membre.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj",
+      "localFile": "OJ_L_202602102_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "Le texte des lignes de l'annexe I modifiées figure dans la version consolidée du 18.09.2026"
+    },
+    {
+      "id": "IMPL_3084",
+      "instrument": "Règlement d'exécution (UE) 2024/3084",
+      "article": {
+        "fr": "Articles 4 et 7 (présentation des déclarations de diligence raisonnée ; numéros de référence)",
+        "en": "Articles 4 and 7"
+      },
+      "extract": "Article 4 Présentation des déclarations de diligence raisonnée\n1. Sauf lorsque la déclaration de diligence raisonnée est mise à disposition par l’intermédiaire de l’interface électronique visée à l’article 28, paragraphe 2, du règlement (UE) 2023/1115, les utilisateurs du système d’information présentent et gèrent les déclarations de diligence raisonnée des produits en cause dans le système d’information.\n2. Lorsqu’un produit en cause contient du bois ou a été fabriqué avec du bois, les utilisateurs du système d’information indiquent dans la déclaration de diligence raisonnée les noms communs et les noms scientifiques complets des essences de bois que les produits en cause contiennent ou avec lesquels ils ont été fabriqués.\nArticle 7\nAttribution et mise à disposition des numéros de référence\n1. Le système d’information attribue dans les meilleurs délais un numéro de référence et un numéro de vérification à la déclaration de diligence raisonnée présentée par l’utilisateur du système d’information à l’issue du profilage des risques visé à l’article 6.\n2. Le numéro de référence et le numéro de vérification sont mis à la disposition de l’utilisateur du système d’information à l’issue du profilage des risques visé à l’article 6.\n3. Le système d’information permet aux autorités compétentes de reporter la mise à disposition du numéro de référence afin d’établir que les produits en cause sont conformes à l’article 3 du règlement (UE) 2023/1115 et, en particulier, de vérifier que la situation détectée visée à l’article 6, paragraphe 1, du présent règlement n’est pas applicable à ce produit en cause. Ce report est aussi court que possible et n’excède pas la période fixée à l’article 17, paragraphe 3, du règlement (UE) 2023/1115. Il peut être prolongé à la discrétion de l’autorité compétente.",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/3084/oj",
+      "localFile": "OJ_L_202403084_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true,
+      "via": "Article 4, paragraphe 2, modifié par le règlement d'exécution (UE) 2026/1565 (voir IMPL_1565)"
+    },
+    {
+      "id": "IMPL_1565",
+      "instrument": "Règlement d'exécution (UE) 2026/1565",
+      "article": {
+        "fr": "Article 1er, points 3 à 5 (définitions, DDS bois, déclarations simplifiées)",
+        "en": "Article 1(3)-(5)"
+      },
+      "extract": "3) L’article 3 est modifié comme suit:\na) les points b) et c) sont remplacés par le texte suivant:\n«b) “acteur du système d’information”: les autorités compétentes et les autorités douanières visées par le règlement (UE) 2023/1115, ainsi que la Commission, en ce qu’elles accomplissent les tâches qui leur sont confiées conformément au règlement (UE) 2023/1115;\nc) “utilisateur du système d’information”: les opérateurs, y compris les micro ou petits opérateurs primaires, et leurs mandataires, le cas échéant, les opérateurs en aval et les commerçants, conformément au règlement (UE) 2023/1115, ainsi que les États membres agissant conformément à l’article 4 bis, paragraphe 4, dudit règlement, et qui sont identifiés par un enregistrement individuel dans EU Login, le service d’authentification de la Commission, et par un identifiant unique;»;\nb) le point d bis) suivant est inséré:\n«d bis) “déclaration simplifiée”: une déclaration simplifiée présentée par l’utilisateur du système d’information conformément à l’article 4 bis, paragraphe 2, du règlement (UE) 2023/1115;»;\nc) le point e) est remplacé par le texte suivant:\n«e) “numéro de référence”: le numéro de référence attribué par le système d’information à la déclaration de diligence raisonnée;»;\nd) le point e bis) suivant est inséré:\n«e bis) “identifiant de déclaration”: l’identifiant attribué par le système d’information à la déclaration simplifiée;»;\ne) les points f) et g) sont remplacés par le texte suivant:\n«f) “numéro de vérification”: un numéro de sécurité attribué par le système d’information à la déclaration de diligence raisonnée ou à la déclaration simplifiée afin d’assurer une sécurité supplémentaire des données contenues dans cette déclaration;\ng) “profilage des risques”: l’identification des risques de non-conformité d’un produit en cause relevant du champ d’application du règlement (UE) 2023/1115 au sein du système d’information, sur la base de critères de risque, aux fins de l’attribution d’un statut de risque à chaque déclaration de diligence raisonnée ou déclaration simplifiée présentée dans le système d’information, y compris après une éventuelle modification ou mise à jour de celle-ci.».\n4) À l’article 4, le paragraphe 2 est remplacé par le texte suivant:\n«2. Lorsqu’un produit en cause contient du bois ou a été fabriqué avec du bois, les utilisateurs du système d’information indiquent dans la déclaration de diligence raisonnée les noms scientifiques complets des essences de bois que les produits en cause contiennent ou avec lesquels ils ont été fabriqués.».\n5) L’article 4 bis suivant est inséré:\n«Article 4 bis\nPrésentation, mise à jour et retrait des déclarations simplifiées\n1. L’utilisateur du système d’information présente la déclaration simplifiée dans le système d’information, sauf lorsque les informations sont mises à disposition conformément au paragraphe 2.\n2. Lorsque toutes les informations énumérées à l’annexe III du règlement (UE) 2023/1115 sont disponibles dans un système ou une base de données existant en vertu du droit de l’Union ou du droit d’un État membre, le système d’information permet aux États membres de mettre ces informations et, le cas échéant, leurs mises à jour, à disposition dans le système d’information pour chaque micro ou petit opérateur primaire visé à l’article 4 bis, paragraphe 4, du règlement (UE) 2023/1115. Le système d’information attribue un identifiant de déclaration aux informations mises à disposition par un micro ou petit opérateur primaire. Cet identifiant de déclaration est communiqué par l’État membre concerné au micro ou petit opérateur primaire intéressé et utilisé par ce dernier aux fins du règlement (UE) 2023/1115 et du présent règlement.\n3. Une mise à jour de la déclaration simplifiée est présentée et mise à disposition dans le système d’information conformément aux paragraphes 1 et 2. L’identifiant de déclaration associé à la déclaration simplifiée est maintenu en cas de mise à jour.\n4. Le système d’information conserve une trace des déclarations simplifiées et de toute mise à jour de celles-ci.\n5. Une mise à jour de la déclaration simplifiée déclenche un nouveau profilage des risques de l’ensemble de la déclaration simplifiée mise à jour, conformément à l’article 6.\n6. Le système d’information permet à ses utilisateurs de retirer leurs déclarations simplifiées.\n7. Les déclarations simplifiées ne sont pas retirées après que la déclaration simplifiée a été utilisée comme référence par le même utilisateur du système d’information, conformément à l’article 8 bis.».",
+      "extractLang": "fr",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1565/oj",
+      "localFile": "OJ_L_202601565_FR_TXT.pdf",
+      "retrievedAt": "2026-12-06",
+      "verified": true
+    }
+  ]
+}
