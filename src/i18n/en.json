@@ -561,7 +561,9 @@
       "finished_note": "Finished product: the description must list the commodities or products it contains or is made from; each relevant component must be linked to its plots (Art. 9(1)(a) and (d)). The CN code is that of the finished product."
     },
     "produceTitle": "To produce or prepare",
-    "produceHelp": "Documents and data to build for this role, with the article requiring them. Tick them off in your own tracking: the tool does not store them here."
+    "produceHelp": "Documents and data to build for this role, with the article requiring them. Tick them off in your own tracking: the tool does not store them here.",
+    "stale": "Your answers changed since the last calculation: the displayed result is out of date.",
+    "recompute": "Recalculate"
   },
   "guide": {
     "title": "Guide: how EUDR Compass works",
@@ -629,5 +631,26 @@
     "sourcesNote": "Verbatim extracts and working copies are available in the application; only the Official Journal of the European Union is authentic.",
     "print": "Print my roadmap (PDF)",
     "printHint": "Two-to-three-page summary: profile, deadlines, deliverables to prepare, sources. On a phone: “Print” then “Save as PDF” or share."
+  },
+  "country": {
+    "placeholder": "Search a country (name or code)",
+    "none": "No country found",
+    "selected": "Selected countries",
+    "remove": "Remove {{name}}",
+    "risk": {
+      "low": "Low risk",
+      "standard": "Standard risk",
+      "high": "High risk"
+    }
+  },
+  "cnSearch": {
+    "placeholder": "E.g. chocolate, coffee, wooden furniture, soap…",
+    "hint": "Searches Annex I. Choosing a result fills in the CN code; scope is then assessed by the classification rules.",
+    "none": "No Annex I product matches. This does not prove your product is out of scope: enter its CN code to check it.",
+    "results": "Annex I results",
+    "partial": "Part only (“ex”): to verify",
+    "added": "Applies from {{date}}",
+    "label": "Search a product by keyword",
+    "help": "Optional: suggests an Annex I CN code. The verdict is still computed by the rules."
   }
 }

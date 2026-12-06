@@ -561,7 +561,9 @@
       "finished_note": "Produit fini : la description doit lister les produits de base ou produits qu'il contient ou qui servent à le fabriquer ; chaque composant concerné doit être rattaché à ses parcelles (art. 9(1)(a) et (d)). Le code NC est celui du produit fini."
     },
     "produceTitle": "À produire ou préparer",
-    "produceHelp": "Documents et données à constituer pour ce rôle, avec l'article qui les exige. Cochez-les dans votre propre suivi : l'outil ne les enregistre pas ici."
+    "produceHelp": "Documents et données à constituer pour ce rôle, avec l'article qui les exige. Cochez-les dans votre propre suivi : l'outil ne les enregistre pas ici.",
+    "stale": "Vos réponses ont changé depuis le dernier calcul : le résultat affiché est périmé.",
+    "recompute": "Recalculer"
   },
   "guide": {
     "title": "Guide : comment fonctionne EUDR Compass",
@@ -629,5 +631,26 @@
     "sourcesNote": "Extraits littéraux et copies de travail disponibles dans l'application ; seul le Journal officiel de l'Union européenne fait foi.",
     "print": "Imprimer ma feuille de route (PDF)",
     "printHint": "Résumé de deux à trois pages : profil, échéances, livrables à préparer, sources. Sur téléphone : « Imprimer » puis « Enregistrer en PDF » ou partager."
+  },
+  "country": {
+    "placeholder": "Rechercher un pays (nom ou code)",
+    "none": "Aucun pays trouvé",
+    "selected": "Pays sélectionnés",
+    "remove": "Retirer {{name}}",
+    "risk": {
+      "low": "Risque faible",
+      "standard": "Risque standard",
+      "high": "Risque élevé"
+    }
+  },
+  "cnSearch": {
+    "placeholder": "Ex. chocolat, café, meuble en bois, savon…",
+    "hint": "Recherche dans l'annexe I. Choisir un résultat renseigne le code NC ; le périmètre est ensuite évalué par les règles de classification.",
+    "none": "Aucun produit de l'annexe I ne correspond. Cela ne prouve pas que votre produit est hors périmètre : saisissez son code NC pour le vérifier.",
+    "results": "Résultats de l'annexe I",
+    "partial": "Partie seulement (« ex ») : à vérifier",
+    "added": "Applicable à partir du {{date}}",
+    "label": "Rechercher un produit par mot-clé",
+    "help": "Facultatif : propose un code NC de l'annexe I. Le verdict reste calculé par les règles."
   }
 }

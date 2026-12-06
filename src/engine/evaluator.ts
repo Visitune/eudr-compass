@@ -154,3 +154,13 @@ export function dedupeRefs(refs: QualificationResult['legalRefs']): Qualificatio
 export function usedRules(data: LegalData): QualificationRule[] {
   return data.rules.rules
 }
+
+export type CountryRiskLevel = 'low' | 'standard' | 'high'
+
+/** Article 29 classification of one country (Implementing Regulation (EU) 2025/1093); unlisted = standard. */
+export function countryRiskLevel(code: string, data: CountryRiskData): CountryRiskLevel {
+  const upper = code.toUpperCase()
+  if (data.high.includes(upper)) return 'high'
+  if (data.low.includes(upper)) return 'low'
+  return 'standard'
+}

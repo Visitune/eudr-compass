@@ -23,6 +23,8 @@ import { SourcesPanel } from '@/components/Sources'
 import { Roadmap } from '@/components/Roadmap'
 import { Timeline } from '@/components/Timeline'
 import { TriSelect } from '@/components/TriSelect'
+import { CountrySelect } from '@/components/CountrySelect'
+import { CnSearch } from '@/components/CnSearch'
 import { Alert, Button, Card, Field, Input, Select } from '@/components/ui'
 
 const activities: Activity[] = [
@@ -54,7 +56,7 @@ interface QuickForm {
   productKind: ProductKind
   productLabel: string
   cn: string
-  origin: string
+  origin: string[]
   supplierUpstreamOperator: Tri
   producesOwnCommodity: Tri
   exportProductAlreadyCovered: Tri
@@ -74,7 +76,7 @@ const initial: QuickForm = {
   productKind: 'finished',
   productLabel: '',
   cn: '',
-  origin: '',
+  origin: [],
   supplierUpstreamOperator: 'unknown',
   producesOwnCommodity: 'no',
   exportProductAlreadyCovered: 'unknown',
@@ -83,8 +85,8 @@ const initial: QuickForm = {
   timberPlacedPeriod: 'unknown',
 }
 
-const verdictTone: Record<Verdict, 'red' | 'green' | 'amber'> = {
-  concerned: 'red',
+const verdictTone: Record<Verdict, 'blue' | 'green' | 'amber'> = {
+  concerned: 'blue',
   not_concerned: 'green',
   to_verify: 'amber',
 }
@@ -104,6 +106,8 @@ export function QuickCheckPage() {
   const canBeDeferred = form.size === 'micro' || form.size === 'small' || form.isNaturalPerson === 'yes'
   const asksDeferral =
     canBeDeferred && (form.activity === 'first_placing' || form.activity === 'export_first' || form.activity === 'primary_production')
+
+  const stale = submitted !== null && JSON.stringify(submitted) !== JSON.stringify(form)
 
   const outcome = useMemo(() => {
     if (!submitted) return null
@@ -136,9 +140,6 @@ export function QuickCheckPage() {
         ]
       : []
     const origins = submitted.origin
-      .split(/[\s,;]+/)
-      .map((code) => code.trim().toUpperCase())
-      .filter((code) => /^[A-Z]{2}$/.test(code))
     const flow: Flow = {
       id: 'quick-flow',
       workspaceId: 'quick',
@@ -194,12 +195,10 @@ export function QuickCheckPage() {
               </Select>
             </Field>
             <Field label={t('quick.country')} htmlFor="q-country" help={t('quick.countryHelp')}>
-              <Input
+              <CountrySelect
                 id="q-country"
-                value={form.country}
-                maxLength={2}
-                className="w-24 uppercase"
-                onChange={(e) => set('country', e.target.value)}
+                value={form.country ? [form.country] : []}
+                onChange={(v) => set('country', v[0] ?? '')}
               />
             </Field>
             <Field label={t('entity.size')} htmlFor="q-size" help={t('entity.sizeHelp')}>
@@ -340,6 +339,18 @@ export function QuickCheckPage() {
                 onChange={(e) => set('productLabel', e.target.value)}
               />
             </Field>
+            <Field label={t('cnSearch.label')} htmlFor="q-cnsearch" help={t('cnSearch.help')}>
+              <CnSearch
+                id="q-cnsearch"
+                onPick={(entry) => {
+                  setForm((previous) => ({
+                    ...previous,
+                    cn: entry.cn.replace(/^ex\s+/, ''),
+                    commodity: entry.commodity,
+                  }))
+                }}
+              />
+            </Field>
             <Field label={t('quick.cn')} htmlFor="q-cn" help={t('quick.cnHelp')}>
               <Input
                 id="q-cn"
@@ -351,13 +362,7 @@ export function QuickCheckPage() {
               />
             </Field>
             <Field label={t('quick.origin')} htmlFor="q-origin" help={t('quick.originHelp')}>
-              <Input
-                id="q-origin"
-                value={form.origin}
-                placeholder="CI, GH"
-                className="uppercase"
-                onChange={(e) => set('origin', e.target.value)}
-              />
+              <CountrySelect id="q-origin" multiple value={form.origin} onChange={(v) => set('origin', v)} />
             </Field>
 
             {form.activity === 'primary_production' ? (
@@ -440,11 +445,25 @@ export function QuickCheckPage() {
               </p>
             </Card>
           ) : (
+            <>
+            {stale ? (
+              <Alert tone="amber">
+                <p className="font-medium">{t('quick.stale')}</p>
+                <Button
+                  variant="primary"
+                  className="mt-2"
+                  onClick={() => setSubmitted({ ...form })}
+                >
+                  {t('quick.recompute')}
+                </Button>
+              </Alert>
+            ) : null}
             <Result
               outcome={outcome}
               commodity={submitted?.commodity ?? 'cocoa'}
               kind={submitted?.productKind ?? 'finished'}
             />
+            </>
           )}
         </section>
       </div>
@@ -462,7 +481,7 @@ export function QuickCheckPage() {
           kind: submitted.productKind,
           productLabel: submitted.productLabel,
           cn: submitted.cn,
-          origin: submitted.origin,
+          origin: submitted.origin.join(', '),
         }}
       />
     ) : null}
