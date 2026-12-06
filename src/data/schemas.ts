@@ -314,6 +314,16 @@ export const workspaceBundleSchema = z.object({
     }),
   ),
   decisions: z.array(z.any()),
+  boms: z
+    .array(
+      z.object({
+        id: z.string(),
+        workspaceId: z.string(),
+        sku: z.string(),
+        lines: z.array(z.object({ ingredient: z.string(), percent: z.string(), signals: z.array(z.string()) })),
+      }),
+    )
+    .optional(),
   audit: z.array(
     z.object({
       id: z.string(),

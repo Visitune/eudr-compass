@@ -5,7 +5,9 @@ import { legalData } from '@/data'
 import { classifyProduct, signalMatches } from '@/engine/classify'
 import { useWorkspaceData } from '@/hooks/useWorkspaceData'
 import { useAppStore } from '@/store/appStore'
-import { deleteProduct, saveProduct, saveProducts } from '@/db/repositories'
+import { clearBoms, deleteProduct, saveBoms, saveProduct, saveProducts } from '@/db/repositories'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '@/db/db'
 import { nowIso, uid } from '@/utils/id'
 import { downloadCsv } from '@/utils/download'
 import { parseCsvFile } from '@/utils/csv'
@@ -40,7 +42,8 @@ export function ProductsPage() {
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
   const [importing, setImporting] = useState(false)
-  const [bom, setBom] = useState<BomGroup[]>([])
+  const bom: BomGroup[] =
+    useLiveQuery(() => (workspaceId ? db.boms.where('workspaceId').equals(workspaceId).toArray() : []), [workspaceId], []) ?? []
   const csvRef = useRef<HTMLInputElement>(null)
   const bomRef = useRef<HTMLInputElement>(null)
 
@@ -136,7 +139,7 @@ export function ProductsPage() {
         if (!groups.has(sku)) groups.set(sku, { sku, lines: [] })
         groups.get(sku)!.lines.push({ ingredient, percent, signals })
       }
-      setBom([...groups.values()])
+      if (workspaceId) await saveBoms(workspaceId, [...groups.values()])
     } catch (caught) {
       setError(t('products.importError', { message: caught instanceof Error ? caught.message : String(caught) }))
     } finally {
@@ -372,7 +375,16 @@ export function ProductsPage() {
 
       {bom.length > 0 ? (
         <div className="mt-8">
-          <h2 className="mb-2 text-lg font-semibold text-slate-900">{t('products.bomResult')}</h2>
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-lg font-semibold text-slate-900">{t('products.bomResult')}</h2>
+            <Button
+              onClick={() => {
+                if (workspaceId && window.confirm(t('products.bomClearConfirm'))) void clearBoms(workspaceId)
+              }}
+            >
+              {t('products.bomClear')}
+            </Button>
+          </div>
           <p className="mb-3 text-sm text-slate-600">{t('products.bomHelp')}</p>
           <div className="space-y-3">
             {bom.map((group) => (

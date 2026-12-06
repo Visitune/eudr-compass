@@ -340,6 +340,13 @@ export interface LegalData {
   referenceFormat: ReferenceFormat
 }
 
+export interface BomRecord {
+  id: string
+  workspaceId: string
+  sku: string
+  lines: { ingredient: string; percent: string; signals: string[] }[]
+}
+
 export interface WorkspaceBundle {
   workspace: Workspace
   entities: Entity[]
@@ -349,6 +356,7 @@ export interface WorkspaceBundle {
   lots: Lot[]
   references: DdsReference[]
   decisions: DecisionRecord[]
+  boms?: BomRecord[]
   audit: AuditEntry[]
   exportedAt: string
   format: 'eudr-compass/workspace@1'

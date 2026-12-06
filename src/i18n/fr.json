@@ -318,7 +318,9 @@
     "bomNoSignal": "Aucun signal",
     "bomSignalsFound": "{{count}} signal(aux)",
     "bomLine": "Ligne",
-    "bomIngredient": "Ingrédient"
+    "bomIngredient": "Ingrédient",
+    "bomClear": "Effacer les nomenclatures",
+    "bomClearConfirm": "Effacer toutes les nomenclatures importées de cet espace ?"
   },
   "register": {
     "title": "Registre aval",
@@ -377,7 +379,10 @@
     "newPartner": "Nouveau partenaire",
     "newLot": "Nouveau lot",
     "newReference": "Nouvelle référence",
-    "retention": "Conservation : au moins 5 ans. Aucune suppression physique des entrées d'audit."
+    "retention": "Conservation : au moins 5 ans. Aucune suppression physique des entrées d'audit.",
+    "filter": "Filtrer la liste",
+    "noMatch": "Aucun élément ne correspond au filtre.",
+    "exportCsv": "Exporter en CSV"
   },
   "dashboard": {
     "title": "Tableau de bord",

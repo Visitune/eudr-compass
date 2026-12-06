@@ -318,7 +318,9 @@
     "bomNoSignal": "No signal",
     "bomSignalsFound": "{{count}} signal(s)",
     "bomLine": "Line",
-    "bomIngredient": "Ingredient"
+    "bomIngredient": "Ingredient",
+    "bomClear": "Clear bills of materials",
+    "bomClearConfirm": "Clear all imported bills of materials of this workspace?"
   },
   "register": {
     "title": "Downstream register",
@@ -377,7 +379,10 @@
     "newPartner": "New partner",
     "newLot": "New lot",
     "newReference": "New reference",
-    "retention": "Retention: at least 5 years. Audit entries are never physically deleted."
+    "retention": "Retention: at least 5 years. Audit entries are never physically deleted.",
+    "filter": "Filter the list",
+    "noMatch": "No item matches the filter.",
+    "exportCsv": "Export as CSV"
   },
   "dashboard": {
     "title": "Dashboard",

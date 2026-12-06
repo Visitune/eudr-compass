@@ -1,6 +1,7 @@
 import Dexie, { type Table } from 'dexie'
 import type {
   AuditEntry,
+  BomRecord,
   DecisionRecord,
   DdsReference,
   Entity,
@@ -21,6 +22,7 @@ export class AppDatabase extends Dexie {
   references!: Table<DdsReference, string>
   decisions!: Table<DecisionRecord, string>
   audit!: Table<AuditEntry, string>
+  boms!: Table<BomRecord, string>
 
   constructor() {
     super('eudr-compass')
@@ -34,6 +36,9 @@ export class AppDatabase extends Dexie {
       references: 'id, workspaceId, lotId',
       decisions: 'id, workspaceId, createdAt',
       audit: 'id, workspaceId, ts, seq',
+    })
+    this.version(2).stores({
+      boms: 'id, workspaceId, sku',
     })
   }
 }

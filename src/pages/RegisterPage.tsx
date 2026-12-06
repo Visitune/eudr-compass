@@ -1,3 +1,4 @@
+import { CountrySelect } from '@/components/CountrySelect'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -14,6 +15,7 @@ import {
 import { verifyWorkspaceChain, type ChainVerification } from '@/db/audit'
 import { uid } from '@/utils/id'
 import { formatDateTime } from '@/utils/format'
+import { downloadCsv } from '@/utils/download'
 import type { DdsReference, Lot, Partner } from '@/domain/types'
 import {
   Alert,
@@ -28,6 +30,23 @@ import {
   Tabs,
   Textarea,
 } from '@/components/ui'
+
+function matches(query: string, values: (string | undefined)[]): boolean {
+  const needle = query.trim().toLowerCase()
+  if (!needle) return true
+  return values.some((value) => (value ?? '').toLowerCase().includes(needle))
+}
+
+function FilterBox({ id, value, onChange }: { id: string; value: string; onChange: (value: string) => void }) {
+  const { t } = useTranslation()
+  return (
+    <div className="mb-3 max-w-sm">
+      <Field label={t('register.filter')} htmlFor={id}>
+        <Input id={id} type="search" value={value} onChange={(event) => onChange(event.target.value)} />
+      </Field>
+    </div>
+  )
+}
 
 type TabId = 'partners' | 'lots' | 'references' | 'audit'
 
@@ -183,7 +202,8 @@ function PartnersSection({
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
   const [error, setError] = useState('')
-  const [form, setForm] = useState<Partner>({
+  const [query, setQuery] = useState('')
+  const blank = (): Partner => ({
     id: uid('par'),
     workspaceId,
     kind: 'supplier',
@@ -192,6 +212,12 @@ function PartnersSection({
     email: '',
     country: '',
   })
+  const [form, setForm] = useState<Partner>(blank)
+
+  function toggleNew() {
+    if (!open) setForm(blank())
+    setOpen((value) => !value)
+  }
 
   async function submit(event: React.FormEvent) {
     event.preventDefault()
@@ -214,6 +240,24 @@ function PartnersSection({
     onMessage(t('common.saved'))
   }
 
+  const visible = partners.filter((partner) =>
+    matches(query, [partner.name, partner.country, partner.email, partner.address, partner.role]),
+  )
+
+  function startEdit(partner: Partner) {
+    setForm({ ...partner })
+    setError('')
+    setOpen(true)
+  }
+
+  function exportCsv() {
+    downloadCsv(
+      `partners-${workspaceId}.csv`,
+      ['kind', 'name', 'address', 'country', 'email', 'role'],
+      visible.map((p) => [p.kind, p.name, p.address, p.country, p.email ?? '', p.role ?? '']),
+    )
+  }
+
   async function remove(partner: Partner) {
     if (!window.confirm(t('register.deleteConfirm'))) return
     await deletePartner(partner.id, workspaceId)
@@ -226,9 +270,14 @@ function PartnersSection({
           <h2 className="text-lg font-semibold text-slate-900">{t('register.partnersTitle')}</h2>
           <p className="text-sm text-slate-600">{t('register.partnersHelp')}</p>
         </div>
-        <Button variant="primary" onClick={() => setOpen((value) => !value)}>
-          {t('register.newPartner')}
-        </Button>
+        <div className="flex gap-2">
+          <Button onClick={exportCsv} disabled={visible.length === 0}>
+            {t('register.exportCsv')}
+          </Button>
+          <Button variant="primary" onClick={toggleNew}>
+            {t('register.newPartner')}
+          </Button>
+        </div>
       </div>
 
       {open ? (
@@ -263,11 +312,10 @@ function PartnersSection({
                 />
               </Field>
               <Field label={t('register.partnerCountry')} htmlFor="partner-country">
-                <Input
+                <CountrySelect
                   id="partner-country"
-                  maxLength={2}
-                  value={form.country}
-                  onChange={(event) => setForm({ ...form, country: event.target.value.toUpperCase() })}
+                  value={form.country ? [form.country] : []}
+                  onChange={(value) => setForm({ ...form, country: value[0] ?? '' })}
                 />
               </Field>
               <Field label={t('register.partnerEmail')} htmlFor="partner-email">
@@ -296,8 +344,12 @@ function PartnersSection({
         </Card>
       ) : null}
 
+      {partners.length > 0 ? <FilterBox id="partners-filter" value={query} onChange={setQuery} /> : null}
+
       {partners.length === 0 ? (
         <EmptyState title={t('register.empty')} />
+      ) : visible.length === 0 ? (
+        <EmptyState title={t('register.noMatch')} />
       ) : (
         <Table
           caption={t('register.partnersTitle')}
@@ -309,7 +361,7 @@ function PartnersSection({
             t('common.actions'),
           ]}
         >
-          {partners.map((partner) => (
+          {visible.map((partner) => (
             <tr key={partner.id}>
               <td className="px-4 py-3 text-slate-600">
                 {partner.kind === 'supplier' ? t('register.partnerSupplier') : t('register.partnerCustomer')}
@@ -318,9 +370,14 @@ function PartnersSection({
               <td className="px-4 py-3 text-slate-600">{partner.country || '—'}</td>
               <td className="px-4 py-3 text-slate-600">{partner.email || '—'}</td>
               <td className="px-4 py-3">
-                <Button variant="ghost" className="px-2 py-1 text-red-700" onClick={() => remove(partner)}>
-                  {t('common.delete')}
-                </Button>
+                <div className="flex gap-1">
+                  <Button variant="ghost" className="px-2 py-1" onClick={() => startEdit(partner)}>
+                    {t('common.edit')}
+                  </Button>
+                  <Button variant="ghost" className="px-2 py-1 text-red-700" onClick={() => remove(partner)}>
+                    {t('common.delete')}
+                  </Button>
+                </div>
               </td>
             </tr>
           ))}
@@ -352,7 +409,8 @@ function LotsSection({
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
   const [error, setError] = useState('')
-  const [form, setForm] = useState<Lot>({
+  const [query, setQuery] = useState('')
+  const blank = (): Lot => ({
     id: uid('lot'),
     workspaceId,
     productId: '',
@@ -360,6 +418,12 @@ function LotsSection({
     unit: 'kg',
     receivedAt: new Date().toISOString().slice(0, 10),
   })
+  const [form, setForm] = useState<Lot>(blank)
+
+  function toggleNew() {
+    if (!open) setForm(blank())
+    setOpen((value) => !value)
+  }
 
   async function submit(event: React.FormEvent) {
     event.preventDefault()
@@ -367,7 +431,7 @@ function LotsSection({
       setError(t('common.requiredField'))
       return
     }
-    await saveLot({ ...form, id: uid('lot') })
+    await saveLot(form)
     setForm({
       id: uid('lot'),
       workspaceId,
@@ -379,6 +443,31 @@ function LotsSection({
     setOpen(false)
     setError('')
     onMessage(t('common.saved'))
+  }
+
+  const visible = lots.filter((lot) =>
+    matches(query, [productName(lot.productId), partnerName(lot.supplierId), partnerName(lot.customerId), lot.receivedAt]),
+  )
+
+  function startEdit(lot: Lot) {
+    setForm({ ...lot })
+    setError('')
+    setOpen(true)
+  }
+
+  function exportCsv() {
+    downloadCsv(
+      `lots-${workspaceId}.csv`,
+      ['product', 'supplier', 'customer', 'quantity', 'unit', 'received_at'],
+      visible.map((l) => [
+        productName(l.productId),
+        l.supplierId ? partnerName(l.supplierId) : '',
+        l.customerId ? partnerName(l.customerId) : '',
+        l.quantity,
+        l.unit,
+        l.receivedAt ?? '',
+      ]),
+    )
   }
 
   async function remove(lot: Lot) {
@@ -393,9 +482,14 @@ function LotsSection({
           <h2 className="text-lg font-semibold text-slate-900">{t('register.lotsTitle')}</h2>
           <p className="text-sm text-slate-600">{t('register.lotsHelp')}</p>
         </div>
-        <Button variant="primary" onClick={() => setOpen((value) => !value)} disabled={products.length === 0}>
-          {t('register.newLot')}
-        </Button>
+        <div className="flex gap-2">
+          <Button onClick={exportCsv} disabled={visible.length === 0}>
+            {t('register.exportCsv')}
+          </Button>
+          <Button variant="primary" onClick={toggleNew} disabled={products.length === 0}>
+            {t('register.newLot')}
+          </Button>
+        </div>
       </div>
 
       <Alert tone={lotsWithoutReference > 0 ? 'amber' : 'green'} className="mb-4">
@@ -507,8 +601,12 @@ function LotsSection({
         </Card>
       ) : null}
 
+      {lots.length > 0 ? <FilterBox id="lots-filter" value={query} onChange={setQuery} /> : null}
+
       {lots.length === 0 ? (
         <EmptyState title={t('register.empty')} />
+      ) : visible.length === 0 ? (
+        <EmptyState title={t('register.noMatch')} />
       ) : (
         <Table
           caption={t('register.lotsTitle')}
@@ -521,7 +619,7 @@ function LotsSection({
             t('common.actions'),
           ]}
         >
-          {lots.map((lot) => (
+          {visible.map((lot) => (
             <tr key={lot.id}>
               <td className="px-4 py-3 font-medium text-slate-900">{productName(lot.productId)}</td>
               <td className="px-4 py-3 text-slate-600">{partnerName(lot.supplierId)}</td>
@@ -531,9 +629,14 @@ function LotsSection({
               </td>
               <td className="px-4 py-3 text-slate-600">{lot.receivedAt ?? '—'}</td>
               <td className="px-4 py-3">
-                <Button variant="ghost" className="px-2 py-1 text-red-700" onClick={() => remove(lot)}>
-                  {t('common.delete')}
-                </Button>
+                <div className="flex gap-1">
+                  <Button variant="ghost" className="px-2 py-1" onClick={() => startEdit(lot)}>
+                    {t('common.edit')}
+                  </Button>
+                  <Button variant="ghost" className="px-2 py-1 text-red-700" onClick={() => remove(lot)}>
+                    {t('common.delete')}
+                  </Button>
+                </div>
               </td>
             </tr>
           ))}
@@ -559,7 +662,8 @@ function ReferencesSection({
   const { t } = useTranslation()
   const [open, setOpen] = useState(false)
   const [error, setError] = useState('')
-  const [form, setForm] = useState<DdsReference>({
+  const [query, setQuery] = useState('')
+  const blank = (): DdsReference => ({
     id: uid('ref'),
     workspaceId,
     lotId: '',
@@ -567,6 +671,12 @@ function ReferencesSection({
     reference: '',
     receivedAt: new Date().toISOString().slice(0, 10),
   })
+  const [form, setForm] = useState<DdsReference>(blank)
+
+  function toggleNew() {
+    if (!open) setForm(blank())
+    setOpen((value) => !value)
+  }
 
   async function submit(event: React.FormEvent) {
     event.preventDefault()
@@ -574,7 +684,7 @@ function ReferencesSection({
       setError(t('common.requiredField'))
       return
     }
-    await saveReference({ ...form, id: uid('ref'), reference: form.reference.trim() })
+    await saveReference({ ...form, reference: form.reference.trim() })
     setForm({
       id: uid('ref'),
       workspaceId,
@@ -586,6 +696,24 @@ function ReferencesSection({
     setOpen(false)
     setError('')
     onMessage(t('common.saved'))
+  }
+
+  const visible = references.filter((reference) =>
+    matches(query, [reference.reference, lotLabel(reference.lotId), reference.receivedAt]),
+  )
+
+  function startEdit(reference: DdsReference) {
+    setForm({ ...reference })
+    setError('')
+    setOpen(true)
+  }
+
+  function exportCsv() {
+    downloadCsv(
+      `references-${workspaceId}.csv`,
+      ['kind', 'reference', 'lot', 'received_at'],
+      visible.map((r) => [r.kind, r.reference, lotLabel(r.lotId), r.receivedAt]),
+    )
   }
 
   async function remove(reference: DdsReference) {
@@ -606,9 +734,14 @@ function ReferencesSection({
           <h2 className="text-lg font-semibold text-slate-900">{t('register.referencesTitle')}</h2>
           <p className="text-sm text-slate-600">{t('register.referencesHelp')}</p>
         </div>
-        <Button variant="primary" onClick={() => setOpen((value) => !value)} disabled={lots.length === 0}>
-          {t('register.newReference')}
-        </Button>
+        <div className="flex gap-2">
+          <Button onClick={exportCsv} disabled={visible.length === 0}>
+            {t('register.exportCsv')}
+          </Button>
+          <Button variant="primary" onClick={toggleNew} disabled={lots.length === 0}>
+            {t('register.newReference')}
+          </Button>
+        </div>
       </div>
 
       {open ? (
@@ -697,8 +830,12 @@ function ReferencesSection({
         </Card>
       ) : null}
 
+      {references.length > 0 ? <FilterBox id="references-filter" value={query} onChange={setQuery} /> : null}
+
       {references.length === 0 ? (
         <EmptyState title={t('register.empty')} />
+      ) : visible.length === 0 ? (
+        <EmptyState title={t('register.noMatch')} />
       ) : (
         <Table
           caption={t('register.referencesTitle')}
@@ -710,7 +847,7 @@ function ReferencesSection({
             t('common.actions'),
           ]}
         >
-          {references.map((reference) => (
+          {visible.map((reference) => (
             <tr key={reference.id}>
               <td className="px-4 py-3 text-slate-600">
                 {reference.kind === 'dds_reference' ? t('register.refDds') : t('register.refSimplified')}
@@ -719,9 +856,14 @@ function ReferencesSection({
               <td className="px-4 py-3 text-slate-600">{lotLabel(reference.lotId)}</td>
               <td className="px-4 py-3 text-slate-600">{reference.receivedAt}</td>
               <td className="px-4 py-3">
-                <Button variant="ghost" className="px-2 py-1 text-red-700" onClick={() => remove(reference)}>
-                  {t('common.delete')}
-                </Button>
+                <div className="flex gap-1">
+                  <Button variant="ghost" className="px-2 py-1" onClick={() => startEdit(reference)}>
+                    {t('common.edit')}
+                  </Button>
+                  <Button variant="ghost" className="px-2 py-1 text-red-700" onClick={() => remove(reference)}>
+                    {t('common.delete')}
+                  </Button>
+                </div>
               </td>
             </tr>
           ))}

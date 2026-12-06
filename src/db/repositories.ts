@@ -4,6 +4,7 @@ import { nowIso, uid } from '@/utils/id'
 import { workspaceBundleSchema } from '@/data/schemas'
 import type {
   AuditEntry,
+  BomRecord,
   DdsReference,
   DecisionRecord,
   Entity,
@@ -51,6 +52,7 @@ export async function deleteWorkspace(id: string): Promise<void> {
       db.lots,
       db.references,
       db.decisions,
+      db.boms,
       db.audit,
     ],
     async () => {
@@ -62,6 +64,7 @@ export async function deleteWorkspace(id: string): Promise<void> {
         db.lots,
         db.references,
         db.decisions,
+        db.boms,
         db.audit,
       ] as const
       for (const table of tables) {
@@ -160,7 +163,7 @@ export async function saveDecision(decision: DecisionRecord): Promise<DecisionRe
 }
 
 async function bundleTables(workspaceId: string) {
-  const [entities, flows, products, partners, lots, references, decisions, audit] = await Promise.all([
+  const [entities, flows, products, partners, lots, references, decisions, audit, boms] = await Promise.all([
     db.entities.where('workspaceId').equals(workspaceId).toArray(),
     db.flows.where('workspaceId').equals(workspaceId).toArray(),
     db.products.where('workspaceId').equals(workspaceId).toArray(),
@@ -169,8 +172,9 @@ async function bundleTables(workspaceId: string) {
     db.references.where('workspaceId').equals(workspaceId).toArray(),
     db.decisions.where('workspaceId').equals(workspaceId).toArray(),
     db.audit.where('workspaceId').equals(workspaceId).toArray(),
+    db.boms.where('workspaceId').equals(workspaceId).toArray(),
   ])
-  return { entities, flows, products, partners, lots, references, decisions, audit }
+  return { entities, flows, products, partners, lots, references, decisions, audit, boms }
 }
 
 export async function exportWorkspaceBundle(
@@ -192,6 +196,7 @@ export async function exportWorkspaceBundle(
     lots: tables.lots,
     references: tables.references,
     decisions: tables.decisions,
+    boms: tables.boms,
     audit: tables.audit.sort((a, b) => (a.seq ?? 0) - (b.seq ?? 0)),
   }
 }
@@ -259,6 +264,8 @@ export async function importWorkspaceBundle(raw: unknown): Promise<Workspace> {
     flowId: decision.flowId,
   }))
 
+  const boms: BomRecord[] = (bundle.boms ?? []).map((bom) => ({ ...bom, id: uid('bom'), workspaceId }))
+
   const audit: AuditEntry[] = []
   let prevHash = GENESIS_HASH
   const sorted = [...bundle.audit].sort((a, b) => (a.seq ?? 0) - (b.seq ?? 0))
@@ -288,6 +295,7 @@ export async function importWorkspaceBundle(raw: unknown): Promise<Workspace> {
       db.lots,
       db.references,
       db.decisions,
+      db.boms,
       db.audit,
     ],
     async () => {
@@ -299,9 +307,30 @@ export async function importWorkspaceBundle(raw: unknown): Promise<Workspace> {
       await db.lots.bulkAdd(lots)
       await db.references.bulkAdd(references)
       await db.decisions.bulkAdd(decisions)
+      await db.boms.bulkAdd(boms)
       await db.audit.bulkAdd(audit)
     },
   )
 
   return workspace
+}
+
+/** Replaces the stored bill of materials of each SKU found in `groups`. */
+export async function saveBoms(
+  workspaceId: string,
+  groups: { sku: string; lines: BomRecord['lines'] }[],
+): Promise<void> {
+  if (groups.length === 0) return
+  await db.transaction('rw', db.boms, async () => {
+    for (const group of groups) {
+      await db.boms.where('workspaceId').equals(workspaceId).and((b) => b.sku === group.sku).delete()
+    }
+    await db.boms.bulkAdd(groups.map((group) => ({ ...group, id: uid('bom'), workspaceId })))
+  })
+  await audit(workspaceId, 'bom.import', { count: groups.length })
+}
+
+export async function clearBoms(workspaceId: string): Promise<void> {
+  await db.boms.where('workspaceId').equals(workspaceId).delete()
+  await audit(workspaceId, 'bom.clear', {})
 }

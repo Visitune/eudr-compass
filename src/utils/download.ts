@@ -18,7 +18,9 @@ export function downloadJson(filename: string, value: unknown): void {
 }
 
 function escapeCell(value: unknown): string {
-  const text = value === null || value === undefined ? '' : String(value)
+  let text = value === null || value === undefined ? '' : String(value)
+  // Spreadsheet formula injection: neutralise text cells that start like a formula.
+  if (typeof value === 'string' && /^[=+\-@\t\r]/.test(text)) text = `'${text}`
   if (/[",\n\r;]/.test(text)) return `"${text.replace(/"/g, '""')}"`
   return text
 }
