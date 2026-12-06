@@ -82,7 +82,8 @@
   },
   "footer": {
     "rules": "Règles à jour au {{date}} · version {{version}}",
-    "version": "EUDR Compass v{{version}}"
+    "version": "EUDR Compass v{{version}}",
+    "build": "Version de l'application : {{commit}} · construite le {{date}} (UTC)"
   },
   "workspace": {
     "title": "Espaces de travail",

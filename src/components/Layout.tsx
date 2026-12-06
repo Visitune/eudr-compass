@@ -263,6 +263,7 @@ export function Layout() {
                 version: legalData.rules.version,
               })}
             </p>
+            <p data-testid="build-id">{t('footer.build', { commit: __BUILD_COMMIT__, date: __BUILD_DATE__ })}</p>
           </div>
         </footer>
       </div>
